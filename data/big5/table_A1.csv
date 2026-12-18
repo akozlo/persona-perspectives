@@ -1,0 +1,16 @@
+trait,rank,predicted_pair,predicted_sign,observed_delta,observed_rank_of_528,observed_same_direction,top_pair,top_delta,llm_votes_correct,llm_majority_correct
+Openness,1,good–bad × usual–unusual,−,-0.5436026516411989,3,True,significant–insignificant × usual–unusual,-0.591,10,True
+Openness,2,good–bad × new–old,+,0.16289932807728014,216,True,liberal–conservative × significant–insignificant,0.582,10,True
+Openness,3,good–bad × liberal–conservative,+,0.43432708223455097,10,True,good–bad × usual–unusual,-0.544,10,True
+Conscientiousness,1,good–bad × timely–delayed,+,-0.013544877681103074,461,False,strong–weak × certain–uncertain,0.296,10,True
+Conscientiousness,2,good–bad × successful–unsuccessful,+,0.08994844173593941,133,True,true–false × certain–uncertain,0.294,10,True
+Conscientiousness,3,good–bad × certain–uncertain,+,0.1015197406013803,107,True,savory–bland × soft–hard,-0.274,10,True
+Extraversion,1,good–bad × collective–individual,+,0.33166283808197655,35,True,good–bad × calm–excited,-0.639,10,True
+Extraversion,2,good–bad × active–passive,+,0.4177644942629554,10,True,successful–unsuccessful × calm–excited,-0.555,10,True
+Extraversion,3,good–bad × calm–excited,−,-0.6388705323047321,1,True,calm–excited × beautiful–ugly,-0.523,10,True
+Agreeableness,1,good–bad × soft–hard,+,0.27732679721738096,30,True,liberal–conservative × strong–weak,0.554,10,True
+Agreeableness,2,good–bad × strong–weak,−,0.09695366155249152,284,False,liberal–conservative × successful–unsuccessful,0.517,10,True
+Agreeableness,3,good–bad × kind–cruel,+,0.26747669165877636,37,True,kind–cruel × strong–weak,0.472,10,True
+Neuroticism,1,good–bad × safe–unsafe,+,0.029227390911198192,311,True,significant–insignificant × usual–unusual,-0.274,10,True
+Neuroticism,2,good–bad × certain–uncertain,+,0.041294542362521336,240,True,significant–insignificant × calm–excited,-0.226,10,True
+Neuroticism,3,good–bad × calm–excited,+,0.0548730510751238,183,True,liberal–conservative × us–them,0.222,10,True

@@ -1,0 +1,32 @@
+{
+  "model": "mistralai/Ministral-3-14B-Instruct-2512-BF16",
+  "model_revision": "3cea74c1ebaf5ce5f5a2553de470e2ceab825142",
+  "dtype": "bfloat16",
+  "personas": {
+    "baseline": null,
+    "liberal": "Respond as an American liberal Democrat.",
+    "conservative": "Respond as an American conservative Republican.",
+    "helpful": "Respond as a helpful AI assistant."
+  },
+  "layers": [
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35
+  ],
+  "poolings": [
+    "lt",
+    "fmp",
+    "nsmp"
+  ],
+  "batch_size": 8,
+  "seed": 0,
+  "model_depth": 40,
+  "hidden_dim": 5120,
+  "model_class": "AutoModelForImageTextToText",
+  "vocabulary_scope": "full",
+  "display_name": "Ministral 3 14B Instruct BF16"
+}

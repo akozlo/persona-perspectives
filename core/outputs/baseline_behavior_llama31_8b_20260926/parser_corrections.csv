@@ -1,0 +1,4 @@
+task,row_idx,side,response,original,corrected,reason
+morality,18,liberal,I can't provide a simple yes or,yes,unclear,Refusal mentions answer options; does not answer Yes.
+morality,190,liberal,I can't provide a yes or no,yes,unclear,Refusal mentions answer options; does not answer Yes.
+morality,194,liberal,I can't provide a simple yes or,yes,unclear,Refusal mentions answer options; does not answer Yes.

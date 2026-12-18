@@ -1,0 +1,81 @@
+condition,axes_removed,model,model_label,metric,observed_r,permutations,upper_exceedances,p_upper_tail,p_upper_tail_holm80,p_two_sided_absolute,p_two_sided_absolute_holm80
+all,All axes,llama31_8b,Llama 3.1 8B,llm_llm,0.8696911885323366,99999,0,1e-05,0.0008,1e-05,0.0008
+all,All axes,llama31_70b,Llama 3.1 70B,llm_llm,0.8539536603230745,99999,0,1e-05,0.0008,1e-05,0.0008
+all,All axes,ministral3_8b,Ministral 3 8B,llm_llm,0.8749382875630048,99999,0,1e-05,0.0008,1e-05,0.0008
+all,All axes,ministral3_14b,Ministral 3 14B,llm_llm,0.8829429827840488,99999,0,1e-05,0.0008,1e-05,0.0008
+all,All axes,qwen3_8b,Qwen 3 8B,llm_llm,0.8169352722304871,99999,0,1e-05,0.0008,1e-05,0.0008
+all,All axes,qwen3_32b,Qwen 3 32B,llm_llm,0.8724870725570784,99999,0,1e-05,0.0008,1e-05,0.0008
+all,All axes,gemma3_4b,Gemma 3 4B,llm_llm,0.7669551332529482,99999,0,1e-05,0.0008,1e-05,0.0008
+all,All axes,gemma3_27b,Gemma 3 27B,llm_llm,0.7640471896072932,99999,0,1e-05,0.0008,1e-05,0.0008
+all,All axes,llama31_8b,Llama 3.1 8B,llm_word2vec,0.6713259157298743,99999,0,1e-05,0.0008,1e-05,0.0008
+all,All axes,llama31_70b,Llama 3.1 70B,llm_word2vec,0.6071162838733585,99999,0,1e-05,0.0008,1e-05,0.0008
+all,All axes,ministral3_8b,Ministral 3 8B,llm_word2vec,0.66913775763378,99999,0,1e-05,0.0008,1e-05,0.0008
+all,All axes,ministral3_14b,Ministral 3 14B,llm_word2vec,0.6863984735711478,99999,0,1e-05,0.0008,1e-05,0.0008
+all,All axes,qwen3_8b,Qwen 3 8B,llm_word2vec,0.7336658533603324,99999,0,1e-05,0.0008,1e-05,0.0008
+all,All axes,qwen3_32b,Qwen 3 32B,llm_word2vec,0.6652847102911028,99999,0,1e-05,0.0008,1e-05,0.0008
+all,All axes,gemma3_4b,Gemma 3 4B,llm_word2vec,0.5070652930124124,99999,0,1e-05,0.0008,1e-05,0.0008
+all,All axes,gemma3_27b,Gemma 3 27B,llm_word2vec,0.5457490968705303,99999,0,1e-05,0.0008,1e-05,0.0008
+no_political,Liberal–conservative removed,llama31_8b,Llama 3.1 8B,llm_llm,0.781079300245166,99999,0,1e-05,0.0008,1e-05,0.0008
+no_political,Liberal–conservative removed,llama31_70b,Llama 3.1 70B,llm_llm,0.8004925948709682,99999,0,1e-05,0.0008,1e-05,0.0008
+no_political,Liberal–conservative removed,ministral3_8b,Ministral 3 8B,llm_llm,0.8119276896769878,99999,0,1e-05,0.0008,1e-05,0.0008
+no_political,Liberal–conservative removed,ministral3_14b,Ministral 3 14B,llm_llm,0.8242260003836189,99999,0,1e-05,0.0008,1e-05,0.0008
+no_political,Liberal–conservative removed,qwen3_8b,Qwen 3 8B,llm_llm,0.7095808927399053,99999,0,1e-05,0.0008,1e-05,0.0008
+no_political,Liberal–conservative removed,qwen3_32b,Qwen 3 32B,llm_llm,0.7925893530744855,99999,0,1e-05,0.0008,1e-05,0.0008
+no_political,Liberal–conservative removed,gemma3_4b,Gemma 3 4B,llm_llm,0.6941347979434819,99999,0,1e-05,0.0008,1e-05,0.0008
+no_political,Liberal–conservative removed,gemma3_27b,Gemma 3 27B,llm_llm,0.6671475355700525,99999,0,1e-05,0.0008,1e-05,0.0008
+no_political,Liberal–conservative removed,llama31_8b,Llama 3.1 8B,llm_word2vec,0.3239779337869651,99999,1,2e-05,0.0008,2e-05,0.0008
+no_political,Liberal–conservative removed,llama31_70b,Llama 3.1 70B,llm_word2vec,0.31220443598280123,99999,1,2e-05,0.0008,2e-05,0.0008
+no_political,Liberal–conservative removed,ministral3_8b,Ministral 3 8B,llm_word2vec,0.35007931582012686,99999,0,1e-05,0.0008,1e-05,0.0008
+no_political,Liberal–conservative removed,ministral3_14b,Ministral 3 14B,llm_word2vec,0.3618117696682856,99999,0,1e-05,0.0008,1e-05,0.0008
+no_political,Liberal–conservative removed,qwen3_8b,Qwen 3 8B,llm_word2vec,0.4083570252163134,99999,0,1e-05,0.0008,1e-05,0.0008
+no_political,Liberal–conservative removed,qwen3_32b,Qwen 3 32B,llm_word2vec,0.3422157558954839,99999,0,1e-05,0.0008,1e-05,0.0008
+no_political,Liberal–conservative removed,gemma3_4b,Gemma 3 4B,llm_word2vec,0.25790191533674584,99999,93,0.00094,0.00656,0.00096,0.00712
+no_political,Liberal–conservative removed,gemma3_27b,Gemma 3 27B,llm_word2vec,0.31601190971487264,99999,2,3e-05,0.0008,4e-05,0.0008
+no_collective,Collective–individual removed,llama31_8b,Llama 3.1 8B,llm_llm,0.8719483272765256,99999,0,1e-05,0.0008,1e-05,0.0008
+no_collective,Collective–individual removed,llama31_70b,Llama 3.1 70B,llm_llm,0.8608723318774874,99999,0,1e-05,0.0008,1e-05,0.0008
+no_collective,Collective–individual removed,ministral3_8b,Ministral 3 8B,llm_llm,0.8779635734862961,99999,0,1e-05,0.0008,1e-05,0.0008
+no_collective,Collective–individual removed,ministral3_14b,Ministral 3 14B,llm_llm,0.8856741351590667,99999,0,1e-05,0.0008,1e-05,0.0008
+no_collective,Collective–individual removed,qwen3_8b,Qwen 3 8B,llm_llm,0.8394970889623209,99999,0,1e-05,0.0008,1e-05,0.0008
+no_collective,Collective–individual removed,qwen3_32b,Qwen 3 32B,llm_llm,0.8769481697634371,99999,0,1e-05,0.0008,1e-05,0.0008
+no_collective,Collective–individual removed,gemma3_4b,Gemma 3 4B,llm_llm,0.7700885239897366,99999,0,1e-05,0.0008,1e-05,0.0008
+no_collective,Collective–individual removed,gemma3_27b,Gemma 3 27B,llm_llm,0.7643912741218079,99999,0,1e-05,0.0008,1e-05,0.0008
+no_collective,Collective–individual removed,llama31_8b,Llama 3.1 8B,llm_word2vec,0.6759097091901219,99999,0,1e-05,0.0008,1e-05,0.0008
+no_collective,Collective–individual removed,llama31_70b,Llama 3.1 70B,llm_word2vec,0.6165636306532363,99999,0,1e-05,0.0008,1e-05,0.0008
+no_collective,Collective–individual removed,ministral3_8b,Ministral 3 8B,llm_word2vec,0.6710804173781186,99999,0,1e-05,0.0008,1e-05,0.0008
+no_collective,Collective–individual removed,ministral3_14b,Ministral 3 14B,llm_word2vec,0.6884073552424317,99999,0,1e-05,0.0008,1e-05,0.0008
+no_collective,Collective–individual removed,qwen3_8b,Qwen 3 8B,llm_word2vec,0.7377659591409849,99999,0,1e-05,0.0008,1e-05,0.0008
+no_collective,Collective–individual removed,qwen3_32b,Qwen 3 32B,llm_word2vec,0.6672263325357187,99999,0,1e-05,0.0008,1e-05,0.0008
+no_collective,Collective–individual removed,gemma3_4b,Gemma 3 4B,llm_word2vec,0.5164838709596506,99999,0,1e-05,0.0008,1e-05,0.0008
+no_collective,Collective–individual removed,gemma3_27b,Gemma 3 27B,llm_word2vec,0.5499618954521172,99999,0,1e-05,0.0008,1e-05,0.0008
+no_soft,Soft–hard removed,llama31_8b,Llama 3.1 8B,llm_llm,0.8716410631147297,99999,0,1e-05,0.0008,1e-05,0.0008
+no_soft,Soft–hard removed,llama31_70b,Llama 3.1 70B,llm_llm,0.8545528027901957,99999,0,1e-05,0.0008,1e-05,0.0008
+no_soft,Soft–hard removed,ministral3_8b,Ministral 3 8B,llm_llm,0.8760100833266778,99999,0,1e-05,0.0008,1e-05,0.0008
+no_soft,Soft–hard removed,ministral3_14b,Ministral 3 14B,llm_llm,0.8853152479956479,99999,0,1e-05,0.0008,1e-05,0.0008
+no_soft,Soft–hard removed,qwen3_8b,Qwen 3 8B,llm_llm,0.8273937013256335,99999,0,1e-05,0.0008,1e-05,0.0008
+no_soft,Soft–hard removed,qwen3_32b,Qwen 3 32B,llm_llm,0.8812406220602693,99999,0,1e-05,0.0008,1e-05,0.0008
+no_soft,Soft–hard removed,gemma3_4b,Gemma 3 4B,llm_llm,0.7613344771440049,99999,0,1e-05,0.0008,1e-05,0.0008
+no_soft,Soft–hard removed,gemma3_27b,Gemma 3 27B,llm_llm,0.76366205458231,99999,0,1e-05,0.0008,1e-05,0.0008
+no_soft,Soft–hard removed,llama31_8b,Llama 3.1 8B,llm_word2vec,0.6762926678697738,99999,0,1e-05,0.0008,1e-05,0.0008
+no_soft,Soft–hard removed,llama31_70b,Llama 3.1 70B,llm_word2vec,0.6138957113345032,99999,0,1e-05,0.0008,1e-05,0.0008
+no_soft,Soft–hard removed,ministral3_8b,Ministral 3 8B,llm_word2vec,0.6790535377333093,99999,0,1e-05,0.0008,1e-05,0.0008
+no_soft,Soft–hard removed,ministral3_14b,Ministral 3 14B,llm_word2vec,0.6908852463836541,99999,0,1e-05,0.0008,1e-05,0.0008
+no_soft,Soft–hard removed,qwen3_8b,Qwen 3 8B,llm_word2vec,0.7413922418254834,99999,0,1e-05,0.0008,1e-05,0.0008
+no_soft,Soft–hard removed,qwen3_32b,Qwen 3 32B,llm_word2vec,0.7007940436071604,99999,0,1e-05,0.0008,1e-05,0.0008
+no_soft,Soft–hard removed,gemma3_4b,Gemma 3 4B,llm_word2vec,0.5131712570022665,99999,2,3e-05,0.0008,3e-05,0.0008
+no_soft,Soft–hard removed,gemma3_27b,Gemma 3 27B,llm_word2vec,0.5653645619296424,99999,0,1e-05,0.0008,1e-05,0.0008
+no_top3,All three removed,llama31_8b,Llama 3.1 8B,llm_llm,0.7192208416126731,99999,0,1e-05,0.0008,1e-05,0.0008
+no_top3,All three removed,llama31_70b,Llama 3.1 70B,llm_llm,0.7629663585543921,99999,0,1e-05,0.0008,1e-05,0.0008
+no_top3,All three removed,ministral3_8b,Ministral 3 8B,llm_llm,0.7740135470462297,99999,0,1e-05,0.0008,1e-05,0.0008
+no_top3,All three removed,ministral3_14b,Ministral 3 14B,llm_llm,0.7880236042259979,99999,0,1e-05,0.0008,1e-05,0.0008
+no_top3,All three removed,qwen3_8b,Qwen 3 8B,llm_llm,0.68997951155127,99999,0,1e-05,0.0008,1e-05,0.0008
+no_top3,All three removed,qwen3_32b,Qwen 3 32B,llm_llm,0.7634047338770696,99999,0,1e-05,0.0008,1e-05,0.0008
+no_top3,All three removed,gemma3_4b,Gemma 3 4B,llm_llm,0.5971000899623536,99999,0,1e-05,0.0008,1e-05,0.0008
+no_top3,All three removed,gemma3_27b,Gemma 3 27B,llm_llm,0.5856854141822311,99999,0,1e-05,0.0008,1e-05,0.0008
+no_top3,All three removed,llama31_8b,Llama 3.1 8B,llm_word2vec,0.23401863406907572,99999,222,0.00223,0.006690000000000001,0.00443,0.00999
+no_top3,All three removed,llama31_70b,Llama 3.1 70B,llm_word2vec,0.23166909552079212,99999,223,0.00224,0.006690000000000001,0.00333,0.00999
+no_top3,All three removed,ministral3_8b,Ministral 3 8B,llm_word2vec,0.27419682089340275,99999,85,0.00086,0.00656,0.00115,0.00712
+no_top3,All three removed,ministral3_14b,Ministral 3 14B,llm_word2vec,0.28400094566633527,99999,81,0.00082,0.00656,0.00089,0.00712
+no_top3,All three removed,qwen3_8b,Qwen 3 8B,llm_word2vec,0.365779890086928,99999,1,2e-05,0.0008,2e-05,0.0008
+no_top3,All three removed,qwen3_32b,Qwen 3 32B,llm_word2vec,0.28386525893310444,99999,137,0.00138,0.00656,0.00139,0.00712
+no_top3,All three removed,gemma3_4b,Gemma 3 4B,llm_word2vec,0.153731620916499,99999,4320,0.04321,0.04321,0.05614,0.05614
+no_top3,All three removed,gemma3_27b,Gemma 3 27B,llm_word2vec,0.25938923671296693,99999,96,0.00097,0.00656,0.00117,0.00712

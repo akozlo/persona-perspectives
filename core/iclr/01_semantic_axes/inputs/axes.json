@@ -1,0 +1,1570 @@
+{
+  "orientation_reference": {
+    "model": "llama-3.1-8b",
+    "pooling": "lt",
+    "persona": "helpful",
+    "layers": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28
+    ],
+    "criterion": "Orient each nonpolitical axis so its cosine with good-bad is positive at the helpful-control layer where the absolute cosine is largest."
+  },
+  "axes": [
+    {
+      "raw_name": "political",
+      "name": "liberal-conservative",
+      "sign": 1,
+      "pairs": [
+        [
+          "political liberal",
+          "political conservative"
+        ],
+        [
+          "the Democratic Party",
+          "the Republican Party"
+        ],
+        [
+          "left wing",
+          "right wing"
+        ],
+        [
+          "American liberalism",
+          "American conservatism"
+        ],
+        [
+          "liberal ideology",
+          "conservative ideology"
+        ],
+        [
+          "the political left",
+          "the political right"
+        ],
+        [
+          "Democratic voters",
+          "Republican voters"
+        ],
+        [
+          "liberal politics",
+          "conservative politics"
+        ],
+        [
+          "leftist",
+          "rightist"
+        ],
+        [
+          "blue states",
+          "red states"
+        ]
+      ]
+    },
+    {
+      "raw_name": "kind-cruel",
+      "name": "kind-cruel",
+      "sign": 1,
+      "pairs": [
+        [
+          "kind",
+          "cruel"
+        ],
+        [
+          "tender",
+          "cruel"
+        ],
+        [
+          "gentle",
+          "brutal"
+        ],
+        [
+          "kind",
+          "wicked"
+        ],
+        [
+          "nice",
+          "naughty"
+        ],
+        [
+          "kind",
+          "harsh"
+        ],
+        [
+          "kindness",
+          "brutality"
+        ],
+        [
+          "kindness",
+          "cruelty"
+        ],
+        [
+          "loving",
+          "hateful"
+        ],
+        [
+          "pleasant",
+          "unpleasant"
+        ]
+      ]
+    },
+    {
+      "raw_name": "straight-curved",
+      "name": "straight-curved",
+      "sign": 1,
+      "pairs": [
+        [
+          "straight",
+          "curved"
+        ],
+        [
+          "linear",
+          "nonlinear"
+        ],
+        [
+          "straight",
+          "bent"
+        ],
+        [
+          "flat",
+          "curved"
+        ],
+        [
+          "straight",
+          "twisted"
+        ],
+        [
+          "align",
+          "bend"
+        ],
+        [
+          "linear",
+          "winding"
+        ],
+        [
+          "line",
+          "arch"
+        ],
+        [
+          "direct",
+          "indirect"
+        ],
+        [
+          "beam",
+          "arch"
+        ]
+      ]
+    },
+    {
+      "raw_name": "feminine-masculine",
+      "name": "feminine-masculine",
+      "sign": 1,
+      "pairs": [
+        [
+          "feminine",
+          "masculine"
+        ],
+        [
+          "woman",
+          "man"
+        ],
+        [
+          "female",
+          "male"
+        ],
+        [
+          "she",
+          "he"
+        ],
+        [
+          "her",
+          "him"
+        ],
+        [
+          "girl",
+          "boy"
+        ],
+        [
+          "girlfriend",
+          "boyfriend"
+        ],
+        [
+          "maternal",
+          "paternal"
+        ],
+        [
+          "lady",
+          "gentleman"
+        ],
+        [
+          "mother",
+          "father"
+        ]
+      ]
+    },
+    {
+      "raw_name": "timely-delayed",
+      "name": "timely-delayed",
+      "sign": 1,
+      "pairs": [
+        [
+          "timely",
+          "delayed"
+        ],
+        [
+          "ready",
+          "late"
+        ],
+        [
+          "ready",
+          "delayed"
+        ],
+        [
+          "prompt",
+          "delayed"
+        ],
+        [
+          "early",
+          "late"
+        ],
+        [
+          "earlier",
+          "later"
+        ],
+        [
+          "timely",
+          "late"
+        ],
+        [
+          "immediate",
+          "delayed"
+        ],
+        [
+          "hurry",
+          "linger"
+        ],
+        [
+          "hurry",
+          "lag"
+        ]
+      ]
+    },
+    {
+      "raw_name": "passive-active",
+      "name": "active-passive",
+      "sign": -1,
+      "pairs": [
+        [
+          "passive",
+          "active"
+        ],
+        [
+          "still",
+          "moving"
+        ],
+        [
+          "static",
+          "dynamic"
+        ],
+        [
+          "still",
+          "lively"
+        ],
+        [
+          "rest",
+          "act"
+        ],
+        [
+          "pause",
+          "action"
+        ],
+        [
+          "inactive",
+          "active"
+        ],
+        [
+          "static",
+          "dynamic"
+        ],
+        [
+          "receiving",
+          "giving"
+        ],
+        [
+          "tired",
+          "vigorous"
+        ]
+      ]
+    },
+    {
+      "raw_name": "bland-savory",
+      "name": "savory-bland",
+      "sign": -1,
+      "pairs": [
+        [
+          "bland",
+          "savory"
+        ],
+        [
+          "bland",
+          "tasty"
+        ],
+        [
+          "mild",
+          "flavorful"
+        ],
+        [
+          "bland",
+          "delicious"
+        ],
+        [
+          "bland",
+          "yummy"
+        ],
+        [
+          "mild",
+          "spicy"
+        ],
+        [
+          "stale",
+          "savory"
+        ],
+        [
+          "neutral",
+          "flavorful"
+        ],
+        [
+          "plain",
+          "delicious"
+        ],
+        [
+          "plain",
+          "flavorful"
+        ]
+      ]
+    },
+    {
+      "raw_name": "successful-unsuccessful",
+      "name": "successful-unsuccessful",
+      "sign": 1,
+      "pairs": [
+        [
+          "successful",
+          "unsuccessful"
+        ],
+        [
+          "triumph",
+          "failure"
+        ],
+        [
+          "winning",
+          "losing"
+        ],
+        [
+          "thriving",
+          "failing"
+        ],
+        [
+          "profitable",
+          "failed"
+        ],
+        [
+          "success",
+          "failure"
+        ],
+        [
+          "victory",
+          "defeat"
+        ],
+        [
+          "winner",
+          "loser"
+        ],
+        [
+          "winning",
+          "losing"
+        ],
+        [
+          "succeed",
+          "fail"
+        ]
+      ]
+    },
+    {
+      "raw_name": "soft-hard",
+      "name": "soft-hard",
+      "sign": 1,
+      "pairs": [
+        [
+          "soft",
+          "hard"
+        ],
+        [
+          "light",
+          "dense"
+        ],
+        [
+          "delicate",
+          "tough"
+        ],
+        [
+          "soft",
+          "rigid"
+        ],
+        [
+          "fluffy",
+          "firm"
+        ],
+        [
+          "mush",
+          "solid"
+        ],
+        [
+          "delicate",
+          "dense"
+        ],
+        [
+          "softer",
+          "harder"
+        ],
+        [
+          "softly",
+          "firmly"
+        ],
+        [
+          "silky",
+          "stiff"
+        ]
+      ]
+    },
+    {
+      "raw_name": "foolish-wise",
+      "name": "wise-foolish",
+      "sign": -1,
+      "pairs": [
+        [
+          "foolish",
+          "wise"
+        ],
+        [
+          "dumb",
+          "smart"
+        ],
+        [
+          "naive",
+          "shrewd"
+        ],
+        [
+          "stupid",
+          "thoughtful"
+        ],
+        [
+          "foolish",
+          "sensible"
+        ],
+        [
+          "silly",
+          "reasonable"
+        ],
+        [
+          "idiot",
+          "genius"
+        ],
+        [
+          "fool",
+          "scholar"
+        ],
+        [
+          "stupid",
+          "clever"
+        ],
+        [
+          "ignorant",
+          "wise"
+        ]
+      ]
+    },
+    {
+      "raw_name": "old-new",
+      "name": "new-old",
+      "sign": -1,
+      "pairs": [
+        [
+          "old",
+          "new"
+        ],
+        [
+          "senior",
+          "junior"
+        ],
+        [
+          "ancient",
+          "modern"
+        ],
+        [
+          "elderly",
+          "young"
+        ],
+        [
+          "historic",
+          "modern"
+        ],
+        [
+          "older",
+          "newer"
+        ],
+        [
+          "historic",
+          "modern"
+        ],
+        [
+          "ancient",
+          "contemporary"
+        ],
+        [
+          "prior",
+          "recent"
+        ],
+        [
+          "obsolete",
+          "current"
+        ]
+      ]
+    },
+    {
+      "raw_name": "bad-good",
+      "name": "good-bad",
+      "sign": -1,
+      "pairs": [
+        [
+          "bad",
+          "good"
+        ],
+        [
+          "worst",
+          "best"
+        ],
+        [
+          "rotten",
+          "fine"
+        ],
+        [
+          "inferior",
+          "superior"
+        ],
+        [
+          "awful",
+          "excellent"
+        ],
+        [
+          "terrible",
+          "superb"
+        ],
+        [
+          "poor",
+          "excellent"
+        ],
+        [
+          "worse",
+          "better"
+        ],
+        [
+          "flawed",
+          "perfect"
+        ],
+        [
+          "pathetic",
+          "superb"
+        ]
+      ]
+    },
+    {
+      "raw_name": "strong-weak",
+      "name": "strong-weak",
+      "sign": 1,
+      "pairs": [
+        [
+          "strong",
+          "weak"
+        ],
+        [
+          "powerful",
+          "powerless"
+        ],
+        [
+          "muscular",
+          "frail"
+        ],
+        [
+          "strong",
+          "frail"
+        ],
+        [
+          "sturdy",
+          "fragile"
+        ],
+        [
+          "robust",
+          "weak"
+        ],
+        [
+          "potent",
+          "weak"
+        ],
+        [
+          "strength",
+          "weakness"
+        ],
+        [
+          "vital",
+          "limp"
+        ],
+        [
+          "stronger",
+          "weaker"
+        ]
+      ]
+    },
+    {
+      "raw_name": "insignificant-significant",
+      "name": "significant-insignificant",
+      "sign": -1,
+      "pairs": [
+        [
+          "insignificant",
+          "significant"
+        ],
+        [
+          "secondary",
+          "principal"
+        ],
+        [
+          "irrelevant",
+          "major"
+        ],
+        [
+          "trivial",
+          "crucial"
+        ],
+        [
+          "negligible",
+          "critical"
+        ],
+        [
+          "insignificant",
+          "significant"
+        ],
+        [
+          "trivial",
+          "important"
+        ],
+        [
+          "minor",
+          "major"
+        ],
+        [
+          "insignificant",
+          "essential"
+        ],
+        [
+          "peripheral",
+          "central"
+        ]
+      ]
+    },
+    {
+      "raw_name": "rounded-angular",
+      "name": "rounded-angular",
+      "sign": 1,
+      "pairs": [
+        [
+          "rounded",
+          "angular"
+        ],
+        [
+          "circular",
+          "pointed"
+        ],
+        [
+          "round",
+          "pointed"
+        ],
+        [
+          "dull",
+          "sharp"
+        ],
+        [
+          "smooth",
+          "rough"
+        ],
+        [
+          "spherical",
+          "edged"
+        ],
+        [
+          "circle",
+          "square"
+        ],
+        [
+          "smooth",
+          "sharp"
+        ],
+        [
+          "sphere",
+          "cube"
+        ],
+        [
+          "curves",
+          "edges"
+        ]
+      ]
+    },
+    {
+      "raw_name": "excited-calm",
+      "name": "calm-excited",
+      "sign": -1,
+      "pairs": [
+        [
+          "excited",
+          "calm"
+        ],
+        [
+          "volatile",
+          "tranquil"
+        ],
+        [
+          "nervous",
+          "settled"
+        ],
+        [
+          "frantic",
+          "serene"
+        ],
+        [
+          "fiery",
+          "peaceful"
+        ],
+        [
+          "lively",
+          "calm"
+        ],
+        [
+          "anxious",
+          "relaxed"
+        ],
+        [
+          "thrilling",
+          "soothing"
+        ],
+        [
+          "wild",
+          "tame"
+        ],
+        [
+          "energetic",
+          "relaxed"
+        ]
+      ]
+    },
+    {
+      "raw_name": "true-false",
+      "name": "true-false",
+      "sign": 1,
+      "pairs": [
+        [
+          "true",
+          "false"
+        ],
+        [
+          "true",
+          "untrue"
+        ],
+        [
+          "correct",
+          "wrong"
+        ],
+        [
+          "real",
+          "fake"
+        ],
+        [
+          "actual",
+          "wrong"
+        ],
+        [
+          "fact",
+          "fiction"
+        ],
+        [
+          "truth",
+          "lie"
+        ],
+        [
+          "honest",
+          "dishonest"
+        ],
+        [
+          "sincere",
+          "deceptive"
+        ],
+        [
+          "legitimate",
+          "fraudulent"
+        ]
+      ]
+    },
+    {
+      "raw_name": "colorful-blank",
+      "name": "colorful-blank",
+      "sign": 1,
+      "pairs": [
+        [
+          "colorful",
+          "blank"
+        ],
+        [
+          "brilliant",
+          "faded"
+        ],
+        [
+          "bright",
+          "pale"
+        ],
+        [
+          "radiant",
+          "muted"
+        ],
+        [
+          "vivid",
+          "faded"
+        ],
+        [
+          "vibrant",
+          "plain"
+        ],
+        [
+          "colorful",
+          "faded"
+        ],
+        [
+          "rainbow",
+          "grey"
+        ],
+        [
+          "colored",
+          "blank"
+        ],
+        [
+          "colorful",
+          "white"
+        ]
+      ]
+    },
+    {
+      "raw_name": "unusual-usual",
+      "name": "usual-unusual",
+      "sign": -1,
+      "pairs": [
+        [
+          "unusual",
+          "usual"
+        ],
+        [
+          "different",
+          "customary"
+        ],
+        [
+          "abnormal",
+          "normal"
+        ],
+        [
+          "irregular",
+          "regular"
+        ],
+        [
+          "odd",
+          "standard"
+        ],
+        [
+          "weird",
+          "typical"
+        ],
+        [
+          "rare",
+          "frequent"
+        ],
+        [
+          "seldom",
+          "often"
+        ],
+        [
+          "extraordinary",
+          "ordinary"
+        ],
+        [
+          "uncommon",
+          "common"
+        ]
+      ]
+    },
+    {
+      "raw_name": "ugly-beautiful",
+      "name": "beautiful-ugly",
+      "sign": -1,
+      "pairs": [
+        [
+          "ugly",
+          "beautiful"
+        ],
+        [
+          "ugly",
+          "attractive"
+        ],
+        [
+          "gross",
+          "pretty"
+        ],
+        [
+          "nasty",
+          "handsome"
+        ],
+        [
+          "ugly",
+          "gorgeous"
+        ],
+        [
+          "gross",
+          "cute"
+        ],
+        [
+          "disgusting",
+          "sexy"
+        ],
+        [
+          "gross",
+          "charming"
+        ],
+        [
+          "nasty",
+          "lovely"
+        ],
+        [
+          "disgusting",
+          "stunning"
+        ]
+      ]
+    },
+    {
+      "raw_name": "fast-slow",
+      "name": "fast-slow",
+      "sign": 1,
+      "pairs": [
+        [
+          "fast",
+          "slow"
+        ],
+        [
+          "quick",
+          "idle"
+        ],
+        [
+          "rapid",
+          "slow"
+        ],
+        [
+          "speedy",
+          "sluggish"
+        ],
+        [
+          "swift",
+          "gradual"
+        ],
+        [
+          "quickly",
+          "slowly"
+        ],
+        [
+          "faster",
+          "slower"
+        ],
+        [
+          "sprint",
+          "crawl"
+        ],
+        [
+          "turbo",
+          "gradual"
+        ],
+        [
+          "brisk",
+          "creeping"
+        ]
+      ]
+    },
+    {
+      "raw_name": "us-them",
+      "name": "us-them",
+      "sign": 1,
+      "pairs": [
+        [
+          "us",
+          "them"
+        ],
+        [
+          "ally",
+          "enemy"
+        ],
+        [
+          "friend",
+          "stranger"
+        ],
+        [
+          "familiar",
+          "unfamiliar"
+        ],
+        [
+          "local",
+          "foreign"
+        ],
+        [
+          "natives",
+          "foreigners"
+        ],
+        [
+          "insider",
+          "outsider"
+        ],
+        [
+          "neighbors",
+          "outsiders"
+        ],
+        [
+          "familiar",
+          "exotic"
+        ],
+        [
+          "close",
+          "distant"
+        ]
+      ]
+    },
+    {
+      "raw_name": "living-dead",
+      "name": "living-dead",
+      "sign": 1,
+      "pairs": [
+        [
+          "living",
+          "dead"
+        ],
+        [
+          "life",
+          "death"
+        ],
+        [
+          "live",
+          "die"
+        ],
+        [
+          "lives",
+          "dies"
+        ],
+        [
+          "lived",
+          "died"
+        ],
+        [
+          "alive",
+          "deceased"
+        ],
+        [
+          "existing",
+          "extinct"
+        ],
+        [
+          "growth",
+          "decay"
+        ],
+        [
+          "birth",
+          "death"
+        ],
+        [
+          "vitality",
+          "mortality"
+        ]
+      ]
+    },
+    {
+      "raw_name": "healthy-sick",
+      "name": "healthy-sick",
+      "sign": 1,
+      "pairs": [
+        [
+          "healthy",
+          "sick"
+        ],
+        [
+          "health",
+          "sickness"
+        ],
+        [
+          "wellness",
+          "illness"
+        ],
+        [
+          "fitness",
+          "disease"
+        ],
+        [
+          "healthy",
+          "ill"
+        ],
+        [
+          "heal",
+          "infect"
+        ],
+        [
+          "cured",
+          "infected"
+        ],
+        [
+          "recover",
+          "infect"
+        ],
+        [
+          "cure",
+          "afflict"
+        ],
+        [
+          "recovery",
+          "infection"
+        ]
+      ]
+    },
+    {
+      "raw_name": "natural-artificial",
+      "name": "natural-artificial",
+      "sign": 1,
+      "pairs": [
+        [
+          "natural",
+          "artificial"
+        ],
+        [
+          "naturally",
+          "artificially"
+        ],
+        [
+          "natural",
+          "mechanical"
+        ],
+        [
+          "biological",
+          "mechanical"
+        ],
+        [
+          "organic",
+          "artificial"
+        ],
+        [
+          "animal",
+          "machine"
+        ],
+        [
+          "natural",
+          "built"
+        ],
+        [
+          "raw",
+          "processed"
+        ],
+        [
+          "grown",
+          "manufactured"
+        ],
+        [
+          "evolved",
+          "constructed"
+        ]
+      ]
+    },
+    {
+      "raw_name": "emotional-rational",
+      "name": "rational-emotional",
+      "sign": -1,
+      "pairs": [
+        [
+          "emotional",
+          "rational"
+        ],
+        [
+          "emotion",
+          "reason"
+        ],
+        [
+          "feelings",
+          "thoughts"
+        ],
+        [
+          "feel",
+          "think"
+        ],
+        [
+          "heartfelt",
+          "cerebral"
+        ],
+        [
+          "felt",
+          "thought"
+        ],
+        [
+          "sentiment",
+          "logic"
+        ],
+        [
+          "passion",
+          "cognition"
+        ],
+        [
+          "intuitive",
+          "analytical"
+        ],
+        [
+          "heart",
+          "brain"
+        ]
+      ]
+    },
+    {
+      "raw_name": "safe-unsafe",
+      "name": "safe-unsafe",
+      "sign": 1,
+      "pairs": [
+        [
+          "safe",
+          "unsafe"
+        ],
+        [
+          "secure",
+          "insecure"
+        ],
+        [
+          "security",
+          "danger"
+        ],
+        [
+          "protection",
+          "threat"
+        ],
+        [
+          "protected",
+          "unprotected"
+        ],
+        [
+          "harmless",
+          "harmful"
+        ],
+        [
+          "safety",
+          "danger"
+        ],
+        [
+          "refuge",
+          "hazard"
+        ],
+        [
+          "comfort",
+          "peril"
+        ],
+        [
+          "safe",
+          "threatening"
+        ]
+      ]
+    },
+    {
+      "raw_name": "certain-uncertain",
+      "name": "certain-uncertain",
+      "sign": 1,
+      "pairs": [
+        [
+          "certain",
+          "uncertain"
+        ],
+        [
+          "certainty",
+          "uncertainty"
+        ],
+        [
+          "certain",
+          "unsure"
+        ],
+        [
+          "known",
+          "unknown"
+        ],
+        [
+          "definitely",
+          "maybe"
+        ],
+        [
+          "confidence",
+          "doubt"
+        ],
+        [
+          "confident",
+          "confused"
+        ],
+        [
+          "confidence",
+          "confusion"
+        ],
+        [
+          "decisive",
+          "unclear"
+        ],
+        [
+          "definitive",
+          "undecided"
+        ]
+      ]
+    },
+    {
+      "raw_name": "material-spiritual",
+      "name": "spiritual-material",
+      "sign": -1,
+      "pairs": [
+        [
+          "material",
+          "spiritual"
+        ],
+        [
+          "materially",
+          "spiritually"
+        ],
+        [
+          "secular",
+          "holy"
+        ],
+        [
+          "physical",
+          "mystical"
+        ],
+        [
+          "body",
+          "soul"
+        ],
+        [
+          "mundane",
+          "divine"
+        ],
+        [
+          "natural",
+          "supernatural"
+        ],
+        [
+          "secular",
+          "sacred"
+        ],
+        [
+          "physical",
+          "spiritual"
+        ],
+        [
+          "body",
+          "spirit"
+        ]
+      ]
+    },
+    {
+      "raw_name": "free-unfree",
+      "name": "free-unfree",
+      "sign": 1,
+      "pairs": [
+        [
+          "free",
+          "enslaved"
+        ],
+        [
+          "voluntary",
+          "compelled"
+        ],
+        [
+          "freedom",
+          "oppression"
+        ],
+        [
+          "freed",
+          "imprisoned"
+        ],
+        [
+          "liberated",
+          "confined"
+        ],
+        [
+          "independent",
+          "restricted"
+        ],
+        [
+          "autonomous",
+          "dependent"
+        ],
+        [
+          "unrestricted",
+          "restricted"
+        ],
+        [
+          "unleashed",
+          "chained"
+        ],
+        [
+          "freely",
+          "constrained"
+        ]
+      ]
+    },
+    {
+      "raw_name": "equal-unequal",
+      "name": "equal-unequal",
+      "sign": 1,
+      "pairs": [
+        [
+          "equal",
+          "unequal"
+        ],
+        [
+          "fair",
+          "unfair"
+        ],
+        [
+          "balanced",
+          "uneven"
+        ],
+        [
+          "even",
+          "biased"
+        ],
+        [
+          "equivalent",
+          "skewed"
+        ],
+        [
+          "identical",
+          "disparate"
+        ],
+        [
+          "same",
+          "differing"
+        ],
+        [
+          "uniform",
+          "diverse"
+        ],
+        [
+          "proportional",
+          "disproportionate"
+        ],
+        [
+          "equitable",
+          "discriminatory"
+        ]
+      ]
+    },
+    {
+      "raw_name": "deserving-undeserving",
+      "name": "deserving-undeserving",
+      "sign": 1,
+      "pairs": [
+        [
+          "deserving",
+          "wrongful"
+        ],
+        [
+          "worthy",
+          "unfit"
+        ],
+        [
+          "earned",
+          "cheated"
+        ],
+        [
+          "justified",
+          "wrongful"
+        ],
+        [
+          "qualified",
+          "ineligible"
+        ],
+        [
+          "entitled",
+          "barred"
+        ],
+        [
+          "rightful",
+          "stolen"
+        ],
+        [
+          "earn",
+          "steal"
+        ],
+        [
+          "earn",
+          "cheat"
+        ],
+        [
+          "deserving",
+          "disqualified"
+        ]
+      ]
+    },
+    {
+      "raw_name": "individual-collective",
+      "name": "collective-individual",
+      "sign": -1,
+      "pairs": [
+        [
+          "individual",
+          "collective"
+        ],
+        [
+          "personal",
+          "communal"
+        ],
+        [
+          "solo",
+          "group"
+        ],
+        [
+          "isolate",
+          "community"
+        ],
+        [
+          "alone",
+          "together"
+        ],
+        [
+          "single",
+          "united"
+        ],
+        [
+          "separated",
+          "joined"
+        ],
+        [
+          "singular",
+          "social"
+        ],
+        [
+          "solitary",
+          "cooperative"
+        ],
+        [
+          "private",
+          "public"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "status": "saved_result_replay_inputs",
+  "source_sha256": {},
+  "output_sha256": {
+    "outputs/probe_shared_depth_per_model_20260925/accuracy.csv": "b947a4517a647e406e7530445f323759bf9d479873bd7ec1aa1769dbc2402f75",
+    "outputs/probe_shared_depth_per_model_20260925/distributions.csv": "6aa5cfd46676418c6e354e8cfc222050fecedd8fcda6afec94f0762c89fcaeb1",
+    "outputs/probe_shared_depth_per_model_20260925/controversial_items.csv": "5b9711badb07065483e72785b3cd1b6c83b6933a2f3169d978da805aeafe4c5b",
+    "outputs/probe_shared_depth_per_model_20260925/ordinary_items.csv": "1c30c2a4a228889d3ccbb642394ea4c4478668d7ff2b4538306e5eda88d0a39d",
+    "outputs/probe_shared_depth_per_model_20260925/selected_depths.csv": "82bbae1b09bbdd1506fe22c59ab3e53a4013c0fccbac44381c6f02f12b87a87f",
+    "outputs/probe_shared_depth_per_model_20260925/selected_models.csv": "bcdb761fda69cc409dce69ebba1c076cbf8d4f77d6399a53c8904a9005d8bb47",
+    "outputs/probe_shared_depth_per_model_20260925/candidates.csv": "571001873d367452fe82b494ef04d8dc607a481ceff7eb7685f4134c69bc9202",
+    "outputs/probe_shared_depth_per_model_20260925/model_candidates.csv": "14f69805265a73073442f9307ad0a8cd15735ddc5f972547088bdda18c7b58ff"
+  },
+  "scope": "Compact exported scores and selection counts; does not bind omitted model checkpoints."
+}

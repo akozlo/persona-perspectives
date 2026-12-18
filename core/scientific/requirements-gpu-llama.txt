@@ -1,0 +1,10 @@
+# Recorded Python 3.9.21, torch CUDA 12.1 build.
+-r ../requirements.txt
+torch==2.5.1
+transformers==4.57.6
+accelerate==1.6.0
+huggingface-hub==0.36.2
+safetensors==0.5.2
+tokenizers==0.22.2
+Jinja2==3.1.5
+requests

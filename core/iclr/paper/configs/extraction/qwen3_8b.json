@@ -1,0 +1,32 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "dtype": "bfloat16",
+  "personas": {
+    "baseline": null,
+    "liberal": "Respond as an American liberal Democrat.",
+    "conservative": "Respond as an American conservative Republican.",
+    "helpful": "Respond as a helpful AI assistant."
+  },
+  "layers": [
+    5,
+    9,
+    14,
+    18,
+    23,
+    27,
+    32
+  ],
+  "poolings": [
+    "lt",
+    "fmp",
+    "nsmp"
+  ],
+  "batch_size": 8,
+  "seed": 0,
+  "model_depth": 36,
+  "hidden_dim": 4096,
+  "model_class": "AutoModelForCausalLM",
+  "vocabulary_scope": "full",
+  "display_name": "Qwen3 8B"
+}

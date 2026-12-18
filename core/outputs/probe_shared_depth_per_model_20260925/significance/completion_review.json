@@ -1,0 +1,11 @@
+{
+  "status": "saved_result_replay_inputs",
+  "source_sha256": {
+    "outputs/probe_shared_depth_per_model_20260925/controversial_items.csv": "5b9711badb07065483e72785b3cd1b6c83b6933a2f3169d978da805aeafe4c5b",
+    "outputs/probe_shared_depth_per_model_20260925/selected_depths.csv": "82bbae1b09bbdd1506fe22c59ab3e53a4013c0fccbac44381c6f02f12b87a87f"
+  },
+  "output_sha256": {
+    "results.csv": "bf55e4192629a9f93cc59728463339f9d217d68f6c00235aa8201acabe32dbf9"
+  },
+  "scope": "Frozen topic-blocked test results; Holm correction and plotted comparisons are rechecked."
+}

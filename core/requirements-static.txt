@@ -1,0 +1,4 @@
+# Separate Python 3.9 environment for the historical Gensim training recipe.
+numpy==1.26.4
+scipy==1.13.1
+gensim==4.3.3

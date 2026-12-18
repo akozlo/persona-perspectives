@@ -1,0 +1,16 @@
+[
+  "alignment_spillovers_llama31_8b.pdf",
+  "final_appendix/alignment_spillovers_all_models_original_words_20260925.pdf",
+  "final_appendix/appendix_figures_compiled_20260925.pdf",
+  "final_appendix/baseline_behavior_llama31_8b_20260926.pdf",
+  "final_appendix/persona_behavior_llama31_8b_20260926.pdf",
+  "final_appendix/probe_shared_depth_per_model_20260925.pdf",
+  "final_appendix/top4_axis_alignments_all_models_20260925.pdf",
+  "final_appendix/word_geometry_all_models_20260925.pdf",
+  "final_appendix/word_geometry_depth_llama31_8b_20260925.pdf",
+  "model_alignment_by_depth_combined_20260925.pdf",
+  "paper_main_geometry_schematic_edit.pdf",
+  "probe_validation_llama31_8b.pdf",
+  "top4_axis_alignments_llama31_8b.pdf",
+  "word_geometry_llama31_8b.pdf"
+]

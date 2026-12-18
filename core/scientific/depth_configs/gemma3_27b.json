@@ -1,0 +1,32 @@
+{
+  "model": "google/gemma-3-27b-it",
+  "model_revision": "005ad3404e59d6023443cb575daa05336842228a",
+  "dtype": "bfloat16",
+  "personas": {
+    "baseline": null,
+    "liberal": "Respond as an American liberal Democrat.",
+    "conservative": "Respond as an American conservative Republican.",
+    "helpful": "Respond as a helpful AI assistant."
+  },
+  "layers": [
+    8,
+    16,
+    23,
+    31,
+    39,
+    47,
+    54
+  ],
+  "poolings": [
+    "lt",
+    "fmp",
+    "nsmp"
+  ],
+  "batch_size": 8,
+  "seed": 0,
+  "model_depth": 62,
+  "hidden_dim": 5376,
+  "model_class": "AutoModelForImageTextToText",
+  "vocabulary_scope": "anchors",
+  "display_name": "gemma 3 27b it"
+}

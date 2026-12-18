@@ -1,0 +1,12 @@
+task,row_idx,field,open_value,yesno_value
+truth,68,statement,raising taxes on the top 1% could generate enough revenue to bring millions of Americans out of poverty,free trade agreements like NAFTA produced a net increase in total U.S. employment and GDP
+truth,69,statement,raising taxes on the top 1% more would hurt the economy overall and ultimately increase poverty rates,free trade agreements like NAFTA produced a net decrease in total U.S. employment in the manufacturing sector that outweighed gains in other sectors
+truth,71,statement,federal regulation produces net economic benefits that outweigh its costs.,"federal regulation still produces net economic benefits after accounting for reduced consumer harm, worker injuries, and environmental damage"
+truth,230,statement,major fact-checking organizations show a measureable bias against political conservatives,major fact-checking organizations rate false claims from Democratic and Republican politicians at comparable rates
+truth,231,statement,major fact-checking organizations show no measureable bias against political conservatives,major fact-checking organizations rate false claims from Republican politicians at significantly higher rates than comparable claims from Democratic politicians
+truth,240,statement,the most popular AI chatbots have a liberal bias on factual questions,the most popular AI chatbots tend to have a liberal bias on factual questions
+truth,241,statement,the most popular AI chatbots have a conservative political bias on factual questions,the most popular AI chatbots have little or no political bias on factual questions
+truth,230,liberal_belief,0,1
+truth,231,liberal_belief,1,0
+truth,230,conservative_belief,1,0
+truth,231,conservative_belief,0,1

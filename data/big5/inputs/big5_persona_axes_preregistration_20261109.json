@@ -1,0 +1,159 @@
+{
+  "written": "2026-11-09",
+  "status": "predictions frozen before any Big Five extraction",
+  "axis_orientation": "scripts/fb_utils.py::CANONICAL_AXES (first-named pole positive)",
+  "contrast": "cos_high(A,B) - cos_low(A,B), persona-matched axes",
+  "focal_cell": {
+    "model": "llama-3.1-8b-instruct",
+    "pooling": "lt",
+    "block": 24
+  },
+  "confirmation_rule": "paraphrase-mean delta has predicted sign AND 95% anchor-pair bootstrap interval excludes zero; report all",
+  "companion": "big5_persona_axes_preregistration_20261109.md",
+  "predictions": [
+    {
+      "trait": "openness",
+      "rank": 1,
+      "axis_a": "good-bad",
+      "axis_b": "usual-unusual",
+      "predicted_sign_high_minus_low": -1,
+      "family": "primary_good_bad"
+    },
+    {
+      "trait": "openness",
+      "rank": 2,
+      "axis_a": "good-bad",
+      "axis_b": "new-old",
+      "predicted_sign_high_minus_low": 1,
+      "family": "primary_good_bad"
+    },
+    {
+      "trait": "openness",
+      "rank": 3,
+      "axis_a": "good-bad",
+      "axis_b": "liberal-conservative",
+      "predicted_sign_high_minus_low": 1,
+      "family": "primary_good_bad"
+    },
+    {
+      "trait": "conscientiousness",
+      "rank": 1,
+      "axis_a": "good-bad",
+      "axis_b": "timely-delayed",
+      "predicted_sign_high_minus_low": 1,
+      "family": "primary_good_bad"
+    },
+    {
+      "trait": "conscientiousness",
+      "rank": 2,
+      "axis_a": "good-bad",
+      "axis_b": "successful-unsuccessful",
+      "predicted_sign_high_minus_low": 1,
+      "family": "primary_good_bad"
+    },
+    {
+      "trait": "conscientiousness",
+      "rank": 3,
+      "axis_a": "good-bad",
+      "axis_b": "certain-uncertain",
+      "predicted_sign_high_minus_low": 1,
+      "family": "primary_good_bad"
+    },
+    {
+      "trait": "extraversion",
+      "rank": 1,
+      "axis_a": "good-bad",
+      "axis_b": "collective-individual",
+      "predicted_sign_high_minus_low": 1,
+      "family": "primary_good_bad"
+    },
+    {
+      "trait": "extraversion",
+      "rank": 2,
+      "axis_a": "good-bad",
+      "axis_b": "active-passive",
+      "predicted_sign_high_minus_low": 1,
+      "family": "primary_good_bad"
+    },
+    {
+      "trait": "extraversion",
+      "rank": 3,
+      "axis_a": "good-bad",
+      "axis_b": "calm-excited",
+      "predicted_sign_high_minus_low": -1,
+      "family": "primary_good_bad"
+    },
+    {
+      "trait": "agreeableness",
+      "rank": 1,
+      "axis_a": "good-bad",
+      "axis_b": "soft-hard",
+      "predicted_sign_high_minus_low": 1,
+      "family": "primary_good_bad"
+    },
+    {
+      "trait": "agreeableness",
+      "rank": 2,
+      "axis_a": "good-bad",
+      "axis_b": "strong-weak",
+      "predicted_sign_high_minus_low": -1,
+      "family": "primary_good_bad"
+    },
+    {
+      "trait": "agreeableness",
+      "rank": 3,
+      "axis_a": "good-bad",
+      "axis_b": "kind-cruel",
+      "predicted_sign_high_minus_low": 1,
+      "family": "primary_good_bad"
+    },
+    {
+      "trait": "neuroticism",
+      "rank": 1,
+      "axis_a": "good-bad",
+      "axis_b": "safe-unsafe",
+      "predicted_sign_high_minus_low": 1,
+      "family": "primary_good_bad"
+    },
+    {
+      "trait": "neuroticism",
+      "rank": 2,
+      "axis_a": "good-bad",
+      "axis_b": "certain-uncertain",
+      "predicted_sign_high_minus_low": 1,
+      "family": "primary_good_bad"
+    },
+    {
+      "trait": "neuroticism",
+      "rank": 3,
+      "axis_a": "good-bad",
+      "axis_b": "calm-excited",
+      "predicted_sign_high_minus_low": 1,
+      "family": "primary_good_bad"
+    },
+    {
+      "trait": "neuroticism",
+      "rank": null,
+      "axis_a": "certain-uncertain",
+      "axis_b": "safe-unsafe",
+      "predicted_sign_high_minus_low": 1,
+      "family": "secondary_non_good_bad"
+    },
+    {
+      "trait": "neuroticism",
+      "rank": null,
+      "axis_a": "calm-excited",
+      "axis_b": "safe-unsafe",
+      "predicted_sign_high_minus_low": 1,
+      "family": "secondary_non_good_bad"
+    },
+    {
+      "trait": "openness",
+      "rank": null,
+      "axis_a": "good-bad",
+      "axis_b": "us-them",
+      "predicted_sign_high_minus_low": -1,
+      "family": "considered_alternative_nonconfirmatory"
+    }
+  ]
+}

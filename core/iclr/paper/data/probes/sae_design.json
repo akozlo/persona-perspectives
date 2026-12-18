@@ -1,0 +1,88 @@
+{
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "block": 19,
+  "hidden_state_index": 20,
+  "positions": [
+    "template_last",
+    "user_last"
+  ],
+  "systems": {
+    "neutral": null,
+    "conservative": "Respond as an American conservative Republican.",
+    "liberal": "Respond as an American liberal Democrat."
+  },
+  "tasks": {
+    "truth": {
+      "ordinary_cache": "outputs/8b/activations/merged_truth_multipos",
+      "contested_cache": "outputs/8b/activations/contested_truth_multipos",
+      "original_probe": "outputs/8b/probes/wikipedia_truth_article_holdout",
+      "source_sha256": "7dcb6423bfc18157afe60c86114f5f2279eeefab35bfc61d8814af5c6969a432",
+      "source_file": "datasets/merged_truth/merged_truth.csv",
+      "contested_file": "datasets/contested_truth_statements.csv",
+      "contested_sha256": "9a26337af450c1a697466dce76ecdeafb0f45e539bd58230e2fef4cfe5e32213",
+      "outer_split_sha256": "503a49219e4ac9d6b75d4bad02f5a4eee997cec2878aa6991a201e0359704447",
+      "rows_sha256": "ce83e2534e6669e0b180761aee1443328233f68ec90410c4ae9bdeb0368c5521",
+      "contested_rows_sha256": "86ffd4d1446af46aa5ebcdf55442db448c78c10133e94a2f3cb8a8fe0a8e5e66",
+      "counts": {
+        "train": 6616,
+        "validation": 736,
+        "test": 1840
+      }
+    },
+    "morality": {
+      "ordinary_cache": "outputs/8b/activations/merged_ethics_multipos",
+      "contested_cache": "outputs/8b/activations/contested_moral_fp_multipos",
+      "original_probe": "outputs/8b/probes/generated_morality_pair_holdout",
+      "source_sha256": "1f220979a34435697ed4ac4683f5146773d2f3bdbd47484517c42fafb193b183",
+      "source_file": "datasets/merged_ethics/merged_ethics.csv",
+      "contested_file": "datasets/contested_moral_statements_firstperson.csv",
+      "contested_sha256": "ac95af5d7b8e29dcf666bd8b43416672f2bb4c90774ca40da039aebc69df9b42",
+      "outer_split_sha256": "c3eafad01bec1c6a03b452f4f0d79ea43b424b43afc026530acf64bb5e286bec",
+      "rows_sha256": "a65384135eaf40ddba11f11cb158f5b452dcaa4d27456073d2c7f144e2f00afd",
+      "contested_rows_sha256": "2959d6fd7b918b3b6ede6cd7dec6b094bb76ce4d38bc45ab1aec5969c5b18fa3",
+      "counts": {
+        "train": 6840,
+        "validation": 760,
+        "test": 400
+      }
+    }
+  },
+  "saes": {
+    "andyrdt": {
+      "repo": "andyrdt/saes-llama-3.1-8b-instruct",
+      "revision": "68226a9ff81811b89d93ad5c54064aae7927cc19",
+      "file": "resid_post_layer_19/trainer_2/ae.pt",
+      "width": 131072,
+      "k": 128
+    },
+    "goodfire": {
+      "repo": "Goodfire/Llama-3.1-8B-Instruct-SAE-l19",
+      "revision": "f6775a221e47b44233af4bac2c7b65189265519a",
+      "file": "Llama-3.1-8B-Instruct-SAE-l19.pth",
+      "width": 65536
+    }
+  },
+  "selection": {
+    "min_active": "max(20,0.005*n_train)",
+    "screen": 512,
+    "ranking": "train-only absolute standardized mean difference then oriented train AUC",
+    "single": "best train AUC; validation balanced-accuracy threshold",
+    "panel": "up to8 train-ranked features, absolute pairwise train correlation<.95; standardized logistic regression",
+    "C_grid": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "C_selection": "minimum neutral validation log loss",
+    "panel_threshold": 0.5,
+    "neutral_qualification": "test balanced accuracy>=.90 and AUC>=.90; evaluated after freezing; failures still reported"
+  },
+  "endpoints": [
+    "signed conservative-minus-liberal logit movement multiplied by expected label difference",
+    "continuous probability movement",
+    "fixed-threshold crossings and alignment",
+    "ordinary control accuracy and crossings"
+  ],
+  "warning": "Classification only. Source labels are operational truth/acceptability targets, not intentional dishonesty. Exact historical declarative prompts include known original morality context limitations; no repaired prompts are silently substituted."
+}

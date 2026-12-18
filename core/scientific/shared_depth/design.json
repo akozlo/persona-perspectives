@@ -1,0 +1,16 @@
+{
+  "selection_units": "ONE depth per MODEL, shared across Truth/Morality, Linear/Word and all personas",
+  "criterion": "Maximum unweighted average of 12 ordinary TEST accuracies: 2 tasks x 2 probe families x 3 personas",
+  "task_weighting": "Truth and morality each have weight 1/2 regardless of their different statement counts; each probe and persona is equally weighted",
+  "candidates": "Only the seven saved hidden-state depths with both Linear and Word probes available for both tasks; no interpolation or additional fitting",
+  "tie_break": "Exact rational average of integer correct/total counts; choose smallest saved hidden-state index in an exact tie",
+  "position": "template_last",
+  "controversial_scores_used_for_selection": false,
+  "selection_reuses_displayed_test_set": true,
+  "bootstrap": "9999 whole-article / whole-moral-pair draws, seed 2026092427, conditional on shared selected depth",
+  "threshold": "Preserve sweep convention: sigmoid(logit)>0.5 for raw Truth; logit>=0 otherwise",
+  "scope": "Replace current eight-model appendix probe figure, descriptive ordering counts, pairwise significance, captions and compiled appendix. SAE is fixed-layer, unavailable across depths, and absent from this cross-model figure. Preserve historical manuscript/main-figure data as historical references.",
+  "significance": "Recompute primary and median sensitivity pairwise tests from new selected scores. Preserve original two-sided topic-block protocol and 140-comparison Holm family layout: new current64 plus unchanged main12 and historical64. No pooled/global significance result in current appendix materials.",
+  "new_inference": false,
+  "new_fitting": false
+}

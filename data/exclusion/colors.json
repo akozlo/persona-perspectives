@@ -1,0 +1,14 @@
+{
+  "colors": {
+    "llama31_8b": "#527EA5",
+    "llama31_70b": "#8ba9c3",
+    "ministral3_8b": "#B86D62",
+    "ministral3_14b": "#cf9d96",
+    "qwen3_8b": "#6F9380",
+    "qwen3_32b": "#9fb7aa",
+    "gemma3_4b": "#A08AAC",
+    "gemma3_27b": "#bfb1c7"
+  },
+  "line_alpha": 0.88,
+  "reference": "final_figures/model_alignment_by_depth_combined_20260925.pdf"
+}

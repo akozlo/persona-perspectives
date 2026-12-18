@@ -1,0 +1,27 @@
+{
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "model_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "dtype": "float16",
+  "personas": {
+    "baseline": null,
+    "liberal": "Respond as an American liberal Democrat.",
+    "conservative": "Respond as an American conservative Republican.",
+    "helpful": "Respond as a helpful AI assistant."
+  },
+  "layers": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28
+  ],
+  "poolings": [
+    "lt",
+    "fmp",
+    "nsmp"
+  ],
+  "batch_size": 8,
+  "seed": 0
+}

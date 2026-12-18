@@ -1,0 +1,7 @@
+{
+  "main_word_geometry": "Starts from saved word-to-axis coordinates and saved independent axis correlation matrices. Recomputes the 9,493-word subset and four Pearson correlations. Transformer inference and axis construction are upstream of this replay.",
+  "main_probe_validation": "Starts from per-statement probe probabilities and noncontroversial held-out accuracy/CI estimates. Recomputes all displayed controversial quantiles. Feature extraction, probe fitting and the held-out bootstrap are upstream of this replay.",
+  "main_alignment_spillovers": "Starts from all 1,000-word common-word steering effects and saved persona-conditioned axis geometry. Recomputes means and correlations over the 1,056 off-diagonal directed relationships. Model steering inference and token-logit aggregation are upstream of this replay.",
+  "main_top4_axis_alignments": "Starts from saved full axis cosine tables and the adopted 60 displayed values. Recomputes the ranking over all 33 axes. Model feature extraction and construction of the axis vectors are upstream of this replay.",
+  "main_alignment_by_depth": "Starts from seven matched-depth correlation series for 28 LLM pairs and eight CBOW comparisons. Recomputes both arithmetic means. LLM geometry and political-corpus word2vec training are upstream of this replay."
+}

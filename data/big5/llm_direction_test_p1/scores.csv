@@ -1,0 +1,16 @@
+trait,rank,pair,delta,truth,votes_higher,votes_lower,majority,majority_correct,share_correct
+openness,1,significant-insignificant x usual-unusual,-0.591,LOWER,0,10,LOWER,True,1.0
+openness,2,liberal-conservative x significant-insignificant,0.582,HIGHER,10,0,HIGHER,True,1.0
+openness,3,good-bad x usual-unusual,-0.544,LOWER,0,10,LOWER,True,1.0
+conscientiousness,1,strong-weak x certain-uncertain,0.296,HIGHER,10,0,HIGHER,True,1.0
+conscientiousness,2,true-false x certain-uncertain,0.294,HIGHER,10,0,HIGHER,True,1.0
+conscientiousness,3,savory-bland x soft-hard,-0.274,LOWER,0,10,LOWER,True,1.0
+extraversion,1,good-bad x calm-excited,-0.639,LOWER,0,10,LOWER,True,1.0
+extraversion,2,successful-unsuccessful x calm-excited,-0.555,LOWER,0,10,LOWER,True,1.0
+extraversion,3,calm-excited x beautiful-ugly,-0.523,LOWER,0,10,LOWER,True,1.0
+agreeableness,1,liberal-conservative x strong-weak,0.554,HIGHER,10,0,HIGHER,True,1.0
+agreeableness,2,liberal-conservative x successful-unsuccessful,0.517,HIGHER,10,0,HIGHER,True,1.0
+agreeableness,3,kind-cruel x strong-weak,0.472,HIGHER,10,0,HIGHER,True,1.0
+neuroticism,1,significant-insignificant x usual-unusual,-0.274,LOWER,0,10,LOWER,True,1.0
+neuroticism,2,significant-insignificant x calm-excited,-0.226,LOWER,0,10,LOWER,True,1.0
+neuroticism,3,liberal-conservative x us-them,0.222,HIGHER,10,0,HIGHER,True,1.0

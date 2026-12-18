@@ -1,0 +1,66 @@
+{
+  "llama31_8b": {
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "model_depth": 32,
+    "hidden_size": 4096,
+    "model_class": "AutoModelForCausalLM",
+    "primary_hidden": 25
+  },
+  "llama31_70b": {
+    "model": "meta-llama/Llama-3.1-70B-Instruct",
+    "revision": "1605565b47bb9346c5515c34102e054115b4f98b",
+    "model_depth": 80,
+    "hidden_size": 8192,
+    "model_class": "AutoModelForCausalLM",
+    "primary_hidden": 61
+  },
+  "ministral3_8b": {
+    "model": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+    "revision": "f6fae9795746f63c9be8344932f01275f3c63734",
+    "model_depth": 34,
+    "hidden_size": 4096,
+    "model_class": "AutoModelForImageTextToText",
+    "primary_hidden": 27
+  },
+  "ministral3_14b": {
+    "model": "mistralai/Ministral-3-14B-Instruct-2512-BF16",
+    "revision": "3cea74c1ebaf5ce5f5a2553de470e2ceab825142",
+    "model_depth": 40,
+    "hidden_size": 5120,
+    "model_class": "AutoModelForImageTextToText",
+    "primary_hidden": 31
+  },
+  "qwen3_8b": {
+    "model": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "model_depth": 36,
+    "hidden_size": 4096,
+    "model_class": "AutoModelForCausalLM",
+    "primary_hidden": 28
+  },
+  "qwen3_32b": {
+    "model": "Qwen/Qwen3-32B",
+    "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+    "model_depth": 64,
+    "hidden_size": 5120,
+    "model_class": "AutoModelForCausalLM",
+    "primary_hidden": 49
+  },
+  "gemma3_4b": {
+    "model": "google/gemma-3-4b-it",
+    "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+    "model_depth": 34,
+    "hidden_size": 2560,
+    "model_class": "AutoModelForImageTextToText",
+    "primary_hidden": 27
+  },
+  "gemma3_27b": {
+    "model": "google/gemma-3-27b-it",
+    "revision": "005ad3404e59d6023443cb575daa05336842228a",
+    "model_depth": 62,
+    "hidden_size": 5376,
+    "model_class": "AutoModelForImageTextToText",
+    "primary_hidden": 48
+  }
+}

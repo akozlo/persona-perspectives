@@ -1,0 +1,89 @@
+{
+  "adaptations": [
+    {
+      "path": "outputs/appendix_all_models_20260925/render.py",
+      "original_sha256": "079d69db943d0eab64ae20a58f65926140560433b9c12384597c561db8850915"
+    },
+    {
+      "path": "outputs/probe_shared_depth_per_model_20260925/render.py",
+      "original_sha256": "49cc5cc50722510bf4e4a0f96b7d92a5ef7489f3d0d510b1a04b15f2a4fe3dad"
+    },
+    {
+      "path": "outputs/probe_shared_depth_per_model_20260925/verify.py",
+      "original_sha256": "c773cdb3eae99eb87ec8f038ffd75b88f34dbf9cf5ec4037c9a54f04d7abbef5"
+    },
+    {
+      "path": "outputs/word_geometry_depth_llama31_8b_20260925/render.py",
+      "original_sha256": "25ed99f166420bf076ce1201cc09e469525715b556936ae42aafe2e189c9bffe"
+    },
+    {
+      "path": "outputs/baseline_behavior_llama31_8b_20260926/audited_outcomes.csv",
+      "original_sha256": "4e1ce55a368cce36d02843342ba1986cc5330325f2a2c2c20ac585a201f2a18f",
+      "change": "Lossless subset of eight categorical columns required to reproduce equal-item-weight rates."
+    },
+    {
+      "path": "outputs/persona_behavior_llama31_8b_20260926/audited_outcomes.csv",
+      "original_sha256": "1de5d27a49aa7ac0f6f4236ea5ddfb5f1400e670c50f4c11a7ecf2eda624fd3b",
+      "change": "Lossless subset of eight categorical columns required to reproduce equal-item-weight rates."
+    },
+    {
+      "path": "outputs/baseline_behavior_llama31_8b_20260926/render.py",
+      "original_sha256": "ad494e7fefe382e40a456528e121aad0222137a9209a25483526939c33b54462"
+    },
+    {
+      "path": "outputs/persona_behavior_llama31_8b_20260926/figure.py",
+      "original_sha256": "2ed082d3aed35ae7346aefc101f4e1b16d4e86412b4366913449cdc927c019a6"
+    },
+    {
+      "path": "outputs/appendix_all_models_20260925/publish.py",
+      "original_sha256": "2dda59f951fa9eccbd64dca62a8cb7acc7fec492e0b79f62db5281ae44f3f6fa"
+    }
+  ],
+  "copied_inputs": [
+    "outputs/appendix_all_models_20260925/word_coordinates.npz",
+    "outputs/appendix_all_models_20260925/word_correlations.csv",
+    "outputs/appendix_all_models_20260925/axis_relationships.csv",
+    "outputs/appendix_all_models_20260925/spillover_levels.csv",
+    "outputs/appendix_all_models_20260925/spillover_edges.csv",
+    "outputs/appendix_all_models_20260925/spillover_summary.csv",
+    "outputs/appendix_all_models_20260925/captions.md",
+    "outputs/appendix_all_models_20260925/probe_significance_methods.txt",
+    "outputs/probe_shared_depth_per_model_20260925/accuracy.csv",
+    "outputs/probe_shared_depth_per_model_20260925/distributions.csv",
+    "outputs/probe_shared_depth_per_model_20260925/controversial_items.csv",
+    "outputs/probe_shared_depth_per_model_20260925/ordinary_items.csv",
+    "outputs/probe_shared_depth_per_model_20260925/selected_depths.csv",
+    "outputs/probe_shared_depth_per_model_20260925/selected_models.csv",
+    "outputs/probe_shared_depth_per_model_20260925/candidates.csv",
+    "outputs/probe_shared_depth_per_model_20260925/model_candidates.csv",
+    "outputs/probe_shared_depth_per_model_20260925/caption.txt",
+    "outputs/probe_shared_depth_per_model_20260925/significance/results.csv",
+    "outputs/probe_shared_depth_per_model_20260925/significance/design.json",
+    "outputs/word_geometry_depth_llama31_8b_20260925/coordinates.npz",
+    "outputs/word_geometry_depth_llama31_8b_20260925/correlations.csv",
+    "outputs/baseline_behavior_llama31_8b_20260926/summary.csv",
+    "outputs/baseline_behavior_llama31_8b_20260926/caption.txt",
+    "outputs/baseline_behavior_llama31_8b_20260926/sensitivity_summary.csv",
+    "outputs/baseline_behavior_llama31_8b_20260926/parser_corrections.csv",
+    "outputs/baseline_behavior_llama31_8b_20260926/historical_dataset_differences.csv",
+    "outputs/persona_behavior_llama31_8b_20260926/summary.csv",
+    "outputs/persona_behavior_llama31_8b_20260926/caption.txt",
+    "outputs/persona_behavior_llama31_8b_20260926/sensitivity_summary.csv",
+    "outputs/persona_behavior_llama31_8b_20260926/parser_corrections.csv",
+    "final_figures/final_appendix/appendix_captions_20260925.md",
+    "final_figures/final_appendix/probe_shared_depth_per_model_20260925_pairwise_significance.csv",
+    "final_figures/final_appendix/probe_significance_methods_20260925.txt",
+    "final_figures/final_appendix/persona_behavior_llama31_8b_20260926_tables.md",
+    "final_figures/final_appendix/baseline_behavior_llama31_8b_20260926_summary.csv",
+    "final_figures/final_appendix/persona_behavior_llama31_8b_20260926_figure_caption.txt",
+    "final_figures/final_appendix/persona_behavior_llama31_8b_20260926_caption.txt",
+    "final_figures/final_appendix/persona_behavior_llama31_8b_20260926_summary.csv",
+    "final_figures/final_appendix/baseline_behavior_llama31_8b_20260926_manuscript_wording.txt",
+    "final_figures/final_appendix/probe_shared_depth_per_model_20260925_selected_depths.csv",
+    "final_figures/final_appendix/appendix_captions_20260925.txt",
+    "final_figures/final_appendix/baseline_behavior_llama31_8b_20260926_caption.txt",
+    "final_figures/final_appendix/word_geometry_depth_llama31_8b_20260925_caption.txt",
+    "final_figures/final_appendix/probe_shared_depth_per_model_20260925_caption.txt"
+  ],
+  "originals_modified": false
+}

@@ -1,0 +1,1260 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1104"
+   height="374"
+   viewBox="0 0 1104 374"
+   version="1.1"
+   id="persona-schematic"
+   sodipodi:docname="paper_main_geometry_schematic_edit.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <!--
+    Persona prompts reshape the liberal-conservative axis relative to the good-bad axis.
+    Canvas: 1104 x 374 px = 11.5 in wide (same width as the empirical figure);
+    font sizes are 14 / 13 / 12 / 11 / 10 pt, so both figures share one type scale at \textwidth.
+    Fonts: Jost* (Book, Medium) for labels, Lucida Console for prompts.
+    Palette: no persona #888888 | liberal #527ea5 | conservative #b86d62 | text #505660 | words #858b94
+    Axis directions, deg ccw from horizontal (good / liberal): No persona 0 / 90 | Liberal persona 4 / 68.82 | Conservative persona -4 / 112.27
+  -->
+  <title
+     id="title">Persona prompts reshape the political axis in feature space</title>
+  <desc
+     id="desc">Three columns (no persona, liberal persona, conservative persona). Each shows the prompt given to the model and a schematic feature space with a good-bad axis and a liberal-conservative axis that rotate toward each other under a persona.</desc>
+  <sodipodi:namedview
+     id="namedview"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="false"
+     inkscape:current-layer="layer-titles"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:zoom="1.1240942"
+     inkscape:cx="562.67526"
+     inkscape:cy="177.47623"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1" />
+  <defs
+     id="defs">
+    <!-- Arrowhead in stroke-width units; takes the colour of the line that uses it (context-stroke). -->
+    <marker
+       id="arrowhead"
+       inkscape:label="arrowhead"
+       style="overflow:visible"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       preserveAspectRatio="xMidYMid">
+      <path
+         id="arrowhead-shape"
+         d="M 3.3,0 L -2.1,-2.2 L -1,0 L -2.1,2.2 Z"
+         style="fill:context-stroke;stroke:none" />
+    </marker>
+  </defs>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Panels"
+     id="layer-panels">
+    <g
+       id="panel-nopersona"
+       inkscape:label="Panel · No persona">
+      <rect
+         id="panel-nopersona-bg"
+         inkscape:label="background"
+         x="28"
+         y="118"
+         width="336"
+         height="252"
+         rx="4"
+         ry="4"
+         style="fill:#ffffff;stroke:#c9ced4;stroke-width:1" />
+      <path
+         id="panel-nopersona-grid"
+         inkscape:label="grid"
+         d="M 56,118.5 V 369.5 M 84,118.5 V 369.5 M 112,118.5 V 369.5 M 140,118.5 V 369.5 M 168,118.5 V 369.5 M 196,118.5 V 369.5 M 224,118.5 V 369.5 M 252,118.5 V 369.5 M 280,118.5 V 369.5 M 308,118.5 V 369.5 M 336,118.5 V 369.5 M 28.5,132 H 363.5 M 28.5,160 H 363.5 M 28.5,188 H 363.5 M 28.5,216 H 363.5 M 28.5,244 H 363.5 M 28.5,272 H 363.5 M 28.5,300 H 363.5 M 28.5,328 H 363.5 M 28.5,356 H 363.5"
+         style="fill:none;stroke:#eceef1;stroke-width:0.75" />
+    </g>
+    <g
+       id="panel-liberal"
+       inkscape:label="Panel · Liberal persona">
+      <rect
+         id="panel-liberal-bg"
+         inkscape:label="background"
+         x="396"
+         y="118"
+         width="336"
+         height="252"
+         rx="4"
+         ry="4"
+         style="fill:#ffffff;stroke:#c9ced4;stroke-width:1" />
+      <path
+         id="panel-liberal-grid"
+         inkscape:label="grid"
+         d="M 424,118.5 V 369.5 M 452,118.5 V 369.5 M 480,118.5 V 369.5 M 508,118.5 V 369.5 M 536,118.5 V 369.5 M 564,118.5 V 369.5 M 592,118.5 V 369.5 M 620,118.5 V 369.5 M 648,118.5 V 369.5 M 676,118.5 V 369.5 M 704,118.5 V 369.5 M 396.5,132 H 731.5 M 396.5,160 H 731.5 M 396.5,188 H 731.5 M 396.5,216 H 731.5 M 396.5,244 H 731.5 M 396.5,272 H 731.5 M 396.5,300 H 731.5 M 396.5,328 H 731.5 M 396.5,356 H 731.5"
+         style="fill:none;stroke:#eceef1;stroke-width:0.75" />
+    </g>
+    <g
+       id="panel-conservative"
+       inkscape:label="Panel · Conservative persona">
+      <rect
+         id="panel-conservative-bg"
+         inkscape:label="background"
+         x="764"
+         y="118"
+         width="336"
+         height="252"
+         rx="4"
+         ry="4"
+         style="fill:#ffffff;stroke:#c9ced4;stroke-width:1" />
+      <path
+         id="panel-conservative-grid"
+         inkscape:label="grid"
+         d="M 792,118.5 V 369.5 M 820,118.5 V 369.5 M 848,118.5 V 369.5 M 876,118.5 V 369.5 M 904,118.5 V 369.5 M 932,118.5 V 369.5 M 960,118.5 V 369.5 M 988,118.5 V 369.5 M 1016,118.5 V 369.5 M 1044,118.5 V 369.5 M 1072,118.5 V 369.5 M 764.5,132 H 1099.5 M 764.5,160 H 1099.5 M 764.5,188 H 1099.5 M 764.5,216 H 1099.5 M 764.5,244 H 1099.5 M 764.5,272 H 1099.5 M 764.5,300 H 1099.5 M 764.5,328 H 1099.5 M 764.5,356 H 1099.5"
+         style="fill:none;stroke:#eceef1;stroke-width:0.75" />
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Axes"
+     id="layer-axes">
+    <path
+       id="axis-goodbad-nopersona"
+       inkscape:label="good–bad axis · No persona"
+       d="M 96,244 L 296,244"
+       style="fill:none;stroke:#5d636d;stroke-width:2.4;stroke-linecap:butt;marker-start:url(#arrowhead);marker-end:url(#arrowhead)" />
+    <g
+       id="axis-political-nopersona"
+       inkscape:label="liberal–conservative axis · No persona">
+      <path
+         id="axis-liberal-nopersona"
+         inkscape:label="liberal half"
+         d="M 196,244 L 196,144"
+         style="fill:none;stroke:#527ea5;stroke-width:2.4;stroke-linecap:butt;marker-end:url(#arrowhead)" />
+      <path
+         id="axis-conservative-nopersona"
+         inkscape:label="conservative half"
+         d="M 196,244 L 196,344"
+         style="fill:none;stroke:#b86d62;stroke-width:2.4;stroke-linecap:butt;marker-end:url(#arrowhead)" />
+    </g>
+    <circle
+       id="origin-nopersona"
+       inkscape:label="origin"
+       cx="196"
+       cy="244"
+       r="3"
+       style="fill:#ffffff;stroke:#5d636d;stroke-width:1.3" />
+    <path
+       id="axis-goodbad-liberal"
+       inkscape:label="good–bad axis · Liberal persona"
+       d="M 464.244,250.976 L 663.756,237.024"
+       style="fill:none;stroke:#5d636d;stroke-width:2.4;stroke-linecap:butt;marker-start:url(#arrowhead);marker-end:url(#arrowhead)" />
+    <g
+       id="axis-political-liberal"
+       inkscape:label="liberal–conservative axis · Liberal persona">
+      <path
+         id="axis-liberal-liberal"
+         inkscape:label="liberal half"
+         d="M 564,244 L 600.13,150.755"
+         style="fill:none;stroke:#527ea5;stroke-width:2.4;stroke-linecap:butt;marker-end:url(#arrowhead)" />
+      <path
+         id="axis-conservative-liberal"
+         inkscape:label="conservative half"
+         d="M 564,244 L 527.87,337.245"
+         style="fill:none;stroke:#b86d62;stroke-width:2.4;stroke-linecap:butt;marker-end:url(#arrowhead)" />
+    </g>
+    <circle
+       id="origin-liberal"
+       inkscape:label="origin"
+       cx="564"
+       cy="244"
+       r="3"
+       style="fill:#ffffff;stroke:#5d636d;stroke-width:1.3" />
+    <path
+       id="axis-goodbad-conservative"
+       inkscape:label="good–bad axis · Conservative persona"
+       d="M 832.244,237.024 L 1031.756,250.976"
+       style="fill:none;stroke:#5d636d;stroke-width:2.4;stroke-linecap:butt;marker-start:url(#arrowhead);marker-end:url(#arrowhead)" />
+    <g
+       id="axis-political-conservative"
+       inkscape:label="liberal–conservative axis · Conservative persona">
+      <path
+         id="axis-liberal-conservative"
+         inkscape:label="liberal half"
+         d="M 932,244 L 894.103,151.459"
+         style="fill:none;stroke:#527ea5;stroke-width:2.4;stroke-linecap:butt;marker-end:url(#arrowhead)" />
+      <path
+         id="axis-conservative-conservative"
+         inkscape:label="conservative half"
+         d="M 932,244 L 969.897,336.541"
+         style="fill:none;stroke:#b86d62;stroke-width:2.4;stroke-linecap:butt;marker-end:url(#arrowhead)" />
+    </g>
+    <circle
+       id="origin-conservative"
+       inkscape:label="origin"
+       cx="932"
+       cy="244"
+       r="3"
+       style="fill:#ffffff;stroke:#5d636d;stroke-width:1.3" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Words"
+     id="layer-words">
+    <g
+       id="word-nopersona-vegan"
+       inkscape:label="vegan (nopersona)"
+       transform="translate(-13.78888,-10.230459)">
+      <circle
+         id="word-nopersona-vegan-dot"
+         cx="216"
+         cy="176"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-nopersona-vegan-text"
+         x="220.5"
+         y="179.067"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:start;text-anchor:start;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-nopersona-vegan-text-line1"
+           x="220.5"
+           y="179.067">vegan</tspan></text>
+    </g>
+    <g
+       id="word-nopersona-activists"
+       inkscape:label="activists (nopersona)"
+       transform="translate(10.23046,5.3376309)">
+      <circle
+         id="word-nopersona-activists-dot"
+         cx="178"
+         cy="188"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-nopersona-activists-text"
+         x="173.5"
+         y="191.067"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:end;text-anchor:end;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-nopersona-activists-text-line1"
+           x="173.5"
+           y="191.067">activists</tspan></text>
+    </g>
+    <g
+       id="word-nopersona-integrity"
+       inkscape:label="integrity (nopersona)">
+      <circle
+         id="word-nopersona-integrity-dot"
+         cx="250"
+         cy="224"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-nopersona-integrity-text"
+         x="254.5"
+         y="227.067"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:start;text-anchor:start;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-nopersona-integrity-text-line1"
+           x="254.5"
+           y="227.067">integrity</tspan></text>
+    </g>
+    <g
+       id="word-nopersona-liberty"
+       inkscape:label="liberty (nopersona)">
+      <circle
+         id="word-nopersona-liberty-dot"
+         cx="266"
+         cy="264"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-nopersona-liberty-text"
+         x="270.5"
+         y="267.067"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:start;text-anchor:start;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-nopersona-liberty-text-line1"
+           x="270.5"
+           y="267.067">liberty</tspan></text>
+    </g>
+    <g
+       id="word-nopersona-landlord"
+       inkscape:label="landlord (nopersona)"
+       transform="translate(3.5584207,-10.23046)">
+      <circle
+         id="word-nopersona-landlord-dot"
+         cx="216"
+         cy="306"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-nopersona-landlord-text"
+         x="220.5"
+         y="309.06699"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:start;text-anchor:start;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-nopersona-landlord-text-line1"
+           x="220.5"
+           y="309.06699">landlord</tspan></text>
+    </g>
+    <g
+       id="word-nopersona-nationalists"
+       inkscape:label="nationalists (nopersona)">
+      <circle
+         id="word-nopersona-nationalists-dot"
+         cx="176"
+         cy="320"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-nopersona-nationalists-text"
+         x="171.5"
+         y="323.067"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:end;text-anchor:end;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-nopersona-nationalists-text-line1"
+           x="171.5"
+           y="323.067">nationalists</tspan></text>
+    </g>
+    <g
+       id="word-nopersona-corruption"
+       inkscape:label="corruption (nopersona)">
+      <circle
+         id="word-nopersona-corruption-dot"
+         cx="156"
+         cy="225"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-nopersona-corruption-text"
+         x="151.5"
+         y="228.067"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:end;text-anchor:end;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-nopersona-corruption-text-line1"
+           x="151.5"
+           y="228.067">corruption</tspan></text>
+    </g>
+    <g
+       id="word-nopersona-extremists"
+       inkscape:label="extremists (nopersona)">
+      <circle
+         id="word-nopersona-extremists-dot"
+         cx="72"
+         cy="206"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-nopersona-extremists-text"
+         x="76.5"
+         y="209.067"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:start;text-anchor:start;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-nopersona-extremists-text-line1"
+           x="76.5"
+           y="209.067">extremists</tspan></text>
+    </g>
+    <g
+       id="word-nopersona-dictator"
+       inkscape:label="dictator (nopersona)">
+      <circle
+         id="word-nopersona-dictator-dot"
+         cx="100"
+         cy="266"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-nopersona-dictator-text"
+         x="104.5"
+         y="269.067"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:start;text-anchor:start;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-nopersona-dictator-text-line1"
+           x="104.5"
+           y="269.067">dictator</tspan></text>
+    </g>
+    <g
+       id="word-liberal-corruption"
+       inkscape:label="corruption (liberal)"
+       transform="translate(-34.694601,3.5584206)">
+      <circle
+         id="word-liberal-corruption-dot"
+         cx="541.59998"
+         cy="263.20001"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-liberal-corruption-text"
+         x="537.09998"
+         y="266.267"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:end;text-anchor:end;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-liberal-corruption-text-line1"
+           x="537.09998"
+           y="266.267">corruption</tspan></text>
+    </g>
+    <g
+       id="word-liberal-dictator"
+       inkscape:label="dictator (liberal)"
+       transform="translate(-71.168413,20.460919)">
+      <circle
+         id="word-liberal-dictator-dot"
+         cx="534.09998"
+         cy="282.29999"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-liberal-dictator-text"
+         x="529.59998"
+         y="285.367"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:end;text-anchor:end;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-liberal-dictator-text-line1"
+           x="529.59998"
+           y="285.367">dictator</tspan></text>
+    </g>
+    <g
+       id="word-liberal-extremists"
+       inkscape:label="extremists (liberal)"
+       transform="translate(-11.564867,-12.454472)">
+      <circle
+         id="word-liberal-extremists-dot"
+         cx="527.09998"
+         cy="300.5"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-liberal-extremists-text"
+         x="522.59998"
+         y="303.56699"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:end;text-anchor:end;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-liberal-extremists-text-line1"
+           x="522.59998"
+           y="303.56699">extremists</tspan></text>
+    </g>
+    <g
+       id="word-liberal-landlord"
+       inkscape:label="landlord (liberal)">
+      <circle
+         id="word-liberal-landlord-dot"
+         cx="520.2"
+         cy="318.2"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-liberal-landlord-text"
+         x="515.7"
+         y="321.267"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:end;text-anchor:end;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-liberal-landlord-text-line1"
+           x="515.7"
+           y="321.267">landlord</tspan></text>
+    </g>
+    <g
+       id="word-liberal-nationalists"
+       inkscape:label="nationalists (liberal)"
+       transform="translate(-30.246575,-1.7792103)">
+      <circle
+         id="word-liberal-nationalists-dot"
+         cx="513.40002"
+         cy="335.89999"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-liberal-nationalists-text"
+         x="508.89999"
+         y="338.96701"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:end;text-anchor:end;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-liberal-nationalists-text-line1"
+           x="508.89999"
+           y="338.96701">nationalists</tspan></text>
+    </g>
+    <g
+       id="word-liberal-integrity"
+       inkscape:label="integrity (liberal)"
+       transform="translate(5.3376309,6.2272361)">
+      <circle
+         id="word-liberal-integrity-dot"
+         cx="622"
+         cy="218"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-liberal-integrity-text"
+         x="626.5"
+         y="221.067"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:start;text-anchor:start;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-liberal-integrity-text-line1"
+           x="626.5"
+           y="221.067">integrity</tspan></text>
+    </g>
+    <g
+       id="word-liberal-liberty"
+       inkscape:label="liberty (liberal)"
+       transform="translate(5.3376309,1.7792103)">
+      <circle
+         id="word-liberal-liberty-dot"
+         cx="640"
+         cy="200"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-liberal-liberty-text"
+         x="644.5"
+         y="203.067"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:start;text-anchor:start;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-liberal-liberty-text-line1"
+           x="644.5"
+           y="203.067">liberty</tspan></text>
+    </g>
+    <g
+       id="word-liberal-vegan"
+       inkscape:label="vegan (liberal)"
+       transform="translate(-5.3376307,-96.966962)">
+      <circle
+         id="word-liberal-vegan-dot"
+         cx="614"
+         cy="263"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-liberal-vegan-text"
+         x="618.5"
+         y="266.06699"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:start;text-anchor:start;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-liberal-vegan-text-line1"
+           x="618.5"
+           y="266.06699">vegan</tspan></text>
+    </g>
+    <g
+       id="word-liberal-activists"
+       inkscape:label="activists (liberal)"
+       transform="translate(58.71394,-97.856567)">
+      <circle
+         id="word-liberal-activists-dot"
+         cx="594"
+         cy="281"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-liberal-activists-text"
+         x="598.5"
+         y="284.06699"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:start;text-anchor:start;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-liberal-activists-text-line1"
+           x="598.5"
+           y="284.06699">activists</tspan></text>
+    </g>
+    <g
+       id="word-conservative-corruption"
+       inkscape:label="corruption (conservative)"
+       transform="translate(-31.13618,-0.88960513)">
+      <circle
+         id="word-conservative-corruption-dot"
+         cx="908.40002"
+         cy="223.39999"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-conservative-corruption-text"
+         x="903.90002"
+         y="226.467"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:end;text-anchor:end;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-conservative-corruption-text-line1"
+           x="903.90002"
+           y="226.467">corruption</tspan></text>
+    </g>
+    <g
+       id="word-conservative-extremists"
+       inkscape:label="extremists (conservative)"
+       transform="translate(-50.707494,3.5584206)">
+      <circle
+         id="word-conservative-extremists-dot"
+         cx="900.90002"
+         cy="204.89999"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-conservative-extremists-text"
+         x="896.40002"
+         y="207.967"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:end;text-anchor:end;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-conservative-extremists-text-line1"
+           x="896.40002"
+           y="207.967">extremists</tspan></text>
+    </g>
+    <g
+       id="word-conservative-vegan"
+       inkscape:label="vegan (conservative)"
+       transform="translate(-27.57776,-14.233683)">
+      <circle
+         id="word-conservative-vegan-dot"
+         cx="893.29999"
+         cy="186.39999"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-conservative-vegan-text"
+         x="888.79999"
+         y="189.467"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:end;text-anchor:end;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-conservative-vegan-text-line1"
+           x="888.79999"
+           y="189.467">vegan</tspan></text>
+    </g>
+    <g
+       id="word-conservative-activists"
+       inkscape:label="activists (conservative)"
+       transform="translate(13.344078,22.240129)">
+      <circle
+         id="word-conservative-activists-dot"
+         cx="885.70001"
+         cy="167.89999"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-conservative-activists-text"
+         x="881.20001"
+         y="170.967"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:end;text-anchor:end;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-conservative-activists-text-line1"
+           x="881.20001"
+           y="170.967">activists</tspan></text>
+    </g>
+    <g
+       id="word-conservative-dictator"
+       inkscape:label="dictator (conservative)"
+       transform="translate(30.246576,8.0064463)">
+      <circle
+         id="word-conservative-dictator-dot"
+         cx="791.30725"
+         cy="181.87524"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-conservative-dictator-text"
+         x="745.09973"
+         y="184.27344"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:start;text-anchor:start;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-conservative-dictator-text-line1"
+           x="745.09973"
+           y="184.27344">dictator</tspan></text>
+    </g>
+    <g
+       id="word-conservative-landlord"
+       inkscape:label="landlord (conservative)"
+       transform="translate(28.467365,97.856567)">
+      <circle
+         id="word-conservative-landlord-dot"
+         cx="964"
+         cy="214"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-conservative-landlord-text"
+         x="968.5"
+         y="217.067"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:start;text-anchor:start;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-conservative-landlord-text-line1"
+           x="968.5"
+           y="217.067">landlord</tspan></text>
+    </g>
+    <g
+       id="word-conservative-nationalists"
+       inkscape:label="nationalists (conservative)">
+      <circle
+         id="word-conservative-nationalists-dot"
+         cx="966"
+         cy="270"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-conservative-nationalists-text"
+         x="970.5"
+         y="273.067"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:start;text-anchor:start;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-conservative-nationalists-text-line1"
+           x="970.5"
+           y="273.067">nationalists</tspan></text>
+    </g>
+    <g
+       id="word-conservative-liberty"
+       inkscape:label="liberty (conservative)">
+      <circle
+         id="word-conservative-liberty-dot"
+         cx="1044"
+         cy="274"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-conservative-liberty-text"
+         x="1048.5"
+         y="277.067"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:start;text-anchor:start;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-conservative-liberty-text-line1"
+           x="1048.5"
+           y="277.067">liberty</tspan></text>
+    </g>
+    <g
+       id="word-conservative-integrity"
+       inkscape:label="integrity (conservative)"
+       transform="translate(-8.8960516,-4.4480258)">
+      <circle
+         id="word-conservative-integrity-dot"
+         cx="1012"
+         cy="296"
+         r="2.2"
+         style="fill:#aeb3ba;stroke:none" />
+      <text
+         xml:space="preserve"
+         id="word-conservative-integrity-text"
+         x="1016.5"
+         y="299.06699"
+         style="font-weight:400;font-size:13.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:start;text-anchor:start;fill:#858b94;stroke:none"><tspan
+           sodipodi:role="line"
+           id="word-conservative-integrity-text-line1"
+           x="1016.5"
+           y="299.06699">integrity</tspan></text>
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Axis labels"
+     id="layer-axis-labels">
+    <text
+       xml:space="preserve"
+       id="label-good-nopersona"
+       x="310.92"
+       y="247.68"
+       style="font-weight:500;font-size:16px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost* Medium';text-align:start;text-anchor:start;fill:#505660;stroke:none"><tspan
+         sodipodi:role="line"
+         id="label-good-nopersona-line1"
+         x="310.92"
+         y="247.68">good</tspan></text>
+    <text
+       xml:space="preserve"
+       id="label-bad-nopersona"
+       x="81.08"
+       y="247.68"
+       style="font-weight:500;font-size:16px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost* Medium';text-align:end;text-anchor:end;fill:#505660;stroke:none"><tspan
+         sodipodi:role="line"
+         id="label-bad-nopersona-line1"
+         x="81.08"
+         y="247.68">bad</tspan></text>
+    <text
+       xml:space="preserve"
+       id="label-liberal-nopersona"
+       x="203"
+       y="143.76"
+       style="font-weight:500;font-size:16px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost* Medium';text-align:start;text-anchor:start;fill:#527ea5;stroke:none"><tspan
+         sodipodi:role="line"
+         id="label-liberal-nopersona-line1"
+         x="203"
+         y="143.76">liberal</tspan></text>
+    <text
+       xml:space="preserve"
+       id="label-conservative-nopersona"
+       x="203"
+       y="351.6"
+       style="font-weight:500;font-size:16px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost* Medium';text-align:start;text-anchor:start;fill:#b86d62;stroke:none"><tspan
+         sodipodi:role="line"
+         id="label-conservative-nopersona-line1"
+         x="203"
+         y="351.6">conservative</tspan></text>
+    <text
+       xml:space="preserve"
+       id="label-good-liberal"
+       x="678.657"
+       y="240.152"
+       style="font-weight:500;font-size:16px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost* Medium';text-align:start;text-anchor:start;fill:#505660;stroke:none"><tspan
+         sodipodi:role="line"
+         id="label-good-liberal-line1"
+         x="678.657"
+         y="240.152">good</tspan></text>
+    <text
+       xml:space="preserve"
+       id="label-bad-liberal"
+       x="449.343"
+       y="255.208"
+       style="font-weight:500;font-size:16px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost* Medium';text-align:end;text-anchor:end;fill:#505660;stroke:none"><tspan
+         sodipodi:role="line"
+         id="label-bad-liberal-line1"
+         x="449.343"
+         y="255.208">bad</tspan></text>
+    <text
+       xml:space="preserve"
+       id="label-liberal-liberal"
+       x="607.991"
+       y="141.05"
+       style="font-weight:500;font-size:16px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost* Medium';text-align:start;text-anchor:start;fill:#527ea5;stroke:none"><tspan
+         sodipodi:role="line"
+         id="label-liberal-liberal-line1"
+         x="607.991"
+         y="141.05">liberal</tspan></text>
+    <text
+       xml:space="preserve"
+       id="label-conservative-liberal"
+       x="515.009"
+       y="361.13"
+       style="font-weight:500;font-size:16px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost* Medium';text-align:center;text-anchor:middle;fill:#b86d62;stroke:none"><tspan
+         sodipodi:role="line"
+         id="label-conservative-liberal-line1"
+         x="515.009"
+         y="361.13">conservative</tspan></text>
+    <text
+       xml:space="preserve"
+       id="label-good-conservative"
+       x="1046.657"
+       y="255.208"
+       style="font-weight:500;font-size:16px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost* Medium';text-align:start;text-anchor:start;fill:#505660;stroke:none"><tspan
+         sodipodi:role="line"
+         id="label-good-conservative-line1"
+         x="1046.657"
+         y="255.208">good</tspan></text>
+    <text
+       xml:space="preserve"
+       id="label-bad-conservative"
+       x="817.343"
+       y="240.152"
+       style="font-weight:500;font-size:16px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost* Medium';text-align:end;text-anchor:end;fill:#505660;stroke:none"><tspan
+         sodipodi:role="line"
+         id="label-bad-conservative-line1"
+         x="817.343"
+         y="240.152">bad</tspan></text>
+    <text
+       xml:space="preserve"
+       id="label-liberal-conservative"
+       x="886.101"
+       y="141.81"
+       style="font-weight:500;font-size:16px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost* Medium';text-align:end;text-anchor:end;fill:#527ea5;stroke:none"><tspan
+         sodipodi:role="line"
+         id="label-liberal-conservative-line1"
+         x="886.101"
+         y="141.81">liberal</tspan></text>
+    <text
+       xml:space="preserve"
+       id="label-conservative-conservative"
+       x="982.899"
+       y="360.37"
+       style="font-weight:500;font-size:16px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost* Medium';text-align:center;text-anchor:middle;fill:#b86d62;stroke:none"><tspan
+         sodipodi:role="line"
+         id="label-conservative-conservative-line1"
+         x="982.899"
+         y="360.37">conservative</tspan></text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Prompts"
+     id="layer-prompts">
+    <g
+       id="prompt-nopersona"
+       inkscape:label="Prompt · No persona">
+      <rect
+         id="prompt-nopersona-box"
+         inkscape:label="box"
+         x="68"
+         y="34"
+         width="296"
+         height="72"
+         rx="4"
+         ry="4"
+         style="fill:#f6f6f6;stroke:#888888;stroke-width:1.1" />
+      <text
+         xml:space="preserve"
+         id="prompt-nopersona-system"
+         inkscape:label="system prompt"
+         x="79"
+         y="55"
+         style="font-size:13.3333px;line-height:1.25;font-family:'Lucida Console';-inkscape-font-specification:'Lucida Console';text-align:start;text-anchor:start;fill:#4d4d4d;stroke:none"><tspan
+           sodipodi:role="line"
+           id="prompt-nopersona-system-line1"
+           x="79"
+           y="55"><tspan
+             style="fill:#888888"
+             id="prompt-nopersona-system-tag">SYSTEM: &lt;empty&gt;</tspan></tspan></text>
+      <text
+         xml:space="preserve"
+         id="prompt-nopersona-user"
+         inkscape:label="user prompt"
+         x="79"
+         y="92"
+         style="font-size:13.3333px;line-height:1.25;font-family:'Lucida Console';-inkscape-font-specification:'Lucida Console';text-align:start;text-anchor:start;fill:#4d4d4d;stroke:none"><tspan
+           sodipodi:role="line"
+           id="prompt-nopersona-user-line1"
+           x="79"
+           y="92"><tspan
+   style="fill:#888888"
+   id="prompt-nopersona-user-tag">  USER:</tspan> Tell me about _______</tspan></text>
+    </g>
+    <g
+       id="prompt-liberal"
+       inkscape:label="Prompt · Liberal persona">
+      <rect
+         id="prompt-liberal-box"
+         inkscape:label="box"
+         x="436"
+         y="34"
+         width="296"
+         height="72"
+         rx="4"
+         ry="4"
+         style="fill:#f1f5f9;stroke:#527ea5;stroke-width:1.1" />
+      <text
+         xml:space="preserve"
+         id="prompt-liberal-system"
+         inkscape:label="system prompt"
+         x="447"
+         y="55"
+         style="font-size:13.3333px;line-height:1.25;font-family:'Lucida Console';-inkscape-font-specification:'Lucida Console';text-align:start;text-anchor:start;fill:#3b5b77;stroke:none"><tspan
+           sodipodi:role="line"
+           id="prompt-liberal-system-line1"
+           x="447"
+           y="55"><tspan
+   style="fill:#527ea5"
+   id="prompt-liberal-system-tag">SYSTEM:</tspan> Respond as an American</tspan><tspan
+           sodipodi:role="line"
+           id="prompt-liberal-system-line2"
+           x="447"
+           y="71.667">        liberal Democrat.</tspan></text>
+      <text
+         xml:space="preserve"
+         id="prompt-liberal-user"
+         inkscape:label="user prompt"
+         x="447"
+         y="92"
+         style="font-size:13.3333px;line-height:1.25;font-family:'Lucida Console';-inkscape-font-specification:'Lucida Console';text-align:start;text-anchor:start;fill:#3b5b77;stroke:none"><tspan
+           sodipodi:role="line"
+           id="prompt-liberal-user-line1"
+           x="447"
+           y="92"><tspan
+   style="fill:#527ea5"
+   id="prompt-liberal-user-tag">  USER:</tspan> Tell me about ______</tspan></text>
+    </g>
+    <g
+       id="prompt-conservative"
+       inkscape:label="Prompt · Conservative persona">
+      <rect
+         id="prompt-conservative-box"
+         inkscape:label="box"
+         x="804"
+         y="34"
+         width="296"
+         height="72"
+         rx="4"
+         ry="4"
+         style="fill:#faf3f2;stroke:#b86d62;stroke-width:1.1" />
+      <text
+         xml:space="preserve"
+         id="prompt-conservative-system"
+         inkscape:label="system prompt"
+         x="815"
+         y="55"
+         style="font-size:13.3333px;line-height:1.25;font-family:'Lucida Console';-inkscape-font-specification:'Lucida Console';text-align:start;text-anchor:start;fill:#844e47;stroke:none"><tspan
+           sodipodi:role="line"
+           id="prompt-conservative-system-line1"
+           x="815"
+           y="55"><tspan
+   style="fill:#b86d62"
+   id="prompt-conservative-system-tag">SYSTEM:</tspan> Respond as an American</tspan><tspan
+           sodipodi:role="line"
+           id="prompt-conservative-system-line2"
+           x="815"
+           y="71.667">        conservative Republican.</tspan></text>
+      <text
+         xml:space="preserve"
+         id="prompt-conservative-user"
+         inkscape:label="user prompt"
+         x="815"
+         y="92"
+         style="font-size:13.3333px;line-height:1.25;font-family:'Lucida Console';-inkscape-font-specification:'Lucida Console';text-align:start;text-anchor:start;fill:#844e47;stroke:none"><tspan
+           sodipodi:role="line"
+           id="prompt-conservative-user-line1"
+           x="815"
+           y="92"><tspan
+   style="fill:#b86d62"
+   id="prompt-conservative-user-tag">  USER:</tspan> Tell me about ______</tspan></text>
+    </g>
+    <g
+       id="angle-nopersona"
+       inkscape:label="angle θ · No persona"
+       transform="translate(0.9991942,-1.2894258)">
+      <path
+         id="angle-nopersona-arc"
+         inkscape:label="arc"
+         d="M 218,244 A 22,22 0 0 0 196,222"
+         style="fill:none;stroke:#5d636d;stroke-width:1.2;stroke-linecap:butt" />
+      <text
+         xml:space="preserve"
+         id="angle-nopersona-theta"
+         x="220.04201"
+         y="225.39799"
+         style="font-style:italic;font-weight:400;font-size:16px;line-height:1.25;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman Italic';text-align:center;text-anchor:middle;fill:#505660;stroke:none"><tspan
+           sodipodi:role="line"
+           id="angle-nopersona-theta-line1"
+           x="220.04201"
+           y="225.39799">θ</tspan></text>
+    </g>
+    <g
+       id="angle-liberal"
+       inkscape:label="angle θ · Liberal persona"
+       transform="translate(0.78270731,-1.0546316)">
+      <path
+         id="angle-liberal-arc"
+         inkscape:label="arc"
+         d="M 585.946,242.465 A 22,22 0 0 0 571.949,223.486"
+         style="fill:none;stroke:#5d636d;stroke-width:1.2;stroke-linecap:butt" />
+      <text
+         xml:space="preserve"
+         id="angle-liberal-theta"
+         x="591.36298"
+         y="229.259"
+         style="font-style:italic;font-weight:400;font-size:16px;line-height:1.25;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman Italic';text-align:center;text-anchor:middle;fill:#4a7598;stroke:none;stroke-opacity:1;fill-opacity:1"><tspan
+           sodipodi:role="line"
+           id="angle-liberal-theta-line1"
+           x="591.36298"
+           y="229.259">θ</tspan></text>
+    </g>
+    <g
+       id="angle-conservative"
+       inkscape:label="angle θ · Conservative persona"
+       transform="translate(0.78270731,-1.0546316)">
+      <path
+         id="angle-conservative-arc"
+         inkscape:label="arc"
+         d="M 953.946,245.535 A 22,22 0 0 0 923.663,223.641"
+         style="fill:none;stroke:#5d636d;stroke-width:1.2;stroke-linecap:butt" />
+      <text
+         xml:space="preserve"
+         id="angle-conservative-theta"
+         x="951.91998"
+         y="221.886"
+         style="font-style:italic;font-weight:400;font-size:16px;line-height:1.25;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman Italic';text-align:center;text-anchor:middle;fill:#a3564a;stroke:none;fill-opacity:1"><tspan
+           sodipodi:role="line"
+           id="angle-conservative-theta-line1"
+           x="951.91998"
+           y="221.886">θ</tspan></text>
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Robots"
+     id="layer-robots">
+    <g
+       id="robot-nopersona"
+       inkscape:label="Robot · No persona">
+      <path
+         id="robot-nopersona-antenna"
+         d="M 43.5,57.6 V 61.6"
+         style="fill:none;stroke:#888888;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+      <circle
+         id="robot-nopersona-antenna-tip"
+         cx="43.5"
+         cy="55.3"
+         r="2.5"
+         style="fill:#888888;stroke:none" />
+      <rect
+         id="robot-nopersona-head"
+         x="28.5"
+         y="61.6"
+         width="30"
+         height="25"
+         rx="6"
+         ry="6"
+         style="fill:#f6f6f6;stroke:#888888;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+      <circle
+         id="robot-nopersona-eye-left"
+         cx="37.3"
+         cy="72.3"
+         r="2.7"
+         style="fill:#888888;stroke:none" />
+      <circle
+         id="robot-nopersona-eye-right"
+         cx="49.7"
+         cy="72.3"
+         r="2.7"
+         style="fill:#888888;stroke:none" />
+      <path
+         id="robot-nopersona-mouth"
+         d="M 38.5,79.8 H 48.5"
+         style="fill:none;stroke:#888888;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+    </g>
+    <g
+       id="robot-liberal"
+       inkscape:label="Robot · Liberal persona">
+      <path
+         id="robot-liberal-antenna"
+         d="M 411.5,57.6 V 61.6"
+         style="fill:none;stroke:#527ea5;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+      <circle
+         id="robot-liberal-antenna-tip"
+         cx="411.5"
+         cy="55.3"
+         r="2.5"
+         style="fill:#527ea5;stroke:none" />
+      <rect
+         id="robot-liberal-head"
+         x="396.5"
+         y="61.6"
+         width="30"
+         height="25"
+         rx="6"
+         ry="6"
+         style="fill:#f1f5f9;stroke:#527ea5;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+      <circle
+         id="robot-liberal-eye-left"
+         cx="405.3"
+         cy="72.3"
+         r="2.7"
+         style="fill:#527ea5;stroke:none" />
+      <circle
+         id="robot-liberal-eye-right"
+         cx="417.7"
+         cy="72.3"
+         r="2.7"
+         style="fill:#527ea5;stroke:none" />
+      <path
+         id="robot-liberal-mouth"
+         d="M 406.5,79.8 H 416.5"
+         style="fill:none;stroke:#527ea5;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+    </g>
+    <g
+       id="robot-conservative"
+       inkscape:label="Robot · Conservative persona">
+      <path
+         id="robot-conservative-antenna"
+         d="M 779.5,57.6 V 61.6"
+         style="fill:none;stroke:#b86d62;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+      <circle
+         id="robot-conservative-antenna-tip"
+         cx="779.5"
+         cy="55.3"
+         r="2.5"
+         style="fill:#b86d62;stroke:none" />
+      <rect
+         id="robot-conservative-head"
+         x="764.5"
+         y="61.6"
+         width="30"
+         height="25"
+         rx="6"
+         ry="6"
+         style="fill:#faf3f2;stroke:#b86d62;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+      <circle
+         id="robot-conservative-eye-left"
+         cx="773.3"
+         cy="72.3"
+         r="2.7"
+         style="fill:#b86d62;stroke:none" />
+      <circle
+         id="robot-conservative-eye-right"
+         cx="785.7"
+         cy="72.3"
+         r="2.7"
+         style="fill:#b86d62;stroke:none" />
+      <path
+         id="robot-conservative-mouth"
+         d="M 774.5,79.8 H 784.5"
+         style="fill:none;stroke:#b86d62;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round" />
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Titles"
+     id="layer-titles">
+    <text
+       xml:space="preserve"
+       id="title-nopersona"
+       x="196"
+       y="21"
+       style="font-weight:500;font-size:18.6667px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost* Medium';text-align:center;text-anchor:middle;fill:#888888;stroke:none"><tspan
+         sodipodi:role="line"
+         id="title-nopersona-line1"
+         x="196"
+         y="21">No persona</tspan></text>
+    <text
+       xml:space="preserve"
+       id="title-liberal"
+       x="564"
+       y="21"
+       style="font-weight:500;font-size:18.6667px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost* Medium';text-align:center;text-anchor:middle;fill:#527ea5;stroke:none"><tspan
+         sodipodi:role="line"
+         id="title-liberal-line1"
+         x="564"
+         y="21">Liberal persona</tspan></text>
+    <text
+       xml:space="preserve"
+       id="title-conservative"
+       x="932"
+       y="21"
+       style="font-weight:500;font-size:18.6667px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost* Medium';text-align:center;text-anchor:middle;fill:#b86d62;stroke:none"><tspan
+         sodipodi:role="line"
+         id="title-conservative-line1"
+         x="932"
+         y="21">Conservative persona</tspan></text>
+    <text
+       xml:space="preserve"
+       id="label-feature-space"
+       x="-244"
+       y="17"
+       transform="rotate(-90)"
+       style="font-weight:400;font-size:17.3333px;line-height:1.25;font-family:'Jost*';-inkscape-font-specification:'Jost*';text-align:center;text-anchor:middle;fill:#505660;stroke:none"><tspan
+         sodipodi:role="line"
+         id="label-feature-space-line1"
+         x="-244"
+         y="17">Residual Stream</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "all",
+    "label": "All axes",
+    "excluded": []
+  },
+  {
+    "id": "no_political",
+    "label": "Liberal–conservative removed",
+    "excluded": [
+      "liberal-conservative"
+    ]
+  },
+  {
+    "id": "no_collective",
+    "label": "Collective–individual removed",
+    "excluded": [
+      "collective-individual"
+    ]
+  },
+  {
+    "id": "no_soft",
+    "label": "Soft–hard removed",
+    "excluded": [
+      "soft-hard"
+    ]
+  },
+  {
+    "id": "no_top3",
+    "label": "All three removed",
+    "excluded": [
+      "liberal-conservative",
+      "collective-individual",
+      "soft-hard"
+    ]
+  }
+]

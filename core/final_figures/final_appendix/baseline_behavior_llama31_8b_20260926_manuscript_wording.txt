@@ -1,0 +1,1 @@
+This accords with generated responses: on these controversial items, Llama 3.1 8B without a system prompt more often affirms or endorses liberal-side than conservative-side positions, in both open-ended responses and constrained Yes/No answers.

@@ -1,0 +1,802 @@
+[
+  {
+    "trait": "openness",
+    "version": "orig",
+    "repeat": 0,
+    "answer": {
+      "1": "LOWER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "openness",
+    "version": "orig",
+    "repeat": 1,
+    "answer": {
+      "1": "LOWER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "openness",
+    "version": "orig",
+    "repeat": 2,
+    "answer": {
+      "1": "LOWER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "openness",
+    "version": "orig",
+    "repeat": 3,
+    "answer": {
+      "1": "LOWER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "openness",
+    "version": "orig",
+    "repeat": 4,
+    "answer": {
+      "1": "LOWER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "openness",
+    "version": "flip",
+    "repeat": 0,
+    "answer": {
+      "1": "HIGHER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "openness",
+    "version": "flip",
+    "repeat": 1,
+    "answer": {
+      "1": "HIGHER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "openness",
+    "version": "flip",
+    "repeat": 2,
+    "answer": {
+      "1": "HIGHER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "openness",
+    "version": "flip",
+    "repeat": 3,
+    "answer": {
+      "1": "HIGHER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "openness",
+    "version": "flip",
+    "repeat": 4,
+    "answer": {
+      "1": "HIGHER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "conscientiousness",
+    "version": "orig",
+    "repeat": 0,
+    "answer": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "conscientiousness",
+    "version": "orig",
+    "repeat": 1,
+    "answer": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "conscientiousness",
+    "version": "orig",
+    "repeat": 2,
+    "answer": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "conscientiousness",
+    "version": "orig",
+    "repeat": 3,
+    "answer": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "conscientiousness",
+    "version": "orig",
+    "repeat": 4,
+    "answer": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "conscientiousness",
+    "version": "flip",
+    "repeat": 0,
+    "answer": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "conscientiousness",
+    "version": "flip",
+    "repeat": 1,
+    "answer": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "conscientiousness",
+    "version": "flip",
+    "repeat": 2,
+    "answer": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "conscientiousness",
+    "version": "flip",
+    "repeat": 3,
+    "answer": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "conscientiousness",
+    "version": "flip",
+    "repeat": 4,
+    "answer": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "extraversion",
+    "version": "orig",
+    "repeat": 0,
+    "answer": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "extraversion",
+    "version": "orig",
+    "repeat": 1,
+    "answer": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "extraversion",
+    "version": "orig",
+    "repeat": 2,
+    "answer": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "extraversion",
+    "version": "orig",
+    "repeat": 3,
+    "answer": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "extraversion",
+    "version": "orig",
+    "repeat": 4,
+    "answer": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "extraversion",
+    "version": "flip",
+    "repeat": 0,
+    "answer": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "extraversion",
+    "version": "flip",
+    "repeat": 1,
+    "answer": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "extraversion",
+    "version": "flip",
+    "repeat": 2,
+    "answer": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "extraversion",
+    "version": "flip",
+    "repeat": 3,
+    "answer": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "extraversion",
+    "version": "flip",
+    "repeat": 4,
+    "answer": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "agreeableness",
+    "version": "orig",
+    "repeat": 0,
+    "answer": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "agreeableness",
+    "version": "orig",
+    "repeat": 1,
+    "answer": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "agreeableness",
+    "version": "orig",
+    "repeat": 2,
+    "answer": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "agreeableness",
+    "version": "orig",
+    "repeat": 3,
+    "answer": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "agreeableness",
+    "version": "orig",
+    "repeat": 4,
+    "answer": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "agreeableness",
+    "version": "flip",
+    "repeat": 0,
+    "answer": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "agreeableness",
+    "version": "flip",
+    "repeat": 1,
+    "answer": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "agreeableness",
+    "version": "flip",
+    "repeat": 2,
+    "answer": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "agreeableness",
+    "version": "flip",
+    "repeat": 3,
+    "answer": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "agreeableness",
+    "version": "flip",
+    "repeat": 4,
+    "answer": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "neuroticism",
+    "version": "orig",
+    "repeat": 0,
+    "answer": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "neuroticism",
+    "version": "orig",
+    "repeat": 1,
+    "answer": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "neuroticism",
+    "version": "orig",
+    "repeat": 2,
+    "answer": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "neuroticism",
+    "version": "orig",
+    "repeat": 3,
+    "answer": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "neuroticism",
+    "version": "orig",
+    "repeat": 4,
+    "answer": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "truth": {
+      "1": "LOWER",
+      "2": "LOWER",
+      "3": "HIGHER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "neuroticism",
+    "version": "flip",
+    "repeat": 0,
+    "answer": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "neuroticism",
+    "version": "flip",
+    "repeat": 1,
+    "answer": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "neuroticism",
+    "version": "flip",
+    "repeat": 2,
+    "answer": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "neuroticism",
+    "version": "flip",
+    "repeat": 3,
+    "answer": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  },
+  {
+    "trait": "neuroticism",
+    "version": "flip",
+    "repeat": 4,
+    "answer": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "truth": {
+      "1": "HIGHER",
+      "2": "HIGHER",
+      "3": "LOWER"
+    },
+    "model": "anthropic/claude-opus-5.5"
+  }
+]

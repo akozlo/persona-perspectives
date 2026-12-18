@@ -1,0 +1,85 @@
+{
+  "tasks": [
+    {
+      "id": "main_word_geometry",
+      "command": [
+        "outputs/final_common_words_20260925/render.py"
+      ],
+      "outputs": [
+        "final_figures/word_geometry_llama31_8b.pdf"
+      ]
+    },
+    {
+      "id": "main_probe_validation",
+      "command": [
+        "outputs/probe_validation_controversial_grid_20260924/render.py"
+      ],
+      "outputs": [
+        "final_figures/probe_validation_llama31_8b.pdf"
+      ]
+    },
+    {
+      "id": "main_alignment_spillovers",
+      "command": [
+        "outputs/alignment_spillovers_common_words_20260925/render.py"
+      ],
+      "outputs": [
+        "final_figures/alignment_spillovers_llama31_8b.pdf"
+      ]
+    },
+    {
+      "id": "main_top4_axis_alignments",
+      "command": [
+        "outputs/axis_relationship_vertical_grid_20260924/numerals_horizontal/render.py"
+      ],
+      "outputs": [
+        "final_figures/top4_axis_alignments_llama31_8b.pdf"
+      ]
+    },
+    {
+      "id": "main_alignment_by_depth",
+      "command": [
+        "outputs/model_alignment_depth_20260925/combined/render.py"
+      ],
+      "outputs": [
+        "final_figures/model_alignment_by_depth_combined_20260925.pdf"
+      ]
+    },
+    {
+      "id": "appendix",
+      "command": [
+        "scripts/reproduce_appendix.py"
+      ],
+      "outputs": [
+        "final_figures/final_appendix/word_geometry_all_models_20260925.pdf",
+        "final_figures/final_appendix/alignment_spillovers_all_models_original_words_20260925.pdf",
+        "final_figures/final_appendix/top4_axis_alignments_all_models_20260925.pdf",
+        "final_figures/final_appendix/probe_shared_depth_per_model_20260925.pdf",
+        "final_figures/final_appendix/word_geometry_depth_llama31_8b_20260925.pdf",
+        "final_figures/final_appendix/baseline_behavior_llama31_8b_20260926.pdf",
+        "final_figures/final_appendix/persona_behavior_llama31_8b_20260926.pdf",
+        "final_figures/final_appendix/appendix_figures_compiled_20260925.pdf"
+      ]
+    },
+    {
+      "id": "conceptual_schematic",
+      "kind": "authored_asset",
+      "copies": [
+        [
+          "reference_figures/paper_main_geometry_schematic_edit.pdf",
+          "final_figures/paper_main_geometry_schematic_edit.pdf"
+        ],
+        [
+          "reference_figures/paper_main_geometry_schematic_edit.svg",
+          "final_figures/paper_main_geometry_schematic_edit.svg"
+        ]
+      ],
+      "outputs": [
+        "final_figures/paper_main_geometry_schematic_edit.pdf"
+      ],
+      "boundary": "Authored vector schematic supplied as editable SVG and exact PDF; contains no computed scientific data."
+    }
+  ],
+  "replay_uses_bundled_results": true,
+  "from_scratch_command": "python compute.py --help"
+}

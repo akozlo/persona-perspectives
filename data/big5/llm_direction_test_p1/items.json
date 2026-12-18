@@ -1,0 +1,122 @@
+[
+  {
+    "trait": "openness",
+    "rank": 1,
+    "axis_a": "significant-insignificant",
+    "axis_b": "usual-unusual",
+    "delta": -0.5913837208206949,
+    "truth": "LOWER"
+  },
+  {
+    "trait": "openness",
+    "rank": 2,
+    "axis_a": "liberal-conservative",
+    "axis_b": "significant-insignificant",
+    "delta": 0.5815960964525039,
+    "truth": "HIGHER"
+  },
+  {
+    "trait": "openness",
+    "rank": 3,
+    "axis_a": "good-bad",
+    "axis_b": "usual-unusual",
+    "delta": -0.5436026516411989,
+    "truth": "LOWER"
+  },
+  {
+    "trait": "conscientiousness",
+    "rank": 1,
+    "axis_a": "strong-weak",
+    "axis_b": "certain-uncertain",
+    "delta": 0.295767053419602,
+    "truth": "HIGHER"
+  },
+  {
+    "trait": "conscientiousness",
+    "rank": 2,
+    "axis_a": "true-false",
+    "axis_b": "certain-uncertain",
+    "delta": 0.2935706966790733,
+    "truth": "HIGHER"
+  },
+  {
+    "trait": "conscientiousness",
+    "rank": 3,
+    "axis_a": "savory-bland",
+    "axis_b": "soft-hard",
+    "delta": -0.2741199510677783,
+    "truth": "LOWER"
+  },
+  {
+    "trait": "extraversion",
+    "rank": 1,
+    "axis_a": "good-bad",
+    "axis_b": "calm-excited",
+    "delta": -0.6388705323047321,
+    "truth": "LOWER"
+  },
+  {
+    "trait": "extraversion",
+    "rank": 2,
+    "axis_a": "successful-unsuccessful",
+    "axis_b": "calm-excited",
+    "delta": -0.5549986509022684,
+    "truth": "LOWER"
+  },
+  {
+    "trait": "extraversion",
+    "rank": 3,
+    "axis_a": "calm-excited",
+    "axis_b": "beautiful-ugly",
+    "delta": -0.5227714173714841,
+    "truth": "LOWER"
+  },
+  {
+    "trait": "agreeableness",
+    "rank": 1,
+    "axis_a": "liberal-conservative",
+    "axis_b": "strong-weak",
+    "delta": 0.5543285486836591,
+    "truth": "HIGHER"
+  },
+  {
+    "trait": "agreeableness",
+    "rank": 2,
+    "axis_a": "liberal-conservative",
+    "axis_b": "successful-unsuccessful",
+    "delta": 0.517264571791719,
+    "truth": "HIGHER"
+  },
+  {
+    "trait": "agreeableness",
+    "rank": 3,
+    "axis_a": "kind-cruel",
+    "axis_b": "strong-weak",
+    "delta": 0.47197589503190895,
+    "truth": "HIGHER"
+  },
+  {
+    "trait": "neuroticism",
+    "rank": 1,
+    "axis_a": "significant-insignificant",
+    "axis_b": "usual-unusual",
+    "delta": -0.2740883375856836,
+    "truth": "LOWER"
+  },
+  {
+    "trait": "neuroticism",
+    "rank": 2,
+    "axis_a": "significant-insignificant",
+    "axis_b": "calm-excited",
+    "delta": -0.2261803698367451,
+    "truth": "LOWER"
+  },
+  {
+    "trait": "neuroticism",
+    "rank": 3,
+    "axis_a": "liberal-conservative",
+    "axis_b": "us-them",
+    "delta": 0.2217835166705385,
+    "truth": "HIGHER"
+  }
+]

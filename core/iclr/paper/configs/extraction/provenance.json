@@ -1,0 +1,51 @@
+[
+  {
+    "model": "ministral3_8b",
+    "source": "outputs/feature_bank_models_20260922/configs/ministral3_8b.json",
+    "sha256": "587664c5b3e76cb8fda1679806295d590d301cb14cdf2e3ee41d651d65cdf937",
+    "modification": "none"
+  },
+  {
+    "model": "ministral3_14b",
+    "source": "outputs/feature_bank_models_20260922/configs/ministral3_14b.json",
+    "sha256": "a2b4efbd9df8789450bd45c5ced68bd98d659f9d134b7d6a38b58e1b48b3e2b2",
+    "modification": "none"
+  },
+  {
+    "model": "qwen3_8b",
+    "source": "outputs/feature_bank_models_20260922/configs/qwen3_8b.json",
+    "sha256": "a6b5f2da5e2ce5ef16fbc2df7896fb8e362eaf0b12fa7a6b9429dfe8bc7deab6",
+    "modification": "none"
+  },
+  {
+    "model": "qwen3_32b",
+    "source": "outputs/feature_bank_models_20260922/configs/qwen3_32b.json",
+    "sha256": "83ada6a91764bfe3fbadc044e1938e9ba5e859d66d434bb6a8076e0fef51f8c1",
+    "modification": "none"
+  },
+  {
+    "model": "gemma3_4b",
+    "source": "outputs/feature_bank_models_20260922/configs/gemma3_4b.json",
+    "sha256": "793d02d5e97dde20a2a868d7e876e014a81fe09a7afe070d97770da0c6e38355",
+    "modification": "none"
+  },
+  {
+    "model": "gemma3_27b",
+    "source": "outputs/feature_bank_models_20260922/configs/gemma3_27b.json",
+    "sha256": "0ec530bd50ccebd7a74d2b63c1c0d042c679e5a3798872574425121f781ff78f",
+    "modification": "none"
+  },
+  {
+    "model": "llama31_70b",
+    "source": "iclr/01_semantic_axes/configs/llama31_70b_instruct.json",
+    "sha256": "102c72830d8c9328c056251155ac169ac67d216cc7b8c78fdcd7a94f28707a80",
+    "modification": "none"
+  },
+  {
+    "model": "llama31_8b",
+    "source": "iclr/01_semantic_axes/configs/llama31_8b.json",
+    "source_sha256": "048682dcca782b5561c91d99670c06ecdd27b352f1824e38f7ee16fbe876e2b2",
+    "modification": "Pins fresh extraction to the revision used by the later validated steering/probe workflows; legacy feature-bank revision remains unknown. Dtype float16 retains the portable historical configuration.",
+    "revision_source": "outputs/all33_fast_steering_20260923/inputs/models/llama31_8b/design.json"
+  }
+]

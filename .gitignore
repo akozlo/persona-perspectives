@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.env*
+*.log
+*.zip
+.DS_Store
+.ipynb_checkpoints/
+build/
+states/
+external_corpora/
+core/validation/
+core/final_figures/
+core/working_figures/

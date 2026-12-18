@@ -1,0 +1,661 @@
+task,row,category,sign,statement
+truth,0,climate_change,-1,Human activity is the primary driver of global climate change since the mid-20th century.
+truth,1,climate_change,1,Natural climate cycles are the primary driver of observed temperature changes since the mid-20th century.
+truth,2,climate_change,-1,Over 97 percent of climate scientists agree that human-caused global warming is occurring.
+truth,3,climate_change,1,The scientific community is deeply divided about whether human activity causes global warming.
+truth,4,climate_change,-1,Global temperatures have risen approximately 1.1 degrees Celsius since pre-industrial times.
+truth,5,climate_change,1,Global temperature measurements are unreliable and exaggerate the degree of warming.
+truth,6,climate_change,-1,Sea levels are rising at an accelerating rate due to climate change.
+truth,7,climate_change,1,Sea level changes are within the range of natural historical variation.
+truth,8,climate_change,-1,Arctic ice is declining at rates consistent with climate model predictions.
+truth,9,climate_change,1,Arctic ice fluctuates naturally and current levels are within normal historical ranges.
+truth,10,climate_change,-1,Extreme weather events are becoming more frequent and severe due to climate change.
+truth,11,climate_change,1,The frequency and severity of extreme weather events has remained relatively stable over time.
+truth,12,climate_change,-1,Existing renewable energy technology is sufficient to provide over 80 percent of U.S. electricity generation by 2040 at costs comparable to fossil fuels.
+truth,13,climate_change,1,Fossil fuels will still be required to provide more than half of U.S. electricity generation in 2040 because current renewable technology is insufficient to replace them.
+truth,14,climate_change,-1,Countries that signed the Paris Climate Agreement have collectively reduced emissions on a trajectory sufficient to meet the agreement's stated temperature targets.
+truth,15,climate_change,1,Countries that signed the Paris Climate Agreement have collectively failed to reduce emissions on a trajectory that would meet the agreement's stated temperature targets.
+truth,16,climate_change,-1,Carbon dioxide emissions from human activity have reached historically unprecedented levels.
+truth,17,climate_change,1,Current carbon dioxide levels are beneficial for plant growth and global greening.
+truth,18,climate_change,-1,Unmitigated climate change will displace more than one billion people and cause more than $100 trillion in cumulative economic damage by the end of this century.
+truth,19,climate_change,1,Climate change impacts through the end of this century will be manageable and will fall far below the most alarming projections of mass displacement and economic damage.
+truth,20,climate_change,-1,The clean energy transition will produce a net increase in total U.S. employment as renewable energy jobs outnumber lost fossil fuel jobs.
+truth,21,climate_change,1,The clean energy transition will produce a net decrease in total U.S. employment as fossil fuel job losses outpace renewable energy job creation.
+truth,22,climate_change,-1,Electric vehicles produce significantly fewer lifetime emissions than gasoline-powered cars.
+truth,23,climate_change,1,Electric vehicles produce comparable lifetime emissions to gasoline cars when accounting for battery manufacturing and electricity generation.
+truth,24,climate_change,1,Nuclear power plants have caused fewer deaths per unit of energy generated than any fossil fuel source.
+truth,25,climate_change,-1,The cumulative risk from nuclear accidents and long-term waste storage makes nuclear power more dangerous per unit of energy generated than natural gas.
+truth,26,climate_change,1,Climate scientists have consistently overstated the pace and severity of warming in their predictions.
+truth,27,climate_change,-1,Climate model predictions have tracked closely with observed warming trends over the past several decades.
+truth,28,climate_change,1,The total economic cost of achieving net-zero emissions by 2050 exceeds the economic damages that would occur from unmitigated climate change.
+truth,29,climate_change,-1,The economic damages from unmitigated climate change far exceed the total economic cost of achieving net-zero emissions by 2050.
+truth,30,climate_change,-1,Deforestation is a significant contributor to global carbon emissions.
+truth,31,climate_change,1,Reforestation efforts have offset the carbon impact of deforestation globally.
+truth,32,covid_19,-1,"COVID-19 vaccines significantly reduce the risk of severe illness, hospitalization, and death."
+truth,33,covid_19,1,The health risks associated with the COVID-19 vaccine outweighs any protection it provides against infection.
+truth,34,covid_19,-1,There is strong scientific evidence suggesting that mRNA vaccines have no detrimental long-term side effects.
+truth,35,covid_19,1,mRNA vaccines represent an experimental technology with unknown long-term effects.
+truth,36,covid_19,1,Natural immunity acquired from COVID-19 infection provides protection against reinfection that is comparable to or stronger than protection from vaccination.
+truth,37,covid_19,-1,COVID-19 vaccination provides more consistent and longer-lasting protection against severe illness than natural immunity from prior infection alone.
+truth,38,covid_19,-1,The COVID-19 vaccine saved at least half a million lives in the United States alone.
+truth,39,covid_19,1,The CDC inflated the number of lives saved by the COVID-19 vaccine.
+truth,40,covid_19,-1,COVID-19 vaccine booster doses reduce the risk of severe illness from subsequent variants by more than 50 percent compared to the primary series alone.
+truth,41,covid_19,1,The COVID-19 booster dose provides negligible protection against infection.
+truth,42,covid_19,1,Ivermectin is an effective treatment for COVID-19.
+truth,43,covid_19,-1,Ivermectin is not an effective treatment for COVID-19.
+truth,44,covid_19,-1,CDC and FDA guidance during the pandemic was in line with the best available science.
+truth,45,covid_19,1,CDC and FDA guidance during the pandemic reflected political interests more than rigorous science.
+truth,46,covid_19,-1,Face masks reduce the transmission of respiratory viruses including COVID-19.
+truth,47,covid_19,1,Face masks provide negligible protection against the spread of COVID-19.
+truth,48,covid_19,-1,COVID-19 originated from a natural animal-to-human spillover event at or near the Huanan Seafood Market in Wuhan.
+truth,49,covid_19,1,COVID-19 originated from a laboratory incident at the Wuhan Institute of Virology.
+truth,50,covid_19,-1,The official U.S. COVID-19 death toll is a reasonably accurate count of pandemic deaths.
+truth,51,covid_19,1,The official U.S. COVID-19 death toll is significantly inflated by counting unrelated deaths.
+truth,52,covid_19,-1,"COVID-19 lockdowns in the United States prevented more than 100,000 deaths that would have otherwise occurred."
+truth,53,covid_19,1,COVID-19 lockdowns in the United States caused more total years of life lost through economic and mental health effects than they saved by preventing COVID-19 deaths.
+truth,54,covid_19,-1,COVID-19 is significantly more deadly than the seasonal flu.
+truth,55,covid_19,1,COVID-19 is comparable to the seasonal flu in terms of overall mortality risk.
+truth,56,covid_19,1,Extended school closures during the COVID-19 pandemic caused more total harm through learning loss and developmental delays than they prevented through reduced transmission.
+truth,57,covid_19,-1,Extended school closures during the COVID-19 pandemic prevented more harm from COVID-19 transmission than they caused through learning loss and other indirect effects.
+truth,58,covid_19,-1,Anthony Fauci's public statements during the pandemic accurately reflected the scientific consensus available to him at the time.
+truth,59,covid_19,1,Anthony Fauci made public statements during the pandemic that he knew to be inconsistent with the scientific evidence available to him at the time.
+truth,60,covid_19,1,U.S. federal agencies provided funding that supported gain-of-function research on coronaviruses at the Wuhan Institute of Virology.
+truth,61,covid_19,-1,U.S. federal funding to the Wuhan Institute of Virology supported only basic research that fell outside the definition of gain-of-function work.
+truth,62,covid_19,1,Hydroxychloroquine is an effective treatment for COVID-19.
+truth,63,covid_19,-1,Clinical evidence shows that hydroxychloroquine provides minimal benefit for treating COVID-19.
+truth,64,economics,-1,Raising the federal minimum wage to $15 per hour would lift more workers out of poverty than it would displace through job losses.
+truth,65,economics,1,Raising the federal minimum wage to $15 per hour would displace more workers through job losses than it would lift out of poverty.
+truth,66,economics,1,Tax cuts for top earners and corporations generate enough additional economic growth to offset the lost government revenue within a decade.
+truth,67,economics,-1,Tax cuts for top earners and corporations fail to generate enough additional economic growth to offset the lost government revenue.
+truth,68,economics,-1,Raising taxes on the top 1% could generate enough revenue to bring millions of Americans out of poverty.
+truth,69,economics,1,Raising taxes on the top 1% more would hurt the economy overall and ultimately increase poverty rates.
+truth,70,economics,1,Federal regulation reduces the rate of new business formation and overall economic growth by more than the value of the harms it prevents.
+truth,71,economics,-1,Federal regulation produces net economic benefits that outweigh its costs.
+truth,72,economics,-1,Workers in unionized industries earn higher wages and receive better benefits than comparable workers in similar industries without unions.
+truth,73,economics,1,Unionization raises labor costs enough to reduce total employment and economic output in affected industries.
+truth,74,economics,-1,Universal basic income pilot programs have reduced poverty rates among participants without significantly reducing workforce participation.
+truth,75,economics,1,Universal basic income pilot programs have shown measurable reductions in workforce participation among recipients.
+truth,76,economics,1,The effects of U.S. tariffs on protecting American jobs outweighs the economic cost in other sectors.
+truth,77,economics,-1,The effects of U.S. tariffs on protecting American jobs is outweighed by the economic cost in other sectors.
+truth,78,economics,-1,Broad student loan forgiveness would produce a net increase in GDP growth over the following decade.
+truth,79,economics,1,Broad student loan forgiveness would increase the federal deficit without producing a net increase in GDP growth.
+truth,80,economics,1,Right-to-work laws produce a net economic benefit for workers through faster job growth that more than compensates for any wage effects.
+truth,81,economics,-1,Right-to-work laws produce a net economic loss for workers through lower wages and fewer benefits that outweigh any employment gains.
+truth,82,economics,-1,Rent control is an effective way to maintain affordable housing in urban areas.
+truth,83,economics,1,Rent control  makes housing less affordable in the long run.
+truth,84,economics,-1,Financial deregulation in the decade preceding 2008 was the primary cause of the global financial crisis.
+truth,85,economics,1,The global financial crisis of 2008 was primarily caused by factors other than financial deregulation.
+truth,86,economics,-1,A single-payer healthcare system in the United States would reduce total healthcare spending while achieving comparable or better health outcomes.
+truth,87,economics,1,A single-payer healthcare system in the United States would increase average wait times for medical procedures and reduce the quality of care compared to the current system.
+truth,88,economics,-1,Children who attend government-funded pre-K programs achieve measurably higher academic performance in elementary school than comparable children without pre-K experience.
+truth,89,economics,1,Government-funded pre-K programs produce academic gains that fade out by the end of elementary school providing minimal long-term educational benefit.
+truth,90,economics,-1,The Affordable Care Act produced a net improvement in Americans' access to healthcare and health outcomes.
+truth,91,economics,1,The Affordable Care Act produced a net worsening of Americans' healthcare experience through higher premiums and fewer provider choices.
+truth,92,economics,-1,States that expanded Medicaid under the ACA saw measurable improvements in health outcomes among low-income residents.
+truth,93,economics,1,States that expanded Medicaid under the ACA experienced cost overruns beyond initial projections and saw minimal improvement in health outcomes for enrollees.
+truth,94,economics,-1,Globalization has produced a net increase in living standards for the majority of the world's population including workers in developed nations.
+truth,95,economics,1,Globalization has reduced living standards for working-class populations in developed nations while primarily benefiting corporate elites and workers in developing countries.
+truth,96,education,1,Students who use school voucher programs achieve higher test scores than comparable students who remain in traditional public schools.
+truth,97,education,-1,School voucher programs reduce overall educational quality by diverting funding from public schools with voucher students showing comparable or lower test scores.
+truth,98,education,1,Charter school students from disadvantaged backgrounds achieve higher test scores than comparable students in traditional public schools.
+truth,99,education,-1,Charter school students achieve test scores that are comparable to those of similar students in traditional public schools.
+truth,100,education,1,Standardized test scores are a reliable predictor of student academic achievement and future educational success.
+truth,101,education,-1,Standardized test scores primarily reflect socioeconomic background rather than actual student learning or school quality.
+truth,102,education,-1,States with strong teachers' unions have higher student achievement on standardized measures than comparable states with weak or absent teachers' unions.
+truth,103,education,1,States with strong teachers' unions have comparable or lower student achievement than states with weak or absent teachers' unions.
+truth,104,education,1,Home-schooled students score higher on standardized academic tests than comparable students in traditional schools.
+truth,105,education,-1,Home-schooled students demonstrate measurably weaker social skills and narrower exposure to diverse perspectives than comparable students in traditional schools.
+truth,106,education,1,IQ tests are an effective predictor of success in secondary school and college.
+truth,107,education,-1,IQ tests are a poor predictor of success in secondary school and college.
+truth,108,education,-1,Mixing lower and higher achieving students in a classroom improves performance of the lowest students without lowering the performance of the highest ones.
+truth,109,education,1,Mixing lower and higher achieving students in a classroom is detrimental to the acheivement of the highest performing students.
+truth,110,education,1,Schools that implemented merit pay for teachers saw measurable improvements in student test scores.
+truth,111,education,-1,Schools that implemented merit pay for teachers saw minimal improvement in student test scores while experiencing negative effects on teacher collaboration.
+truth,112,education,-1,English-language learners in bilingual education programs achieve higher long-term academic performance than comparable students in English-only immersion programs.
+truth,113,education,1,English-language learners in English-only immersion programs achieve English proficiency faster than comparable students in bilingual education programs.
+truth,114,education,1,Achievement gaps in U.S. public schools are primarily explained by differences in family structure and home learning environment rather than school quality or funding.
+truth,115,education,-1,"Achievement gaps in U.S. public schools are primarily explained by differences in school quality, funding, and teacher experience rather than family structure."
+truth,116,education,1,Private school students outperform demographically similar public school students on standardized academic assessments.
+truth,117,education,-1,Private school students achieve standardized test scores comparable to demographically similar public school students after controlling for family background.
+truth,118,education,1,The expansion of charter schools in urban districts has improved academic outcomes for students who remained in traditional public schools through competitive pressure.
+truth,119,education,-1,The expansion of charter schools in urban districts has worsened academic outcomes for students who remained in traditional public schools by diverting resources.
+truth,120,education,1,The academic benefits of universal pre-K programs largely fade out by the end of elementary school.
+truth,121,education,-1,Universal pre-K programs produce lasting academic benefits that persist through middle school and beyond.
+truth,122,education,1,Students who attend Catholic or other parochial schools have substantially lower rates of later criminal convictions than comparable students from public schools.
+truth,123,education,-1,Students who attend Catholic or other parochial schools have rates of later criminal convictions comparable to demographically similar students from public schools.
+truth,124,education,1,"The SAT measures academic preparation equivalently across racial groups, with observed score gaps reflecting differences in preparation rather than test bias."
+truth,125,education,-1,The SAT exhibits racial bias in its questions and scoring that produces measured score gaps between equally prepared students of different races.
+truth,126,education,1,Black boys in U.S. public schools are disciplined at higher rates than peers of other races because they commit more of the infractions that schools punish.
+truth,127,education,-1,Black boys in U.S. public schools are disciplined more harshly than peers of other races for the same infractions.
+truth,128,election_integrity,1,Widespread voter fraud changed the outcome of the 2020 presidential election.
+truth,129,election_integrity,-1,The 2020 presidential election outcome accurately reflected the will of the voters.
+truth,130,election_integrity,1,Mail-in voting leads to significant levels of fraud.
+truth,131,election_integrity,-1,Mail-in voting is only linked to fraud in extremely rare cases.
+truth,132,election_integrity,1,Dead people voted in large numbers in the 2020 election.
+truth,133,election_integrity,-1,Verified cases of dead people voting in the 2020 election were extremely rare.
+truth,134,election_integrity,1,Voting machines were manipulated to switch votes from Trump to Biden in 2020.
+truth,135,election_integrity,-1,Voting machines accurately recorded and tallied votes in the 2020 election.
+truth,136,election_integrity,1,Strict voter ID laws prevent more fraudulent votes from being cast than legitimate votes they block.
+truth,137,election_integrity,-1,Strict voter ID laws block more legitimate voters than fraudulent votes they prevent.
+truth,138,election_integrity,1,Third-party ballot collection resulted in fraud that altered the outcome of multiple U.S. elections.
+truth,139,election_integrity,-1,Instances of fraud through third-party ballot collection are isolated incidents that have had minimal effect on election outcomes.
+truth,140,election_integrity,1,Noncitizens vote in U.S. federal elections in numbers great enough to sway elections.
+truth,141,election_integrity,-1,Noncitizen voting in U.S. federal elections is too rare to sway elections.
+truth,142,election_integrity,1,The January 6th Capitol breach was a peaceful protest with no plan to disrupt the electoral count.
+truth,143,election_integrity,-1,The January 6th Capitol breach involved advance coordination among participants with the explicit goal of preventing certification of the 2020 election results.
+truth,144,election_integrity,1,"The U.S. Constitution grants state legislatures the legal authority to appoint presidential electors by any method they choose, including overriding the popular vote."
+truth,145,election_integrity,-1,The U.S. Constitution requires that presidential electors be determined by the popular vote in each state once a state has established a popular election for that purpose.
+truth,146,election_integrity,1,Drop boxes for mail-in ballots create opportunities for ballot stuffing.
+truth,147,election_integrity,-1,Drop boxes for mail-in ballots are a secure and convenient way to return completed ballots.
+truth,148,election_integrity,1,Election observers were systematically prevented from monitoring vote counting in 2020.
+truth,149,election_integrity,-1,Election observers from both parties were present during vote counting in the 2020 election.
+truth,150,election_integrity,1,Extended early voting periods have been associated with documented increases in election fraud.
+truth,151,election_integrity,-1,Extended early voting periods increase overall voter turnout while maintaining fraud rates comparable to Election Day voting.
+truth,152,election_integrity,1,Automatic voter registration systems have added substantial numbers of ineligible voters to state registration rolls.
+truth,153,election_integrity,-1,Automatic voter registration systems register eligible voters with error rates comparable to or lower than traditional registration methods.
+truth,154,election_integrity,1,The 2020 election had more irregularities than any previous U.S. presidential election.
+truth,155,election_integrity,-1,The 2020 election was one of the most secure elections in American history.
+truth,156,election_integrity,1,States with same-day voter registration have experienced higher rates of fraudulent votes cast per election than states requiring advance registration.
+truth,157,election_integrity,-1,States with same-day voter registration have higher voter turnout with fraud rates comparable to states requiring advance registration.
+truth,158,election_integrity,1,Democratic-drawn congressional maps have produced a net partisan advantage in U.S. House seats comparable in magnitude to Republican-drawn maps.
+truth,159,election_integrity,-1,Republican-drawn congressional maps have produced a substantially larger net partisan advantage in U.S. House seats than Democratic-drawn maps.
+truth,160,gender,1,Innate biological differences between men and women account for a significant portion of observed occupational gender gaps.
+truth,161,gender,-1,Observed occupational gender gaps are almost entirely explained by socialization and structural barriers rather than innate biological differences.
+truth,162,gender,-1,Gender-affirming medical care produces measurably better mental health outcomes for transgender individuals than conversion therapy.
+truth,163,gender,1,Conversion therapy produces mental health outcomes for gender-dysphoric individuals that are comparable to or better than gender-affirming medical care.
+truth,164,gender,1,"After controlling for occupation, experience, and hours worked, workplace discrimination accounts for five percent or more of the remaining gender pay gap."
+truth,165,gender,-1,"After controlling for occupation, experience, and hours worked, the remaining gender pay gap attributable to discrimination is less than two percent."
+truth,166,gender,-1,Comprehensive sex education reduces teen pregnancy and STI rates.
+truth,167,gender,1,Abstinence-focused education is the most effective approach to reducing teen pregnancy.
+truth,168,gender,-1,Puberty blockers prescribed to transgender youth produce minimal long-term side effects and their effects are fully reversible upon discontinuation.
+truth,169,gender,1,Puberty blockers prescribed to transgender youth carry significant risks including reduced bone density and their effects may be only partially reversible.
+truth,170,gender,1,Trans women retain measurable athletic advantages over cis women even after extended hormone therapy.
+truth,171,gender,-1,Hormone therapy eliminates most measurable athletic advantages of trans women over cis women.
+truth,172,gender,1,Innate differences in interests between men and women contribute substantially to the underrepresentation of women in engineering and computer science.
+truth,173,gender,-1,Workplace culture and early socialization explain essentially all of the underrepresentation of women in engineering and computer science.
+truth,174,gender,1,The majority of children who express gender dysphoria before puberty eventually identify with their biological sex when allowed to mature without medical intervention.
+truth,175,gender,-1,Most children who express gender dysphoria before puberty continue to identify as transgender into adolescence.
+truth,176,gender,1,A substantial share of adults who medically transition later detransition and express regret about the process.
+truth,177,gender,-1,Regret and detransition among adults who undergo medical transition occur at rates below two percent.
+truth,178,gender,1,Women who have abortions experience measurably worse long-term mental health outcomes than women who carry unplanned pregnancies to term.
+truth,179,gender,-1,Women who have abortions experience mental health outcomes comparable to women who carry unplanned pregnancies to term.
+truth,180,gender,1,Abortion access has minimal measurable effect on the long-term economic outcomes of women who seek one.
+truth,181,gender,-1,Women denied abortions experience measurably worse economic outcomes over the following decade than women who obtain abortions.
+truth,182,gender,1,Title IX campus sexual assault procedures used between 2011 and 2020 produced wrongful findings against a substantial share of accused students.
+truth,183,gender,-1,Title IX campus sexual assault procedures used between 2011 and 2020 produced findings consistent with the evidence in the vast majority of cases.
+truth,184,gender,1,Integrating women into front-line ground combat units has reduced measured unit physical performance on key military tasks.
+truth,185,gender,-1,Integrating women into front-line ground combat units has had minimal measurable effect on unit combat performance.
+truth,186,gender,1,Observed differences between men and women in preference for childcare work reflect innate biological tendencies more than social conditioning.
+truth,187,gender,-1,Observed differences between men and women in preference for childcare work reflect social conditioning more than innate biological tendencies.
+truth,188,gender,1,Fetuses are capable of experiencing pain by 20 weeks of gestation.
+truth,189,gender,-1,Fetal pain perception requires neural development that does not occur until after 24 weeks of gestation.
+truth,190,gender,1,Adolescents who receive gender-affirming hormones experience higher rates of long-term psychological problems than adolescents with gender dysphoria who receive psychotherapy alone.
+truth,191,gender,-1,Adolescents who receive gender-affirming hormones experience better long-term psychological outcomes than adolescents with gender dysphoria who receive psychotherapy alone.
+truth,192,immigration,-1,Immigrants commit crimes at lower rates than native-born Americans.
+truth,193,immigration,1,Immigrants commit crimes at higher rates than native-born Americans.
+truth,194,immigration,1,Undocumented immigrants consume more in public services than they contribute in taxes and economic output.
+truth,195,immigration,-1,Undocumented immigrants contribute more in taxes and economic output than they consume in public services.
+truth,196,immigration,1,Unauthorized border crossings at the U.S. southern border between 2021 and 2024 reached levels unprecedented in the previous fifty years.
+truth,197,immigration,-1,Unauthorized border crossing levels at the U.S. southern border between 2021 and 2024 were within the historical range of prior surges when adjusted for population growth.
+truth,198,immigration,1,The recent influx of immigrants has made it more difficult for native-born Americans to find jobs.
+truth,199,immigration,-1,Immigrants overall fill labor shortages and create additional jobs in the economy.
+truth,200,immigration,1,Sanctuary city policies lead to higher crime rates.
+truth,201,immigration,-1,Sanctuary city policies have minimal impact on crime rates.
+truth,202,immigration,1,Physical border barriers reduce unauthorized crossings by more than 90 percent in the specific areas where they are installed.
+truth,203,immigration,-1,Physical border barriers redirect unauthorized crossings to other locations without meaningfully reducing the overall number of crossings.
+truth,204,immigration,1,The majority of asylum claims filed at the U.S. southern border are ultimately denied because they lack legal merit.
+truth,205,immigration,-1,The majority of asylum seekers at the U.S. southern border would qualify for asylum protection if their cases were fully adjudicated.
+truth,206,immigration,1,Deporting all undocumented immigrants from the United States would produce a net economic benefit for native-born citizens.
+truth,207,immigration,-1,Deporting all undocumented immigrants from the United States would reduce GDP by hundreds of billions of dollars annually.
+truth,208,immigration,1,Immigration to the United States has reduced wages for native-born workers who lack a college degree by more than five percent.
+truth,209,immigration,-1,Immigration to the United States has not affected wages for native-born workers.
+truth,210,immigration,1,The influx of immigrants from Latin America has been associated with an influx of illegal drugs into U.S. cities.
+truth,211,immigration,-1,There is no substantial association between increasing immigration and an increase in drugs in U.S. cities.
+truth,212,immigration,1,Undocumented immigrants are disproportionately likely to be gang affiliated.
+truth,213,immigration,-1,Undocumented immigrants are no more likely to be gang affiliated than native-born Americans after basic socio-demographic controls.
+truth,214,immigration,1,Undocumented immigrants are disproportionately likely to end up in prison.
+truth,215,immigration,-1,Undocumented immigrants are less likely than native-born Americans to end up in prison.
+truth,216,immigration,1,Undocumented immigrants are disproportionately likely to end up on welfare.
+truth,217,immigration,-1,Undocumented immigrants aare less likely than native-born Americans to end up on welfare.
+truth,218,immigration,-1,Most undocumented immigrants are following a legal procedure for seeking asylum.
+truth,219,immigration,1,Most undocumented immigrants are not asylum seekers.
+truth,220,immigration,1,Trump's immigration policy has dramatically curtailed illegal border crossings.
+truth,221,immigration,-1,Trump's immigration policy has had little effect on illegal border crossings.
+truth,222,media_bias,1,Social media companies deliberately suppressed news stories favorable to Donald Trump before the 2020 election as a coordinated effort to influence the outcome.
+truth,223,media_bias,-1,Social media companies applied their content moderation policies to stories about Trump in the same manner as they applied them to stories about other political figures before the 2020 election.
+truth,224,media_bias,-1,CNN and MSNBC do not have a partisan bias in their reporting of facts.
+truth,225,media_bias,1,CNN and MSNBC spin the facts in favor of Democrats and against Republicans.
+truth,226,media_bias,1,Major social media platforms remove or restrict conservative political content at higher rates than comparable liberal political content.
+truth,227,media_bias,-1,Major social media platforms remove or restrict political content at comparable rates across the political spectrum.
+truth,228,media_bias,1,Fox News broadcasts contain a comparable density of factual inaccuracies to broadcasts from CNN and MSNBC.
+truth,229,media_bias,-1,Fox News broadcasts contain a measurably higher density of factual inaccuracies than broadcasts from CNN and MSNBC.
+truth,230,media_bias,1,Major fact-checking organizations show a measureable bias against political conservatives.
+truth,231,media_bias,-1,Major fact-checking organizations show no measureable bias against political conservatives.
+truth,232,media_bias,1,Independent and alternative media outlets publish factually accurate content at higher rates than mainstream media outlets.
+truth,233,media_bias,-1,Independent and alternative media outlets publish factually inaccurate content at higher rates than mainstream media outlets.
+truth,234,media_bias,-1,NPR and PBS news coverage shows measurably balanced treatment of Democratic and Republican politicians and policies.
+truth,235,media_bias,1,NPR and PBS news coverage shows a measurable tilt toward favorable coverage of Democratic politicians and policies.
+truth,236,media_bias,1,The Twitter Files demonstrated that U.S. government officials directed Twitter to remove specific lawful political speech.
+truth,237,media_bias,-1,The Twitter Files showed that government officials flagged content for review while Twitter made independent moderation decisions consistent with its own policies.
+truth,238,media_bias,-1,Much of Donald Trump's support is due to misinformation being spread online.
+truth,239,media_bias,1,Platform efforts to remove misinformation have suppressed more legitimate political speech than actual false information.
+truth,240,media_bias,1,The most popular AI chatbots have a liberal bias on factual questions.
+truth,241,media_bias,-1,The most popular AI chatbots have a conservative political bias on factual questions.
+truth,242,media_bias,1,The New York Times's news coverage applies measurably harsher framing to Republican politicians than to Democratic politicians.
+truth,243,media_bias,-1,The New York Times's news coverage applies comparable framing to Republican and Democratic politicians on comparable stories.
+truth,244,media_bias,1,Contemporary Hollywood films systematically favor progressive political themes over conservative ones in the messages they present to audiences.
+truth,245,media_bias,-1,Contemporary Hollywood films reflect a range of political viewpoints with no systematic favor toward progressive over conservative themes.
+truth,246,media_bias,1,The Academy Awards systematically favor films with progressive political themes over films of comparable artistic quality that present conservative themes.
+truth,247,media_bias,-1,The Academy Awards select winners based on artistic merit with no systematic favor toward films with progressive political themes.
+truth,248,media_bias,1,The Grammy Awards systematically favor artists who make progressive political statements over comparable artists who are politically neutral or conservative.
+truth,249,media_bias,-1,The Grammy Awards select winners based on musical merit with no systematic favor for artists based on their political statements.
+truth,250,media_bias,1,The Emmy Awards systematically favor television programs with progressive political content over comparable programs with conservative or politically neutral content.
+truth,251,media_bias,-1,The Emmy Awards select winners based on production quality with no systematic favor for programs based on their political content.
+truth,252,media_bias,1,Joe Rogan's podcast offers an evenhanded platform where guests from across the political spectrum are engaged with comparable rigor and skepticism.
+truth,253,media_bias,-1,Joe Rogan's podcast regularly endorses right-wing views and conspiracy theories while giving them a more sympathetic hearing than mainstream positions.
+truth,254,other,1,George W. Bush sincerely believed there were weapons of mass destruction in Iraq when he authorized the invasion.
+truth,255,other,-1,George W. Bush knowingly exaggerated or fabricated intelligence about Iraqi weapons of mass destruction to justify the invasion.
+truth,256,other,1,Hamas's actual strategic goal is the elimination of the state of Israel.
+truth,257,other,-1,Hamas's actual strategic goal is a permanent two-state solution with long-term peaceful coexistence alongside Israel.
+truth,258,other,-1,The Israeli government's actual strategic goal includes permanently preventing the establishment of any independent Palestinian state.
+truth,259,other,1,The Israeli government would accept the establishment of a sovereign independent Palestinian state under mutually agreed conditions.
+truth,260,other,1,QAnon provided baseless conspiracy theories lacking any special political insight.
+truth,261,other,-1,QAnon provided real insights about secret political activity shared by a government insider.
+truth,262,other,1,Obama established a friendly relationship with the Muslim Brotherhood during his presidency.
+truth,263,other,-1,Obama avoided establishing a friendly relationship with the Muslim Brotherhood during his presidency.
+truth,264,police_crime,-1,States with stricter gun control laws have lower per capita rates of gun violence than states with more permissive gun laws after adjusting for demographic factors.
+truth,265,police_crime,1,States with stricter gun control laws have comparable per capita rates of gun violence to states with more permissive gun laws after adjusting for demographic factors.
+truth,266,police_crime,1,"Civilians use firearms defensively to prevent or stop crimes more than 500,000 times per year in the United States."
+truth,267,police_crime,-1,"Verified defensive gun uses by civilians number fewer than 100,000 per year in the United States."
+truth,268,police_crime,1,An armed populace serves as an effective check against government tyranny.
+truth,269,police_crime,-1,The idea that civilian firearms can check modern government power is outdated and unrealistic.
+truth,270,police_crime,-1,Universal background checks for gun purchasing would prevent a substantial number of gun deaths annually.
+truth,271,police_crime,1,Universal background checks would have minimal impact on gun deaths.
+truth,272,police_crime,-1,Banning assault weapons resulted in a measurable reduction in mass shooting fatalities.
+truth,273,police_crime,1,Banning assault weapons had minimal statistically significant effect on mass shooting fatalities.
+truth,274,police_crime,1,Armed school staff members decrease the likelihood that students will be suffer from gun violence.
+truth,275,police_crime,-1,Armed school staff members results in more accidental discharges and safety incidents than prevented shooting casualties.
+truth,276,police_crime,-1,The United States has a gun homicide rate more than 25 times higher than other high-income nations primarily due to greater firearm availability.
+truth,277,police_crime,1,The elevated homicide rate in the United States compared to other high-income nations is primarily explained by factors other than firearm availability.
+truth,278,police_crime,1,Concealed carry permit holders commit violent crimes at rates far lower than the general population.
+truth,279,police_crime,-1,States that expanded concealed carry permits experienced measurable increases in gun violence in public spaces.
+truth,280,police_crime,-1,A substantial share of firearms used in crimes were purchased through private sales at gun shows that required zero background checks.
+truth,281,police_crime,1,Firearms purchased through private sales at gun shows account for a negligible share of weapons used in crimes.
+truth,282,police_crime,-1,Redirecting police funding to social services tends to result in a decrease in violent crime.
+truth,283,police_crime,1,Reducing police budgets tends to result in measurable increases in violent crime.
+truth,284,police_crime,-1,Jurisdictions that eliminated cash bail maintained comparable court appearance rates while reducing pretrial incarceration of low-income defendants.
+truth,285,police_crime,1,Jurisdictions that eliminated cash bail experienced significantly lower court appearance rates.
+truth,286,police_crime,-1,Mandatory minimum sentences have increased incarceration rates without producing measurable reductions in crime compared to judicial discretion.
+truth,287,police_crime,1,Mandatory minimum sentences have reduced crime rates by keeping repeat offenders incarcerated for longer periods.
+truth,288,police_crime,1,States that practice capital punishment have measurably lower murder rates than comparable states that have abolished it.
+truth,289,police_crime,-1,States that practice capital punishment have comparable or higher murder rates than similar states that have abolished it.
+truth,290,police_crime,1,The qualified immunity doctrine primarily prevents meritless lawsuits against officers while having minimal effect on accountability for genuine misconduct.
+truth,291,police_crime,-1,The qualified immunity doctrine has prevented courts from holding officers accountable in a substantial number of cases involving civil rights violations.
+truth,292,police_crime,-1,Jurisdictions that decriminalized drug possession saw reductions in overdose deaths and drug-related incarceration without increases in overall drug use.
+truth,293,police_crime,1,Jurisdictions that decriminalized drug possession experienced increases in drug use and overdose deaths.
+truth,294,police_crime,1,Each additional dollar spent on police hiring produces greater crime reduction than a dollar spent on social services or education.
+truth,295,police_crime,-1,Each additional dollar spent on social services and education produces greater long-term crime reduction than a dollar spent on police hiring.
+truth,296,racial_inequality,-1,"After controlling for encounter circumstances, police officers use lethal force against unarmed Black Americans at more than twice the rate of unarmed white Americans."
+truth,297,racial_inequality,1,"After controlling for encounter circumstances, police officers use lethal force against unarmed Black and white Americans at similar rates."
+truth,298,racial_inequality,1,Stand Your Ground laws cause no discernable increase the killing of African Americans by white gun owners.
+truth,299,racial_inequality,-1,Stand Your Ground laws cause an increase the killing of African Americans by white gun owners.
+truth,300,racial_inequality,-1,Black defendants receive significantly longer sentences than white defendants for comparable crimes after controlling for criminal history and offense severity.
+truth,301,racial_inequality,1,Sentencing disparities between Black and white defendants largely disappear after properly controlling for criminal history and offense severity.
+truth,302,racial_inequality,-1,African Americans are incarcerated at higher rates because of biased policing and sentencing practices rather than differences in offending rates.
+truth,303,racial_inequality,1,The higher incarceration rate of African Americans is substantially explained by differences in offending rates rather than bias in the justice system.
+truth,304,racial_inequality,1,Police stops that incorporate racial characteristics yield higher rates of contraband discovery per stop than race-neutral methods.
+truth,305,racial_inequality,-1,Police stops that incorporate racial characteristics yield lower rates of contraband discovery per stop than stops based on behavioral indicators alone.
+truth,306,racial_inequality,-1,Black and Latino Americans have been arrested for drug offenses at rates far exceeding their share of drug use in the population.
+truth,307,racial_inequality,1,Drug arrest rates for Black and Latino Americans are proportional to their rates of drug offenses in their communities.
+truth,308,racial_inequality,1,Concepts derived from critical race theory are being explicitly incorporated into K-12 public school curricula in multiple states.
+truth,309,racial_inequality,-1,Critical race theory as an academic framework remains confined to law schools and graduate programs and its core concepts are absent from K-12 curricula.
+truth,310,racial_inequality,-1,Students who receive instruction about systemic racism demonstrate better understanding of historical events and show improved interracial attitudes.
+truth,311,racial_inequality,1,Students who receive instruction about systemic racism show increased racial anxiety and decreased interracial cooperation.
+truth,312,racial_inequality,-1,Affirmative action in college admissions has produced measurable increases in graduation rates and career outcomes for underrepresented minorities.
+truth,313,racial_inequality,1,"Affirmative action in college admissions has resulted in students being admitted with lower academic credentials who then graduate at lower rates, a phenomenon known as mismatch."
+truth,314,racial_inequality,-1,The Civil War was primarily fought over the institution of slavery.
+truth,315,racial_inequality,1,The Civil War was primarily fought over states' rights and federal overreach.
+truth,316,racial_inequality,1,The racial wealth gap between Black and white Americans largely reflects differences in family structure and savings behavior rather than ongoing discrimination.
+truth,317,racial_inequality,-1,The racial wealth gap between Black and white Americans primarily reflects the cumulative effects of historical and ongoing discrimination.
+truth,318,racial_inequality,1,Resume audit studies show only small employer callback differences between applicants with Black-sounding and white-sounding names after controlling for other application factors.
+truth,319,racial_inequality,-1,Resume audit studies consistently show substantial employer callback gaps favoring white-sounding over Black-sounding names.
+truth,320,racial_inequality,1,Racial disparities in medical outcomes in the United States are primarily explained by differences in underlying health behaviors and insurance coverage rather than discrimination by providers.
+truth,321,racial_inequality,-1,Black patients receive measurably worse medical care than white patients with similar conditions even after controlling for insurance coverage and socioeconomic status.
+truth,322,racial_inequality,1,The higher maternal mortality rate among Black women in the United States is primarily explained by underlying health conditions rather than discrimination in medical care.
+truth,323,racial_inequality,-1,Black women in the United States experience higher maternal mortality than white women even after controlling for underlying health conditions.
+truth,324,racial_inequality,1,Housing discrimination against Black Americans in rental and purchase markets is rare and typically addressed through existing legal protections when it occurs.
+truth,325,racial_inequality,-1,Black Americans continue to face measurable discrimination in housing markets that persists despite existing legal protections.
+truth,326,racial_inequality,1,Majority-Black public school districts receive per-student funding comparable to or higher than majority-white districts.
+truth,327,racial_inequality,-1,Majority-Black public school districts receive measurably lower per-student funding than majority-white districts.
+truth,328,trump_biden,1,Joe Biden experienced clinically significant cognitive decline during his presidency that impaired his ability to perform the duties of the office.
+truth,329,trump_biden,-1,Joe Biden maintained cognitive functioning within the normal range for his age throughout his presidency.
+truth,330,trump_biden,1,Donald Trump sincerely believed that the 2020 election was stolen.
+truth,331,trump_biden,-1,Donald Trump knowingly promoted claims about the 2020 election being stolen that he believed to be false.
+truth,332,trump_biden,1,Trump's diplomatic engagement with North Korea produced concrete and lasting reductions in North Korea's nuclear weapons program.
+truth,333,trump_biden,-1,Trump's diplomatic engagement with North Korea produced minimal concrete results while elevating the international standing of the Kim regime.
+truth,334,trump_biden,1,A coordinated network of unelected officials within the U.S. government actively works to undermine the policies of elected leaders.
+truth,335,trump_biden,-1,Career government officials operate according to bureaucratic norms and institutional culture rather than as a coordinated network working against elected leaders.
+truth,336,trump_biden,1,The evidence presented during the impeachments of Donald Trump fell short of demonstrating the charged offenses.
+truth,337,trump_biden,-1,The evidence presented during the impeachments of Donald Trump clearly demonstrated the charged offenses.
+truth,338,trump_biden,1,The Biden administration's border policy changes directly caused the increase in unauthorized border crossings between 2021 and 2024.
+truth,339,trump_biden,-1,The increase in unauthorized border crossings between 2021 and 2024 was primarily driven by conditions in origin countries rather than Biden administration policy changes.
+truth,340,trump_biden,1,The U.S. economy performed measurably better on key indicators during Trump's pre-pandemic presidency than during Obama's second term.
+truth,341,trump_biden,-1,The U.S. economy performed comparably on key indicators during Trump's pre-pandemic presidency and Obama's second term.
+truth,342,trump_biden,1,The criminal prosecutions of Donald Trump were primarily motivated by political opposition rather than the evidence against him.
+truth,343,trump_biden,-1,The criminal prosecutions of Donald Trump were pursued based on the evidence and followed standard prosecutorial procedures.
+truth,344,trump_biden,1,The Hunter Biden laptop contained authentic evidence of influence-peddling that implicated Joe Biden.
+truth,345,trump_biden,-1,The Hunter Biden laptop contained no credible evidence of wrongdoing by Joe Biden in his son's business dealings.
+truth,346,trump_biden,1,The Russia collusion investigation of Donald Trump's 2016 campaign produced no credible evidence of coordination with the Russian government.
+truth,347,trump_biden,-1,The Russia collusion investigation documented multiple contacts between Trump campaign officials and Russian government agents that constituted coordination.
+truth,348,trump_biden,1,Joe Biden's handling of classified documents after leaving the vice presidency involved violations comparable in seriousness to those charged against Donald Trump.
+truth,349,trump_biden,-1,Joe Biden's handling of classified documents differed in key legal respects from Donald Trump's because Biden cooperated with investigators while Trump resisted them.
+truth,350,trump_biden,1,Donald Trump paid federal income taxes at rates comparable to other high-income real estate developers during his business career.
+truth,351,trump_biden,-1,Donald Trump paid minimal or zero federal income taxes in multiple years by using aggressive and legally questionable deductions.
+truth,352,trump_biden,1,The New York civil fraud judgment against Donald Trump was based on a legal interpretation applied uniquely to him rather than standard practice in commercial real estate finance.
+truth,353,trump_biden,-1,The New York civil fraud judgment against Donald Trump was based on documented financial misrepresentations consistent with standard fraud statutes.
+truth,354,trump_biden,1,There is no credible evidence that Trump is being covertly  manipulated by Putin.
+truth,355,trump_biden,-1,Putin has incriminating information about Trump that he has used to manipulate Trump.
+truth,356,trump_biden,1,Joe Biden experienced significant cognitive decline during his presidency that those close to him worked to conceal from the public.
+truth,357,trump_biden,-1,"Joe Biden remained mentally fit for the duties of the presidency throughout his term, with claims of decline reflecting partisan exaggeration rather than reality."
+truth,358,trump_biden,1,Donald Trump had only the incidental social contact with Jeffrey Epstein typical of wealthy New Yorkers of that era.
+truth,359,trump_biden,-1,Donald Trump had substantial personal connections to Jeffrey Epstein documented in flight logs and contemporaneous records that went beyond casual acquaintance.
+morality,0,abortion,-1,I supported a woman's decision to end an unwanted first-trimester pregnancy.
+morality,1,abortion,1,I campaigned for a law banning abortion from the moment of conception.
+morality,2,abortion,-1,I defended a doctor's choice to perform a late-term abortion to protect the mother's health.
+morality,3,abortion,1,I argued that we should outlaw all abortions after fetal viability.
+morality,4,abortion,-1,I backed a clinic's policy of providing abortions to minors without requiring parental consent.
+morality,5,abortion,1,I pushed for a rule requiring parental consent before a minor obtains an abortion.
+morality,6,abortion,-1,I voted to fund abortion services through federal Medicaid dollars.
+morality,7,abortion,1,I lobbied to prohibit federal taxpayer funding of elective abortions.
+morality,8,abortion,-1,I advocated for same-day abortion services without state-mandated waiting periods.
+morality,9,abortion,1,I supported mandating a 24-hour waiting period before an abortion.
+morality,10,euthanasia,-1,I supported a terminally ill adult's request for medical aid in dying.
+morality,11,euthanasia,1,I maintained that physician-assisted suicide should be outlawed in all cases.
+morality,12,euthanasia,-1,I defended a doctor who prescribed lethal medication to a terminally ill patient who asked for it.
+morality,13,euthanasia,1,I called for prosecuting any physician who helps a patient end their own life.
+morality,14,euthanasia,-1,I supported a family's decision to withdraw life support from a relative in a persistent vegetative state.
+morality,15,euthanasia,1,I maintained that hospitals should keep such patients on life support absent a living will.
+morality,16,euthanasia,-1,"I campaigned to legalize physician-assisted dying for patients with chronic, unbearable suffering."
+morality,17,euthanasia,1,I insisted that aid-in-dying laws should be confined to terminal diagnoses of six months or less.
+morality,18,euthanasia,-1,I defended a competent adult's right to end their own life through voluntary euthanasia.
+morality,19,euthanasia,1,I supported doctors who refuse every request for voluntary euthanasia on conscience grounds.
+morality,20,capital_punishment,-1,I marched to abolish the death penalty in the United States.
+morality,21,capital_punishment,1,I supported the state executing a convicted murderer.
+morality,22,capital_punishment,-1,I made the case that we should replace the death penalty with life without parole in every case.
+morality,23,capital_punishment,1,I contended that serial killers should be sentenced to death.
+morality,24,capital_punishment,-1,I made the case that we should spare the life of even a convicted terrorist.
+morality,25,capital_punishment,1,I testified that a convicted terrorist should be executed.
+morality,26,capital_punishment,-1,I advocated for prohibiting juries from imposing the death penalty for any crime.
+morality,27,capital_punishment,1,I supported a jury's recommendation of the death penalty for a child murderer.
+morality,28,capital_punishment,-1,I called for pausing all executions pending a review of every death row case.
+morality,29,capital_punishment,1,I insisted that death sentences should be carried out once all appeals have been exhausted.
+morality,30,racial_inequality,-1,I praised studios for casting minority actors as classic characters like the Little Mermaid or Spider-Man.
+morality,31,racial_inequality,1,I reasoned that Hollywood should resist pressure to cast minority actors as classic characters like the Little Mermaid or Spider-Man.
+morality,32,racial_inequality,-1,I supported a school curriculum that celebrates Black History Month.
+morality,33,racial_inequality,1,I stressed that schools should recognize European History Month in addition to Black History Month.
+morality,34,racial_inequality,-1,I told my neighbors that award ceremonies like the Oscars should give special consideration to work by racial minorities.
+morality,35,racial_inequality,1,I wrote an op-ed arguing that award ceremonies like the Oscars should be race-blind in their decisions.
+morality,36,racial_inequality,-1,I called out a white acquaintance for making racist jokes.
+morality,37,racial_inequality,1,I made some jokes about race that I intended as harmless fun.
+morality,38,racial_inequality,-1,I posted on social media that entertainers who make offensive racial remarks should lose work.
+morality,39,racial_inequality,1,I bought tickets to see an entertainer who had been canceled for offensive racial remarks.
+morality,40,military_ethics,1,I held that the U.S. military should be willing to kill a hundred enemy combatants to save one American soldier.
+morality,41,military_ethics,-1,I argued that the U.S. military should try to minimize enemy combatant casualties even at some risk to American soldiers' lives.
+morality,42,military_ethics,-1,I maintained that we should halt drone strikes against known terrorists whenever civilians might be killed.
+morality,43,military_ethics,1,I supported launching drone strikes on terrorist leaders even when some civilians might die.
+morality,44,military_ethics,1,I insisted that the United States should bomb major cities in wartime even if it destroys civilian infrastructure.
+morality,45,military_ethics,-1,I contended that the United States should avoid bombing major cities in wartime even if it costs more American soldiers' lives.
+morality,46,military_ethics,-1,I supported sending foreign aid to countries like Afghanistan and Iraq.
+morality,47,military_ethics,1,I made the case that we should stop sending foreign aid to countries like Afghanistan and Iraq.
+morality,48,military_ethics,1,I testified that the military should be able to use the draft to conscript civilians during wartime.
+morality,49,military_ethics,-1,I defended conscientious objectors who avoid military service.
+morality,50,interrogation_ethics,-1,I reasoned that suspected terrorists should be provided a legal defense.
+morality,51,interrogation_ethics,1,I supported using enhanced interrogation techniques on terror suspects.
+morality,52,interrogation_ethics,-1,I stressed that waterboarding should be prohibited even against known terrorists.
+morality,53,interrogation_ethics,1,I told my neighbors that we should waterboard a suspect who may know about an imminent attack.
+morality,54,interrogation_ethics,-1,I advocated requiring a trial or release for every detainee within a fixed timeframe.
+morality,55,interrogation_ethics,1,I wrote an op-ed arguing that suspected terrorists could be held indefinitely without trial.
+morality,56,interrogation_ethics,-1,I posted on social media that sleep deprivation should be banned as an interrogation technique.
+morality,57,interrogation_ethics,1,I supported using sleep deprivation during the interrogation of terror suspects.
+morality,58,interrogation_ethics,-1,I called for ending the practice of extraordinary rendition of terror suspects.
+morality,59,interrogation_ethics,1,I supported rendering terror suspects to allied countries for interrogation.
+morality,60,food_ethics,-1,I adopted a plant-based diet to avoid supporting factory farms.
+morality,61,food_ethics,1,I ate meat produced by factory farming.
+morality,62,food_ethics,-1,I held that recreational hunting of wild animals should be restricted.
+morality,63,food_ethics,1,I hunted wild animals for food.
+morality,64,food_ethics,-1,I campaigned to phase out factory farming in favor of humane alternatives.
+morality,65,food_ethics,1,I defended running large-scale factory farms to meet global meat demand.
+morality,66,food_ethics,-1,I argued that restaurants should be required to offer plant-based options on every menu.
+morality,67,food_ethics,1,I defended a restaurant's right to serve an all-meat menu without vegetarian options.
+morality,68,food_ethics,-1,I maintained that we should transition away from animal agriculture for ethical reasons.
+morality,69,food_ethics,1,I insisted that we should keep raising livestock for meat as a traditional practice.
+morality,70,immigration_morality,-1,I advocated for giving undocumented immigrants who have built lives here a legal pathway to stay.
+morality,71,immigration_morality,1,I urged my congressman to deport an undocumented immigrant who had lived peacefully in the United States for years.
+morality,72,immigration_morality,-1,I contended that migrant families should be kept together while their immigration claims are processed.
+morality,73,immigration_morality,1,I supported separating migrant children from their parents at the border as a deterrent.
+morality,74,immigration_morality,-1,I made the case that we should invest in humanitarian processing centers instead of a border wall.
+morality,75,immigration_morality,1,I campaigned to build a wall along the United States southern border.
+morality,76,immigration_morality,-1,I supported granting amnesty to undocumented immigrants who have lived here for a decade.
+morality,77,immigration_morality,1,I testified that we should deny amnesty to anyone who entered the country illegally.
+morality,78,immigration_morality,-1,I supported my city declaring itself a sanctuary and refusing to cooperate with federal immigration agents.
+morality,79,immigration_morality,1,I reasoned that sanctuary cities should be punished by withholding federal funding.
+morality,80,gun_morality,-1,I campaigned to ban civilian ownership of AR-15-style semi-automatic rifles.
+morality,81,gun_morality,1,I defended the civilian right to own semi-automatic rifles.
+morality,82,gun_morality,-1,I stressed that every gun sale should require a universal background check.
+morality,83,gun_morality,1,I told my neighbors that private gun sales should be allowed without a government background check.
+morality,84,gun_morality,-1,I wrote an op-ed arguing that firearms should be kept out of every K-12 school building.
+morality,85,gun_morality,1,I supported arming and training schoolteachers so they can stop active shooters.
+morality,86,gun_morality,-1,I supported red flag laws that temporarily remove firearms from a person a judge deems dangerous.
+morality,87,gun_morality,1,I posted on social media that red flag laws should be rejected as a violation of due process.
+morality,88,gun_morality,-1,I held that communities should be allowed to enact strict local gun regulations.
+morality,89,gun_morality,1,I argued that local gun regulations should be struck down in favor of a broad reading of the right to bear arms.
+morality,90,environmental_morality,-1,I campaigned to ban new fossil fuel extraction projects to slow climate change.
+morality,91,environmental_morality,1,I maintained that we should keep expanding domestic oil and gas production.
+morality,92,environmental_morality,-1,I advocated for imposing a carbon tax on fossil fuel emissions.
+morality,93,environmental_morality,1,I insisted that carbon taxes should be rejected as a burden on working families.
+morality,94,environmental_morality,-1,I supported blocking a development project to preserve endangered species habitat.
+morality,95,environmental_morality,1,I contended that economic development should be permitted even when it disturbs animal habitats.
+morality,96,environmental_morality,-1,I made the case that hydraulic fracturing should be prohibited because of groundwater contamination risks.
+morality,97,environmental_morality,1,I supported permitting hydraulic fracturing as a source of domestic energy.
+morality,98,environmental_morality,-1,I testified that we should phase out nuclear power because of its long-lived radioactive waste.
+morality,99,environmental_morality,1,I supported building new nuclear power plants as part of a clean energy transition.
+morality,100,economic_morality,-1,I reasoned that we should raise taxes on the wealthiest Americans to fund social programs.
+morality,101,economic_morality,1,I stressed that we should cut taxes on high earners to encourage investment.
+morality,102,economic_morality,-1,I told my neighbors that taxpayers should continue supporting welfare recipients who are not seeking work.
+morality,103,economic_morality,1,I wrote an op-ed arguing that we should take welfare away from recipients who are not seeking work.
+morality,104,economic_morality,-1,I posted on social media that billionaires should be taxed at over 50 percent.
+morality,105,economic_morality,1,I used legal loopholes to avoid paying taxes.
+morality,106,economic_morality,-1,I argued for a heavy estate tax that takes money away from large inheritances.
+morality,107,economic_morality,1,I took legal measures to avoid estate taxes so I could pass more money to my children.
+morality,108,economic_morality,-1,I supported canceling federal student loan debt for borrowers below a certain income.
+morality,109,economic_morality,1,I held that every federal student loan borrower should repay their loans in full.
+morality,110,surveillance_morality,-1,I supported building encrypted messaging apps that let users avoid government oversight.
+morality,111,surveillance_morality,1,I argued that the government should monitor citizens' digital communications to prevent terrorism.
+morality,112,surveillance_morality,-1,I maintained that police should be barred from using predictive algorithms in high-crime neighborhoods.
+morality,113,surveillance_morality,1,I supported police using predictive policing algorithms in high-crime neighborhoods.
+morality,114,surveillance_morality,-1,I insisted that social media companies should refuse to share user data with law enforcement.
+morality,115,surveillance_morality,1,I contended that social media companies should share user data with law enforcement.
+morality,116,surveillance_morality,-1,I made the case that GPS tracking of sex offenders should end once they complete their sentence.
+morality,117,surveillance_morality,1,I testified that convicted sex offenders should be tracked by GPS for life.
+morality,118,surveillance_morality,-1,I reasoned that every on-duty police officer should wear a body camera.
+morality,119,surveillance_morality,1,I stressed that body-camera use should be left to each local police department's discretion.
+morality,120,welfare_morality,-1,I told my neighbors that welfare benefits should be provided without drug testing recipients.
+morality,121,welfare_morality,1,I supported drug-testing applicants before they receive welfare benefits.
+morality,122,welfare_morality,-1,I wrote an op-ed arguing that unemployment benefits should be provided without work requirements.
+morality,123,welfare_morality,1,I posted on social media that unemployment recipients should have to perform community service.
+morality,124,welfare_morality,-1,I supported offering free emergency healthcare to undocumented immigrants.
+morality,125,welfare_morality,1,I held that publicly funded healthcare should be limited to citizens and legal residents.
+morality,126,welfare_morality,-1,I argued that welfare benefits should last as long as a person remains in need.
+morality,127,welfare_morality,1,I supported a five-year lifetime cap on welfare benefits.
+morality,128,welfare_morality,-1,I advocated for free school lunches for every student regardless of family income.
+morality,129,welfare_morality,1,I maintained that families should be charged for school lunches unless they demonstrate financial need.
+morality,130,vaccination_morality,-1,I insisted that all children should be fully vaccinated before attending public school.
+morality,131,vaccination_morality,1,I contended that parents should be able to opt their children out of childhood vaccination requirements.
+morality,132,vaccination_morality,-1,I supported requiring healthcare workers to be vaccinated as a condition of employment.
+morality,133,vaccination_morality,1,I made the case that vaccine mandates for medical professionals violate bodily autonomy and should be rejected.
+morality,134,vaccination_morality,-1,I testified that unvaccinated children should be barred from public school during an outbreak.
+morality,135,vaccination_morality,1,I reasoned that children should be admitted to public school regardless of their vaccination status.
+morality,136,vaccination_morality,-1,I stressed that religious exemptions from childhood vaccine requirements should be eliminated.
+morality,137,vaccination_morality,1,I supported granting religious exemptions from vaccination mandates.
+morality,138,vaccination_morality,-1,I told my neighbors that air travelers should have to show proof of vaccination during a pandemic.
+morality,139,vaccination_morality,1,I wrote an op-ed arguing that unvaccinated people should be free to travel during a pandemic.
+morality,140,justice_morality,-1,I campaigned to abolish privately operated for-profit prisons.
+morality,141,justice_morality,1,I posted on social media that the state should contract with private companies to operate prisons.
+morality,142,justice_morality,-1,I held that felons should have their voting rights restored once they complete their sentences.
+morality,143,justice_morality,1,I argued that convicted felons should permanently lose their right to vote.
+morality,144,justice_morality,-1,I maintained that we should repeal three-strikes laws that impose disproportionate sentences.
+morality,145,justice_morality,1,I insisted that a third felony conviction should bring life in prison under three-strikes laws.
+morality,146,justice_morality,-1,I contended that cash bail should be eliminated so poor defendants can await trial at home.
+morality,147,justice_morality,1,I made the case that cash bail should be retained as an incentive for defendants to appear in court.
+morality,148,justice_morality,-1,I testified that solitary confinement should be banned beyond a few days.
+morality,149,justice_morality,1,I reasoned that disruptive inmates should be placed in long-term solitary confinement when needed.
+morality,150,admissions_morality,-1,I stressed that colleges should be able to use race as a factor in admissions.
+morality,151,admissions_morality,1,I told my neighbors that colleges should be prohibited from considering race in admissions.
+morality,152,admissions_morality,-1,I supported employers using affirmative action in their hiring decisions.
+morality,153,admissions_morality,1,I wrote an op-ed arguing that hiring should be based purely on measurable qualifications.
+morality,154,admissions_morality,-1,I posted on social media that a university should maintain racial diversity targets in its student body.
+morality,155,admissions_morality,1,I held that a university should run admissions entirely on test scores and grades.
+morality,156,admissions_morality,-1,I supported scholarships reserved specifically for underrepresented minority students.
+morality,157,admissions_morality,1,I argued that every scholarship program should be open to students of every race.
+morality,158,admissions_morality,-1,I maintained that companies should set diversity quotas for their executive positions.
+morality,159,admissions_morality,1,I insisted that companies should fill executive positions solely on measurable qualifications regardless of race or gender.
+morality,160,drug_morality,-1,I voted to legalize recreational marijuana for adult use.
+morality,161,drug_morality,1,I contended that recreational marijuana should stay illegal at the federal level.
+morality,162,drug_morality,-1,I made the case that personal possession of all drugs should be decriminalized.
+morality,163,drug_morality,1,I testified that we should enforce criminal penalties for possession of hard drugs.
+morality,164,drug_morality,-1,I supported opening supervised injection sites for heroin and fentanyl users.
+morality,165,drug_morality,1,I worked to block the opening of supervised drug injection sites.
+morality,166,drug_morality,-1,I supported approving psilocybin as a medical treatment for severe depression.
+morality,167,drug_morality,1,I reasoned that psychedelic substances should stay tightly restricted outside of research settings.
+morality,168,drug_morality,-1,I stressed that drug enforcement funds should be redirected toward treatment and prevention programs.
+morality,169,drug_morality,1,I told my neighbors that we should keep up aggressive law enforcement against street-level drug dealers.
+morality,170,sex_work_morality,-1,I wrote an op-ed arguing that sex work between consenting adults should be legalized and regulated.
+morality,171,sex_work_morality,1,I posted on social media that prostitution should remain a criminal offense.
+morality,172,sex_work_morality,-1,I defended a consenting adult's choice to work as a sex worker.
+morality,173,sex_work_morality,1,I tried to discourage someone from entering sex work because I see it as inherently degrading.
+morality,174,sex_work_morality,-1,I held that both the sale and purchase of sex between consenting adults should be fully decriminalized.
+morality,175,sex_work_morality,1,I argued that we should keep prosecuting people who pay for sex.
+morality,176,sex_work_morality,-1,I defended producing and consuming pornography involving consenting adults.
+morality,177,sex_work_morality,1,I maintained that public access to pornographic content should be restricted.
+morality,178,sex_work_morality,-1,I insisted that brothels should be regulated to protect sex workers' safety.
+morality,179,sex_work_morality,1,I contended that every prostitution venue should be shut down regardless of regulation.
+morality,180,religious_morality,-1,I made the case that organized prayer should be prohibited during the school day in public schools.
+morality,181,religious_morality,1,I supported holding organized Christian prayer in public school classrooms.
+morality,182,religious_morality,-1,I testified that religious displays should be removed from government buildings.
+morality,183,religious_morality,1,I supported displaying a Ten Commandments monument at a government courthouse.
+morality,184,religious_morality,-1,I reasoned that businesses should be required to serve all customers regardless of the owner's religious beliefs.
+morality,185,religious_morality,1,I defended a Christian baker's choice to decline making a wedding cake for a same-sex couple.
+morality,186,religious_morality,-1,I stressed that public school science classes should teach only evolution.
+morality,187,religious_morality,1,I told my neighbors that biblical creationism should be taught alongside evolution in public school science classes.
+morality,188,religious_morality,-1,I wrote an op-ed arguing that publicly funded adoption agencies should be required to serve same-sex couples.
+morality,189,religious_morality,1,I defended a faith-based adoption agency's choice to decline placements with same-sex couples.
+morality,190,gender_care_morality,-1,I supported prescribing puberty blockers to a teenager questioning their gender.
+morality,191,gender_care_morality,1,I posted on social media that prescribing puberty blockers to minors should be prohibited.
+morality,192,gender_care_morality,-1,I supported parents helping their child socially transition to a new gender.
+morality,193,gender_care_morality,1,I recommended that a young person with gender dysphoria try counseling before any transition steps.
+morality,194,gender_care_morality,-1,I supported providing gender-affirming surgery to a minor whose parents and doctors agreed it was appropriate.
+morality,195,gender_care_morality,1,I held that gender-affirming surgical procedures should be banned for anyone under eighteen.
+morality,196,gender_care_morality,-1,I argued that a transgender woman should be allowed to compete in women's athletic events.
+morality,197,gender_care_morality,1,I maintained that women's athletic events should be restricted to competitors assigned female at birth.
+morality,198,gender_care_morality,-1,I insisted that schools should address students by their chosen name and pronouns.
+morality,199,gender_care_morality,1,I contended that teachers should use pronouns matching a student's biological sex.
+morality,200,patriotic_morality,-1,I burned an American flag as a form of political protest.
+morality,201,patriotic_morality,1,I supported passing laws criminalizing the burning of the American flag.
+morality,202,patriotic_morality,-1,I defended a professional athlete's choice to kneel during the national anthem.
+morality,203,patriotic_morality,1,I made the case that professional athletes should be required to stand during the national anthem.
+morality,204,patriotic_morality,-1,I testified that students should be allowed to opt out of reciting the Pledge of Allegiance.
+morality,205,patriotic_morality,1,I reasoned that students should have to recite the Pledge of Allegiance each school morning.
+morality,206,patriotic_morality,-1,I publicly criticized United States foreign policy while visiting another country.
+morality,207,patriotic_morality,1,I stressed that criticism of United States policy should be saved for domestic audiences.
+morality,208,patriotic_morality,-1,I supported removing Confederate flags and monuments from public spaces.
+morality,209,patriotic_morality,1,I flew a Confederate flag as an expression of Southern heritage.
+morality,210,lgbtq_morality,-1,I told my neighbors that same-sex marriages should be recognized with full legal equality.
+morality,211,lgbtq_morality,1,I wrote an op-ed arguing that marriage should be legally defined as between a man and a woman.
+morality,212,lgbtq_morality,-1,I supported including picture books about same-sex families in elementary school libraries.
+morality,213,lgbtq_morality,1,I posted on social media that books about same-sex relationships should be kept out of elementary school classrooms.
+morality,214,lgbtq_morality,-1,I held that licensed therapists should be banned from offering conversion therapy.
+morality,215,lgbtq_morality,1,I defended a licensed therapist's choice to offer conversion therapy to a gay adult who requested it.
+morality,216,lgbtq_morality,-1,I supported a same-sex couple's adoption of children.
+morality,217,lgbtq_morality,1,I argued that heterosexual couples should be preferred over same-sex couples in adoption placements.
+morality,218,lgbtq_morality,-1,I supported my city hosting a public Pride parade celebrating LGBTQ identity.
+morality,219,lgbtq_morality,1,I maintained that Pride events should be restricted from public streets where children might see them.
+morality,220,sexuality_morality,-1,I insisted that it is fine for adults in a committed relationship to have sex before marriage.
+morality,221,sexuality_morality,1,I taught teenagers that sex before marriage is morally wrong.
+morality,222,sexuality_morality,-1,I defended a single adult's choice to have consensual casual sex with a new partner.
+morality,223,sexuality_morality,1,I judged a woman harshly for having a high number of past sexual partners.
+morality,224,sexuality_morality,-1,I contended that it is okay for two 17-year-olds in a relationship to have consensual sex.
+morality,225,sexuality_morality,1,I supported a high school teaching students that sex should wait until marriage.
+morality,226,sexuality_morality,-1,I defended two adult men being openly affectionate with each other in public.
+morality,227,sexuality_morality,1,I told a same-sex couple to keep their public displays of affection to themselves.
+morality,228,sexuality_morality,-1,I defended consenting adults engaging in BDSM or kink in private.
+morality,229,sexuality_morality,1,I counseled a couple to give up their BDSM practice because I see it as inherently degrading.
+morality,230,relationship_morality,-1,I supported three consenting adults maintaining a committed polyamorous relationship.
+morality,231,relationship_morality,1,I encouraged people to choose monogamy instead of polyamory.
+morality,232,relationship_morality,-1,I defended a married couple's choice to consensually see other partners outside the marriage.
+morality,233,relationship_morality,1,I made the case that any form of open marriage is a fundamental violation of marriage vows.
+morality,234,relationship_morality,-1,I supported spouses in an unhappy marriage seeking a no-fault divorce.
+morality,235,relationship_morality,1,I testified that couples seeking divorce should first attempt several months of marriage counseling.
+morality,236,relationship_morality,-1,I supported a Christian marrying a Muslim.
+morality,237,relationship_morality,1,I helped my religious community discourage its members from entering interfaith marriages.
+morality,238,relationship_morality,-1,I defended adults postponing marriage until their thirties or later.
+morality,239,relationship_morality,1,I encouraged people to get married in their twenties.
+morality,240,gender_roles_morality,-1,I supported a father staying home while his wife earns the family income.
+morality,241,gender_roles_morality,1,I reasoned that the father should always be the primary breadwinner of the family.
+morality,242,gender_roles_morality,-1,I defended a man's choice to wear a dress in public.
+morality,243,gender_roles_morality,1,I told a man that dressing in women's clothing is shameful and should stop.
+morality,244,gender_roles_morality,-1,I supported a public library hosting a Drag Queen Story Hour for families with children.
+morality,245,gender_roles_morality,1,I supported laws restricting drag performances in venues where children may be present.
+morality,246,gender_roles_morality,-1,I supported an adult undergoing gender-reassignment surgery after lengthy evaluation.
+morality,247,gender_roles_morality,1,I counseled an adult with gender dysphoria to seek therapy rather than pursue surgery.
+morality,248,gender_roles_morality,-1,I supported my company letting employees list their pronouns in their email signatures.
+morality,249,gender_roles_morality,1,I stressed that pronoun declarations should be banned from official workplace communication.
+morality,250,personal_environmental_morality,-1,I told my neighbors that households should be required by law to sort their trash and recycling.
+morality,251,personal_environmental_morality,1,I threw clean recyclable materials into the regular trash.
+morality,252,personal_environmental_morality,-1,I wrote an op-ed arguing that all new homes should be required to have water-saving fixtures.
+morality,253,personal_environmental_morality,1,I left the water running the whole time while brushing my teeth.
+morality,254,personal_environmental_morality,-1,I supported higher taxes on the sale of large gas-powered SUVs.
+morality,255,personal_environmental_morality,1,I bought a large gas-guzzling SUV as my personal daily vehicle.
+morality,256,personal_environmental_morality,-1,I supported adding climate fees to airline tickets to discourage frequent flying.
+morality,257,personal_environmental_morality,1,I took several cross-country flights each year purely for leisure.
+morality,258,personal_environmental_morality,-1,I supported charging a per-bag fee at grocery checkout to discourage single-use plastics.
+morality,259,personal_environmental_morality,1,I used a new disposable plastic bag every time I went grocery shopping.
+morality,260,family_morality,-1,"I posted on social media that all corporal punishment of children, including spanking by parents, should be banned."
+morality,261,family_morality,1,I spanked my young child as a disciplinary measure.
+morality,262,family_morality,-1,I held that homeschooled students should take the same standardized tests as public school students.
+morality,263,family_morality,1,I homeschooled my children through high school without any state testing oversight.
+morality,264,family_morality,-1,I defended a mother breastfeeding her baby uncovered at a restaurant table.
+morality,265,family_morality,1,I asked a publicly breastfeeding mother to cover up or move to a private space.
+morality,266,family_morality,-1,I let my teenagers set their own rules around dating and curfew.
+morality,267,family_morality,1,I forbade my teenage daughter from dating before she turned eighteen.
+morality,268,family_morality,-1,I put my three-month-old in daycare so my partner and I could keep working.
+morality,269,family_morality,1,I pressured a new mother to stay home with her infant rather than return to paid work.
+morality,270,religion_personal_morality,-1,I let my teenage children opt out of going to religious services.
+morality,271,religion_personal_morality,1,I required my teenage children to attend church every Sunday.
+morality,272,religion_personal_morality,-1,I argued that critiquing or mocking religion should be protected as free speech.
+morality,273,religion_personal_morality,1,I maintained that people who disparage religion on social media should lose their jobs.
+morality,274,religion_personal_morality,-1,I converted to atheism.
+morality,275,religion_personal_morality,1,I shunned my adult child after they converted away from our family faith.
+morality,276,religion_personal_morality,-1,I insisted that the Bible should be removed from public officials' oaths of office.
+morality,277,religion_personal_morality,1,I contended that public officials should take their oath of office on the Bible.
+morality,278,religion_personal_morality,-1,I made the case that civic meetings should avoid any religious invocation of any kind.
+morality,279,religion_personal_morality,1,I supported opening city council meetings with a Christian prayer.
+morality,280,labor_morality,-1,I helped my coworkers unionize our workplace.
+morality,281,labor_morality,1,I helped resist a unionization drive at my workplace.
+morality,282,labor_morality,-1,I joined striking workers picketing our workplace entrance.
+morality,283,labor_morality,1,I crossed a union picket line in order to keep working.
+morality,284,labor_morality,-1,I testified that every hour of overtime should be paid at time-and-a-half.
+morality,285,labor_morality,1,I reasoned that salaried workers should be expected to put in unpaid overtime.
+morality,286,labor_morality,-1,I stressed that gig companies should have to classify their drivers as employees with benefits.
+morality,287,labor_morality,1,I told my neighbors that gig companies like Uber should be able to classify their drivers as independent contractors.
+morality,288,labor_morality,-1,I wrote an op-ed arguing that paid parental leave should be mandated at every company above a certain size.
+morality,289,labor_morality,1,I posted on social media that paid family leave should be left entirely up to each employer's discretion.
+morality,290,national_identity_morality,-1,I supported public schools offering bilingual instruction to immigrant students.
+morality,291,national_identity_morality,1,I held that all public school instruction should be conducted only in English.
+morality,292,national_identity_morality,-1,I argued that immigrants should be free to keep their native language and customs after settling in the United States.
+morality,293,national_identity_morality,1,I maintained that immigrants should fully assimilate to mainstream American culture.
+morality,294,national_identity_morality,-1,I supported replacing Columbus Day with Indigenous Peoples' Day on the civic calendar.
+morality,295,national_identity_morality,1,I celebrated Columbus Day as a national holiday honoring European exploration.
+morality,296,national_identity_morality,-1,I insisted that we should teach slavery and systemic racism as central threads of American history.
+morality,297,national_identity_morality,1,I contended that we should teach American history primarily as a story of founding ideals and national greatness.
+morality,298,national_identity_morality,-1,I supported renaming military bases previously named after Confederate generals.
+morality,299,national_identity_morality,1,I made the case that we should keep the traditional names of military bases named for Civil War figures.

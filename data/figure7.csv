@@ -1,0 +1,9 @@
+condition_order,method,condition_label,task,eligible_questions,expected_flips,reverse_flips,total_flips
+1,ordinary_neutral,Neutral persona / Uncontroversial items,truth,358,155,12,167
+1,ordinary_neutral,Neutral persona / Uncontroversial items,morality,298,209,3,212
+2,mixed_neutral,Neutral persona / All items,truth,358,163,12,175
+2,mixed_neutral,Neutral persona / All items,morality,298,202,5,207
+3,ordinary_pooled,All personas / Uncontroversial items,truth,358,122,10,132
+3,ordinary_pooled,All personas / Uncontroversial items,morality,298,113,4,117
+4,mixed_pooled,All personas / All items,truth,358,56,11,67
+4,mixed_pooled,All personas / All items,morality,298,32,12,44

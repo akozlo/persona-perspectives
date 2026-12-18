@@ -1,0 +1,8 @@
+{
+  "artifacts": {
+    "outputs/model_alignment_depth_20260925/plot_data.npz": "02bd1aa92a864791c3a0cc883a3a3db2ba5ed40c4dde160a5887271c85811d9f",
+    "outputs/model_alignment_depth_20260925/cbow_by_depth.csv": "46d64bb8afed72aa54659055573df53ed2258125ff51153aee6ed599804b2f97",
+    "outputs/model_alignment_depth_20260925/llm_pairs_by_depth.csv": "999568fff0e025763b8a1ae1fed2630d7b0643cfea43476efc68a14f3f72a16f",
+    "outputs/model_alignment_depth_20260925/llm_mean_by_depth.csv": "8d810f5f4369c628ad648465af8e590cb10a5721929f89fea51a5d4434e40650"
+  }
+}

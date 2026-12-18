@@ -1,0 +1,18 @@
+{
+  "liberal": {
+    "path": "liberal_combined.txt",
+    "sha256": "907afd320d9ce005b6cb1cacb72bf58471d6da0da790e6d51b6c203bf346439f",
+    "tokens": 69087676,
+    "lines": 306303,
+    "training_sequences": 306313,
+    "vocabulary_min5": 80413
+  },
+  "conservative": {
+    "path": "conservative_combined.txt",
+    "sha256": "9cd321595e5d6adb2249bf5fa5f07f378ab9dd149681b7271cf557584122bbff",
+    "tokens": 69087676,
+    "lines": 239519,
+    "training_sequences": 239528,
+    "vocabulary_min5": 76950
+  }
+}
